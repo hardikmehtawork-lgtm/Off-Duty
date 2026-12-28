@@ -1,75 +1,988 @@
 {
- "date":"2026-12-28","name":"The New Year issue",
- "cover":{"line":"Close the laptop. January can wait until Monday.","text":"Seven sections for the days in between: a river town, a better thali, a bank heist and a sound night's sleep."},
- "sections":[
- {"id":"travel","name":"Travel & leisure","art":"art/travel.svg","alt":"A boat with a striped canopy crossing the river below a sandstone fort and its steps",
-  "title":"The river town that asks you to do less",
-  "dek":"Maheshwar has a fort, a river and a loom. That is the whole itinerary, and it is enough.",
-  "body":["Most weekend trips are office weeks in disguise: a spreadsheet of sights, a 7 a.m. start, a mild sense of being behind. Maheshwar, on the Narmada in Madhya Pradesh, is a good cure. Robb Report India has put it among its five places to visit in the country in 2027, and its advice is to take the town slowly.","The history is Ahilyabai Holkar's. This was her capital, and her former residence, Ahilya Fort, is now a small hotel of courtyards and gardens above the water. Even if you sleep somewhere simpler, the fort sets the shape of the day. You go down to the ghats in the morning, retreat when it gets hot, and drift back when the light turns.","Give one hour to a boat, because the fort is best seen from the river. Give another to the Rehwa Society, where you can watch Maheshwari cloth being woven. Leave the rest blank, on purpose.","A date to consider: Republic Day 2027 falls on a Tuesday. Take the Monday off and you have four days, which covers the two or three nights suggested with time to spare."],
-  "box":{"title":"Plan it","rows":[["Fly to","Indore, about 95 km away by road"],["Stay for","Two to three nights"],["Go between","October and March"],["The splurge","Ahilya Fort, 19 rooms, from ₹29,900 a night before taxes"]]},
-  "sources":[{"name":"Robb Report India","url":"https://www.robbreportindia.com/travel/india/5-best-places-to-visit-in-india-in-2027-spiti-valley-shillong-ranthambore-gir-maheshwar-where-to-stay-indicative-room-prices-best-time-to-visit"}],
-  "picks":[
-   {"title":"Shillong, for the music and the jadoh","text":"Cafes, live bands and Khasi cooking, with Umiam Lake as the day trip. Allow three or four nights and about three hours by road from Guwahati.","sources":[{"name":"Robb Report India","url":"https://www.robbreportindia.com/travel/india/5-best-places-to-visit-in-india-in-2027-spiti-valley-shillong-ranthambore-gir-maheshwar-where-to-stay-indicative-room-prices-best-time-to-visit"}]},
-   {"title":"Gir, while the weather is kind","text":"The only wild home of the Asiatic lion is at its best from October to February. The park shuts for the monsoon, so check the safari calendar before you book anything.","sources":[{"name":"Robb Report India","url":"https://www.robbreportindia.com/travel/india/5-best-places-to-visit-in-india-in-2027-spiti-valley-shillong-ranthambore-gir-maheshwar-where-to-stay-indicative-room-prices-best-time-to-visit"}]},
-   {"title":"Still undecided? Start with thirteen","text":"Lonely Planet's India list for 2027 runs from the Kutch salt flats to Darjeeling's tea slopes and Meghalaya's living root bridges.","sources":[{"name":"Lonely Planet","url":"https://www.lonelyplanet.com/articles/best-places-to-visit-in-india"}]}]},
- {"id":"food","name":"Food","art":"art/food.svg","alt":"A steel thali seen from above, with dal, rajma, chole, greens, curd and rice",
-  "title":"The world has discovered beans. Your dal is being very polite about it",
-  "dek":"One of the big food predictions for 2027 has been simmering in Indian kitchens all along.",
-  "body":["Every autumn, the American grocer Whole Foods Market predicts what everyone will be eating next. For 2027 it says beans and legumes are leaving the side of the plate for the middle, because they are cheap, filling, and good for protein and fibre. There is even a name for the online fuss: BeanTok.","Anyone raised on rajma-chawal may need a moment.","It gets better. The same list tips bitter flavours, which karela and methi have been handling for generations, and food whose taste belongs to one place, which is how people already talk about Darjeeling tea and Alphonso mangoes.","So here is a low-effort way to be ahead of the curve. Pick one pulse you never cook. Lobia, kulthi and whole masoor all count. Soak it on Friday night, make a big pot on Saturday, and eat it two ways: with rice the first day, then on toast with raw onion, lime and green chilli the next. Call it a trend if anyone asks."],
-  "box":{"title":"Already in your kitchen","rows":[["Beans as the main","Rajma, chole, any dal"],["Bitter","Karela, methi, shukto"],["Zero waste","Peel chutney, stale-roti upma"],["Fruity and spicy","Raw mango, salt and mirch"]]},
-  "sources":[{"name":"Whole Foods Market","url":"https://www.wholefoodsmarket.com/trends/our-top-food-trend-predictions-for-2027"},{"name":"The Shelby Report","url":"https://theshelbyreport.com/2026/10/15/whole-foods-market-predicts-top-food-and-beverage-trends-for-2027/"},{"name":"Rangiloo","url":"https://www.rangiloo.com/food-drink/food-trends-2027/"}],
-  "picks":[
-   {"title":"Mumbai has nine tables on La Liste","text":"The 2027 ranking scores Masque highest in the city at 95.5, with Papa's half a point behind. Americano, The Bombay Canteen and The Table tie on 92.5.","sources":[{"name":"La Liste","url":"https://www.laliste.com/restaurants/india/mumbai"}]},
-   {"title":"Next craving: yoshoku","text":"Japan's own take on Western comfort food, such as tonkatsu and omurice, is another of the 2027 predictions. Omurice is an omelette over fried rice, and very forgiving to make at home.","sources":[{"name":"Food Business News","url":"https://foodbusinessnews.net/articles/31185-whole-foods-market-names-2027s-top-trends"}]},
-   {"title":"The leftovers are the point","text":"Pasta made from unsold bread is one of the products held up as the next stage of zero waste. The home version is yesterday's roti, torn up and tempered with mustard seeds.","sources":[{"name":"Meat+Poultry","url":"https://www.meatpoultry.com/articles/34179-whole-foods-has-fresh-take-on-top-trends-for-2027"}]}]},
- {"id":"films","name":"Films","art":"art/films.svg","alt":"A full cinema watching a heist film, with two figures and a getaway car outside a bank",
-  "title":"January's best plot is a bank robbery, and you are allowed to enjoy it",
-  "dek":"Denzel Washington, Robert Pattinson and the richest bank in Manhattan. Leave the control failures at the office.",
-  "body":["January is supposed to be where films go to be forgotten. Not this one. The pick of the month is The Take, due on Netflix and in some cinemas on 15 January. Washington plays a master thief, Pattinson the former Army captain he recruits, and Fernando Meirelles directs.","A week earlier there are two films about real people with too much influence. Danny Boyle's Ink goes back to 1969 and the relaunch of The Sun, with Guy Pearce as Rupert Murdoch. Luca Guadagnino's Artificial covers the early days of OpenAI, with Andrew Garfield as Sam Altman. If you follow AI for a living, that second one may count as overtime.","For something stranger, Florian Zeller's Bunker has Javier Bardem and Penélope Cruz in a story about an architect hired to build a tech billionaire's survival shelter.","These are US release dates, and they do move. Check the Indian listings before you make a plan of it."],
-  "box":{"title":"Mark the calendar","rows":[["1 January","Knives Out and Blade Runner 2049 join Netflix"],["8 January","Ink on Netflix; Artificial opens wide"],["15 January","The Take, Bunker, The Beekeeper 2"],["29 January","Slayground, horror from A24"]]},
-  "sources":[{"name":"Tribe","url":"https://tribechat.com/blog/january-2027-movie-releases"},{"name":"The Numbers","url":"https://www.the-numbers.com/movies/release-schedule/2027"}],
-  "picks":[
-   {"title":"The big-screen one","text":"Children of Blood and Bone, from director Gina Prince-Bythewood, opens on 15 January with IMAX showings. Thuso Mbedu leads, alongside Viola Davis and Idris Elba.","sources":[{"name":"Film Countdown","url":"https://filmcountdown.com/january-2027"},{"name":"Tribe","url":"https://tribechat.com/blog/january-2027-movie-releases"}]},
-   {"title":"The switch-your-brain-off one","text":"Jason Statham returns as Adam Clay in The Beekeeper 2. The studio is keeping the plot quiet. You can probably guess.","sources":[{"name":"Tribe","url":"https://tribechat.com/blog/january-2027-movie-releases"}]},
-   {"title":"The one you have seen before","text":"The Prestige is back for its twentieth anniversary at the end of the month, in selected IMAX and 70mm cinemas. It is even better when you know the trick.","sources":[{"name":"Tribe","url":"https://tribechat.com/blog/january-2027-movie-releases"}]}]},
- {"id":"books","name":"Books","art":"art/books.svg","alt":"A ginger cat asleep on a stack of books at a rainy window, beside a glass of chai",
-  "title":"Five novels for five kinds of tired",
-  "dek":"Pick by mood, not by what you feel you ought to have read.",
-  "body":["Year-end lists are long and your weekend is not. So we went through the critics' favourites of 2026 and sorted a handful by the state you are likely to be in when you finally sit down.","Tired of being sensible? Colson Whitehead's Cool Machine closes his trilogy about Ray Carney, who sells furniture and dabbles in crime, now in the 1980s. Tired of the news? Emily St. John Mandel's Exit Party jumps to 2031 and a broken-up United States, and moves like a thriller.","Tired of people? Ann Patchett's Whistler is a quiet one, about a teacher who finds her long-lost stepfather again after a friend dies. Missing people? Louise Kennedy's Stations follows two Irish teenagers who drift apart in London, and the search that comes decades later.","And if you are too tired for a whole novel, Louise Erdrich's Python's Kiss is a book of short stories. One before bed still counts as reading."],
-  "box":{"title":"Which one tonight","rows":[["A bit of crime","Cool Machine"],["A fast plot","Exit Party"],["A quiet Sunday","Whistler"],["An old friendship","Stations"],["Twenty minutes","Python's Kiss"]]},
-  "sources":[{"name":"Orange County Register, via The Recorder","url":"https://www.recorderonline.com/features/entertainment_news/75-best-books-and-notable-novels-and-nonfiction-of-2026/article_e630ed72-4659-5e10-ba61-10f2b1cccbe2.html"}],
-  "picks":[
-   {"title":"True and hard to put down","text":"Patrick Radden Keefe's London Falling begins with a teenager's fatal fall from a London building and follows his parents as they look for the truth.","sources":[{"name":"The Recorder","url":"https://www.recorderonline.com/features/entertainment_news/75-best-books-and-notable-novels-and-nonfiction-of-2026/article_e630ed72-4659-5e10-ba61-10f2b1cccbe2.html"}]},
-   {"title":"Science with a family at its heart","text":"In The Vanishing Family, Robert Kolker traces a gene linked to early dementia through one large family in the American Midwest.","sources":[{"name":"The Boston Globe","url":"https://www.bostonglobe.com/2026/12/21/arts/best-books-2026/"}]},
-   {"title":"A shortlist worth stealing","text":"The Baillie Gifford Prize picks the year's best non-fiction. The 2026 list runs from Alexander the Great to James Baldwin and Barbara Cartland, which would be quite a dinner.","sources":[{"name":"Five Books","url":"https://fivebooks.com/books/best-books-2026/"}]}]},
- {"id":"wellness","name":"Wellness","art":"art/wellness.svg","alt":"A sleeper whose quilt turns into moonlit hills with a walker on the path",
-  "title":"Walk to sleep better. Lift to feel like you did",
-  "dek":"A new review of 84 trials suggests that different kinds of exercise help sleep in different ways.",
-  "body":["Exercise is good for sleep. You knew that. The more useful question is which exercise, and a review published online on 26 December in the Journal of Sleep Research has a go at it. The researchers pooled 84 randomised trials covering 8,548 people with sleep disorders.","Walking, running, other aerobic exercise and mind-body practices improved sleep as instruments measure it. Resistance training did more for how well people felt they had slept. Neither result is the lesser one, since you have to live in your opinion of last night.","One thing did not change much: total hours. Exercise made time in bed more efficient, not longer. If you are short of sleep because you go to bed at one, no squat will fix that.","Two cautions. Everyone studied had a sleep disorder, so good sleepers may see less of a difference. And the findings don't translate into an exact dose or time of day. If bad nights have become your normal, that is a conversation for a doctor."],
-  "box":{"title":"The review in brief","rows":[["Trials","84"],["People","8,548, all with sleep disorders"],["Helped measured sleep","Walking, running, aerobic, mind-body"],["Helped felt sleep","Resistance training"],["Little effect","Relaxation exercise"]]},
-  "sources":[{"name":"PubMed","url":"https://pubmed.ncbi.nlm.nih.gov/43242337"},{"name":"GSM News","url":"https://gsmglobalnews.com/article/d20261226-sub15508-sleepexercise1.html"}],
-  "picks":[
-   {"title":"Not too hard, not too late","text":"An analysis of about four million nights linked strenuous workouts close to bedtime with shorter and poorer sleep. Keep the evening session gentle.","sources":[{"name":"Mind Body Dad","url":"https://www.mindbodydad.com/newsletter-archive-list/december-2026"}]},
-   {"title":"More movement, deeper sleep after menopause","text":"In a study of 214 women in São Paulo, those past menopause who were more active also had more deep sleep. It shows a link, not a cause.","sources":[{"name":"Medical Xpress","url":"https://medicalxpress.com/news/2026-12-higher-physical-linked-deep-postmenopausal.html"}]},
-   {"title":"Your best work habit is in the bedroom","text":"A new review in Frontiers in Public Health makes the case that sleep shapes alertness, decisions and safety at work. Log off on time. It's practically professional development.","sources":[{"name":"GSM News","url":"https://gsmglobalnews.com/article/d20261217-sub14881-sleepwork1.html"}]}]},
- {"id":"lifestyle","name":"Lifestyle","art":"art/lifestyle.svg","alt":"A warm living room with green handmade tiles, a dark wood sideboard, a brass lamp and an orange armchair",
-  "title":"Good news: you may now hide your clutter",
-  "dek":"Designers are done with open shelves and pale wood. Your home can stop posing.",
-  "body":["For years, the fashionable kitchen had open shelves, six matching bowls and nobody living in it. That is over. In Apartment Therapy's latest survey of designers, 93 per cent prefer closed cabinets.","Dark wood is back as well, with 85 per cent expecting mid-tone and deeper shades to keep beating the pale kind in 2027. The survey calls it brunette wood. If there is a heavy old sheesham cupboard in the family that everyone keeps offering you, this is the year to say yes.","The rest of the forecast points the same way. Handmade zellige tile over plain subway tile, brass over polished nickel, and one deep colour carried across the walls and ceiling. It adds up to rooms with some warmth and a few flaws.","You don't need a renovation to join in. Swap one white bulb for a warm one, polish something brass, and move the pile on the dining table behind a door. Done by lunch."],
-  "box":{"title":"What designers voted for","rows":[["Closed cabinets","93%"],["Natural wood panelling","87%"],["Darker wood","85%"],["Zellige tile","Over 70%"],["Brass fixtures","61%"]]},
-  "sources":[{"name":"Apartment Therapy","url":"https://www.apartmenttherapy.com/home-decor-stylish-homes-will-have-in-2027-37703294"}],
-  "picks":[
-   {"title":"A living room with nothing to scroll","text":"Forbes includes the digital-detox den among the interiors ideas set to last through 2027. The cheap version is a basket by the door for phones.","sources":[{"name":"Forbes","url":"https://www.forbes.com/sites/amandalauren/2026/12/22/12-interior-design-trends-that-are-here-to-stay-in-2027-according-to-designers/"}]},
-   {"title":"Fix it, don't replace it","text":"Yelp's forecast for 2027 sees more people refinishing the furniture they own, and signing up for classes to make things by hand.","sources":[{"name":"Forbes","url":"https://www.forbes.com/sites/jamiegold/2026/11/30/5-home-design-and-decorating-predictions-for-2027-from-new-trend-report/"}]},
-   {"title":"Mix up the chairs","text":"A matching dining set is on one designer's list of things to leave in 2026. Two odd chairs from a flea market now count as taste.","sources":[{"name":"Yahoo Shopping","url":"https://shopping.yahoo.com/home-garden/home-decor/articles/6-home-trends-designers-ready-145600705.html"}]}]},
- {"id":"sex","name":"Sex & relationships","art":"art/sex.svg","alt":"Two pairs of feet sticking out from under a patchwork quilt",
-  "title":"The enemy of a good love life is not the calendar. It's the sofa",
-  "dek":"New research says time together matters less than whether you ever do anything new with it.",
-  "body":["The standard advice to couples is to spend more time together. The pandemic tested that idea rather thoroughly. Researchers followed more than 850 people in 33 countries, plus 188 couples in the US and Canada, and found that extra hours alone did not make relationships stronger.","What helped was using those hours for something new or absorbing. Couples who did were less bored with each other, and less boredom went with more satisfaction, more passion and less interest in anyone else. The work was led by Rhonda Balzarini of Texas State University and appears in the Archives of Sexual Behavior.","The encouraging part is how small it can be. A recipe neither of you has cooked counts. So does an unfamiliar walk, or a dance class you are both bad at. The point is that you are beginners together for an hour.","Studies like this follow people rather than run experiments on them, so treat it as a strong hint and not a law. Still, as homework goes, it's hard to complain."],
-  "box":{"title":"Try one this weekend","rows":[["At home","Cook something neither of you can pronounce"],["Outside","A neighbourhood you have only driven through"],["In public","One dance class, no practice beforehand"],["In bed","Each name one thing you'd like more of"]]},
-  "sources":[{"name":"Texas State University","url":"https://news.txst.edu/research-and-innovation/2026/sharing-new-experiences-could-be-key-to-stronger-relationships.html"}],
-  "picks":[
-   {"title":"After sixty, it helps to be nice","text":"Among 953 older American couples, agreeable people reported more satisfaction with their sex lives, and conscientious ones were likelier to have one. The effects were small.","sources":[{"name":"PsyPost","url":"https://www.psypost.org/how-both-partners-personalities-relate-to-sex-lives-in-older-adulthood/"}]},
-   {"title":"Interrupted, again","text":"A survey of 1,000 Americans in serious relationships counted 18 interrupted intimate moments a year. It was paid for by a company with something to sell, but locking the door is free.","sources":[{"name":"Talker Research","url":"https://talkerresearch.com/this-interrupts-couples-intimacy-18-times-a-year/"}]},
-   {"title":"What lockdown taught the scientists","text":"The University of Georgia looks back at two studies from its Love in the Time of COVID project, on couples and on everyday social contact.","sources":[{"name":"University of Georgia","url":"https://www.franklin.uga.edu/news/stories/2026/covid-lockdown-research-reveals-new-insights-psychology-relationships"}]}]}
- ]}
+ "date": "2026-12-28",
+ "name": "The New Year issue",
+ "cover": {
+  "line": "Close the laptop. January can wait until Monday.",
+  "text": "A river town, a better dal, a bank heist, a good night's sleep, and what happens to desire after the first few years."
+ },
+ "sections": [
+  {
+   "id": "travel",
+   "name": "Travel & leisure",
+   "art": "art/travel.svg",
+   "alt": "A boat with a striped canopy crossing the river below a sandstone fort and its steps",
+   "stories": [
+    {
+     "title": "The river town that asks you to do less",
+     "dek": "Maheshwar has a fort, a river and a loom. That is the whole itinerary, and it is enough.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1754075533565-e94206d938a7",
+      "alt": "People walking along a waterfront with buildings nearby",
+      "by": "Harsh Vardhan Yadav",
+      "page": "https://unsplash.com/photos/k54AQWRfJBM"
+     },
+     "body": [
+      "Most weekend trips are office weeks in disguise: a spreadsheet of sights, a 7 a.m. start, a mild sense of being behind. Maheshwar, on the Narmada in Madhya Pradesh, is a good cure. You can walk across the parts that matter in an afternoon. The trick is to give it two days anyway.",
+      "## A queen's town",
+      "In the late 18th century this was the capital of Ahilyabai Holkar, the Maratha queen who ran her kingdom from a fort above the river. She built temples and a long line of riverfront steps, and brought weavers here. The capital moved to Indore in January 1818, and that turned out to be a gift. The big city happened somewhere else, and Maheshwar stayed small.",
+      "You may recognise it even if you have never been. Film crews love the place: parts of Ashoka, Bajirao Mastani and Pad Man were shot here.",
+      "## Day one: the water",
+      "Get to the ghats early, before the heat and the tour groups. People bathe, priests set up, boatmen argue about cricket. Walk the length of the steps, then climb through the fort gate. A private hotel occupies part of the fort, but the courtyards, temples and the queen's modest old seat of government are open to visitors.",
+      "Keep the boat for late afternoon. Ask to go out to Baneshwar, a small Shiva temple on a rock in the middle of the river, and turn back as the light goes. The fort looks its best from the water. Quoted boat fares range from about ₹200 to ₹800, so agree on the price before you step in. Be back on the steps for the evening aarti at around six.",
+      "## Day two: the loom",
+      "Maheshwari cloth is a fine mix of cotton and silk, light enough for this climate. The Rehwa Society, set up by the Holkar family in 1979 to revive the craft, works from inside the fort complex and employs around 130 weavers. Go in the morning, watch a border take shape thread by thread, and you will never again ask why a handloom sari costs what it does.",
+      "Use the afternoon for Mandu, the ruined hilltop city nearby, or for nothing at all. Nothing at all is underrated.",
+      "## Where to sleep without overdoing it",
+      "You are here for the river, not the room. Labboo's, a small lodge and cafe at the fort gate, is the one with character, at roughly ₹2,500 to ₹4,000. The state tourism board's Narmada Resort sits right on the river, with recent rates from about ₹4,600. Both are popular on weekends, so book ahead and check the price for your dates.",
+      "A date to consider: Republic Day 2027 falls on a Tuesday. Take the Monday off and you have four days."
+     ],
+     "sources": [
+      {
+       "name": "Robb Report India",
+       "url": "https://www.robbreportindia.com/travel/india/5-best-places-to-visit-in-india-in-2027-spiti-valley-shillong-ranthambore-gir-maheshwar-where-to-stay-indicative-room-prices-best-time-to-visit"
+      },
+      {
+       "name": "Wikipedia: Maheshwar",
+       "url": "https://en.wikipedia.org/wiki/Maheshwar"
+      },
+      {
+       "name": "Ujjain Travel",
+       "url": "https://www.ujjaintravel.com/blogs/maheshwar-travel-guide"
+      },
+      {
+       "name": "MP Tour Packages",
+       "url": "https://mptourpackages.com/maheshwar-tour-guide-forts-ghats-sarees-temples/"
+      },
+      {
+       "name": "Tripadvisor",
+       "url": "https://www.tripadvisor.in/Hotel_Review-g580105-d1858455-Reviews-MPT_Narmada_Resort-Maheshwar_Khargone_District_Madhya_Pradesh.html"
+      }
+     ],
+     "box": {
+      "title": "Plan it",
+      "rows": [
+       [
+        "Fly to",
+        "Indore, then about 95 km by road"
+       ],
+       [
+        "Stay for",
+        "Two nights, three if you add Mandu"
+       ],
+       [
+        "Go between",
+        "October and March"
+       ],
+       [
+        "Mid-range rooms",
+        "About ₹2,500 to ₹6,500 a night"
+       ],
+       [
+        "Boat ride",
+        "About ₹200 to ₹800 a boat"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Mandu: a ruined city for a slow afternoon",
+     "dek": "Palaces, a love story and baobab trees, on a hill you can add to Maheshwar.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1741773942428-bd3e0b18158f",
+      "alt": "An elaborately carved doorway with stone steps",
+      "by": "Parth Bhavsar",
+      "page": "https://unsplash.com/photos/yM3xLFSyZl0"
+     },
+     "body": [
+      "Mandu was once a capital of the Malwa sultans. Today it is a scatter of palaces, mosques and pavilions across a green plateau, with a village living quietly in between.",
+      "Start at Jahaz Mahal, the ship palace. It is long and narrow with a tank of water on either side, so when the tanks are full it seems to float. Then see Hoshang Shah's tomb, an early marble mausoleum in India, plain and lovely.",
+      "Save Roopmati's Pavilion for the end of the day. The story goes that the singer Roopmati would not eat until she had seen the Narmada, so Baz Bahadur, the sultan who loved her, gave her a place from which she could. On a clear evening you can still try to find that silver line on the horizon.",
+      "Look out for the baobabs as well. These fat-trunked African trees have grown here for centuries, and their sour fruit is sold by the road.",
+      "It works as a day trip from Maheshwar by car. Start after breakfast, wear proper shoes, carry water and don't try to see every ruin. Six good ones beat sixteen."
+     ],
+     "sources": [
+      {
+       "name": "India Heritage Travel",
+       "url": "https://www.indiaheritagetravel.com/blog/maheshwar-heritage-travel-guide"
+      }
+     ]
+    },
+    {
+     "title": "Shillong, for the music and the jadoh",
+     "dek": "A hill town that would rather play you a guitar solo than sell you a viewpoint.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1593813738953-fb3c93e0769d",
+      "alt": "People walking on a hanging bridge",
+      "by": "Nvr Endng Anupam",
+      "page": "https://unsplash.com/photos/people-walking-on-hanging-bridge-during-daytime-EUwzrxkJAAY"
+     },
+     "body": [
+      "Shillong has always taken its music more seriously than its sightseeing. Cafes double as venues, and somebody at the next table is probably in a band. Plan your evenings first and your days around them.",
+      "Eat Khasi food while you are here. Jadoh is rice cooked with meat and spices. Dohneiiong is pork in a dark sauce of black sesame. Small local kitchens do both well, and lunch costs little.",
+      "By day, drive out to Umiam Lake, wide and calm, just before the city. With an extra day or two, go on towards Sohra, still often called Cherrapunji, for waterfalls and the living root bridges, which people have trained across streams from the roots of rubber fig trees.",
+      "October to April is the season to go. Fly to Guwahati and allow about three hours by road. Three or four nights is right.",
+      "For a sensible stay, look for guesthouses and homestays around Laitumkhrah, where the cafes are, rather than a resort by the lake. You will save money and be able to walk home after the music."
+     ],
+     "sources": [
+      {
+       "name": "Robb Report India",
+       "url": "https://www.robbreportindia.com/travel/india/5-best-places-to-visit-in-india-in-2027-spiti-valley-shillong-ranthambore-gir-maheshwar-where-to-stay-indicative-room-prices-best-time-to-visit"
+      }
+     ]
+    },
+    {
+     "title": "Gir, while the weather is kind",
+     "dek": "The only place on earth where Asiatic lions live in the wild. Go before it gets hot.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1546182990-dffeafbe841d",
+      "alt": "A lion walking beside a tree",
+      "by": "Francesco",
+      "page": "https://unsplash.com/photos/adult-lion-walking-beside-tree-ZxNKxnR32Ng"
+     },
+     "body": [
+      "Every wild Asiatic lion lives in this corner of Gujarat. They are a little smaller than their African cousins, with a thinner mane, and they share the dry teak forest with leopards, hyenas and an excellent number of birds.",
+      "October to February is the comfortable season. The park generally closes from mid-June to mid-October for the monsoon.",
+      "The one thing to get right is the permit. Safari slots are limited and weekends go early, so book the jeep first through the forest department's official site, then the train or flight, then the room. Many people do it in reverse and end up looking at lions on a hotel wall.",
+      "Take the early slot. Wear dull colours, bring a warm layer, and put the phone away after the first few photos. You may see nothing but deer for two hours. That is a forest, not a fault.",
+      "You don't need a luxury camp. The village of Sasan, by the park entrance, has plenty of simple lodges and farm stays. Diu, Rajkot and Porbandar are the usual airports, and Diu's beaches make a good last day."
+     ],
+     "sources": [
+      {
+       "name": "Robb Report India",
+       "url": "https://www.robbreportindia.com/travel/india/5-best-places-to-visit-in-india-in-2027-spiti-valley-shillong-ranthambore-gir-maheshwar-where-to-stay-indicative-room-prices-best-time-to-visit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "art": "art/food.svg",
+   "alt": "A steel thali seen from above, with dal, rajma, chole, greens, curd and rice",
+   "stories": [
+    {
+     "title": "The world has discovered beans. Your dal is being very polite about it",
+     "dek": "One of the big food predictions for 2027 has been simmering in Indian kitchens all along.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1788603092417-a01e665e0ab2",
+      "alt": "A bowl of basmati rice and a bowl of dal on a wooden table",
+      "by": "Zoshua Colah",
+      "page": "https://unsplash.com/photos/basmati-rice-and-dal-dinner-t-OO1RUgvt4"
+     },
+     "body": [
+      "Every autumn, the American grocer Whole Foods Market predicts what everyone will be eating next. For 2027 it says beans and legumes are leaving the side of the plate for the middle, because they are cheap, filling, and good for protein and fibre. There is even a name for the online fuss: BeanTok.",
+      "Anyone raised on rajma-chawal may need a moment.",
+      "## The rest of the list looks familiar too",
+      "Bitter flavours are tipped to rise. Karela, methi and Bengal's shukto have been handling that for generations. So is food whose taste belongs to one place, which is how people here already talk about Darjeeling tea, Kashmiri saffron and Alphonso mangoes. Zero-waste cooking is on the list as well. Your grandmother's peel chutney would like some credit.",
+      "It is easy to be smug, but there is something useful in it. Many of us eat fewer kinds of dal than our parents did. Toor on weekdays, rajma on Sunday, and that's the rotation. Meanwhile the shop has a whole shelf of others.",
+      "## Three to bring back",
+      "Lobia, or black-eyed beans, cooks quickly and suits a tomato and coconut gravy. Whole masoor is earthy, forgiving and lovely with a squeeze of lime. Kulthi, or horse gram, is the strong one. Cook it into a thin, peppery soup on a cool evening.",
+      "## One pot, two dinners",
+      "Soak 250 grams of whole masoor or lobia on Friday night. On Saturday, pressure-cook it with salt and turmeric until soft. In a separate pan, brown two onions slowly in oil, add ginger, garlic, a chopped tomato and your usual masalas, and cook until the oil shows at the edges. Tip in the beans with their water and simmer for twenty minutes.",
+      "Eat it with rice the first night. The next day, cook what's left until it is thick, pile it on buttered toast, and finish with raw onion, green chilli and lime. That second meal is the reason to make the first.",
+      "Call it a trend if anyone asks."
+     ],
+     "sources": [
+      {
+       "name": "Whole Foods Market",
+       "url": "https://www.wholefoodsmarket.com/trends/our-top-food-trend-predictions-for-2027"
+      },
+      {
+       "name": "The Shelby Report",
+       "url": "https://theshelbyreport.com/2026/10/15/whole-foods-market-predicts-top-food-and-beverage-trends-for-2027/"
+      },
+      {
+       "name": "Rangiloo",
+       "url": "https://www.rangiloo.com/food-drink/food-trends-2027/"
+      }
+     ],
+     "box": {
+      "title": "Weekend bean plan",
+      "rows": [
+       [
+        "Friday night",
+        "Soak 250 g whole masoor or lobia"
+       ],
+       [
+        "Saturday",
+        "Pressure-cook, add masala, eat with rice"
+       ],
+       [
+        "Sunday",
+        "Thicken, pile on toast, add lime"
+       ],
+       [
+        "Feeds",
+        "Two people, twice"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Omurice: the omelette that hugs fried rice",
+     "dek": "Japanese comfort food is on the 2027 list. This is the friendliest place to start.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1743674453123-93356ade2891",
+      "alt": "A plate of rice and various dishes",
+      "by": "Zoshua Colah",
+      "page": "https://unsplash.com/photos/a-plate-of-rice-and-various-south-asian-dishes-_WQ1qARALg4"
+     },
+     "body": [
+      "Yoshoku is Japan's own version of Western food, adapted until it became something else. Tonkatsu came out of the cutlet. Omurice came out of the omelette, with rice inside and ketchup on top. It is on the menu of forecasts for 2027, and it is a perfect late-evening dinner for one.",
+      "You need a cup of cold cooked rice, half an onion, a handful of peas or leftover chicken, a spoon or two of ketchup, soy sauce, two eggs and some butter.",
+      "Chop the onion small and fry it in butter until soft. Add the peas or chicken, then the rice, and break up the lumps. Stir in the ketchup and a small splash of soy until everything is orange and slightly sticky. Tip it into a bowl and press it down.",
+      "Beat the eggs with a pinch of salt. Melt more butter in a non-stick pan on medium-low heat, pour in the eggs and stir gently until they are just set but still soft on top. Turn the bowl of rice out onto a plate and slide the omelette over it like a blanket.",
+      "Finish with ketchup. Purists write a message in it. If you are cooking in India, one chopped green chilli in the rice is not a crime. It is an improvement."
+     ],
+     "sources": [
+      {
+       "name": "Food Business News",
+       "url": "https://foodbusinessnews.net/articles/31185-whole-foods-market-names-2027s-top-trends"
+      }
+     ]
+    },
+    {
+     "title": "Yesterday's roti deserves better",
+     "dek": "Zero waste is having another moment. Here is the ten-minute version.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1788604619539-029321a36efb",
+      "alt": "A plate of curry with rice and flatbread",
+      "by": "Zoshua Colah",
+      "page": "https://unsplash.com/photos/curry-plate-with-rice-and-flatbread-8MDSQfxbxxU"
+     },
+     "body": [
+      "Among the products held up as the future of zero waste is pasta made from unsold bread. Fine. But Indian homes solved the leftover-bread problem long ago, and the answer is better at breakfast.",
+      "Tear four stale rotis into bite-sized pieces. Heat a spoon of oil, add mustard seeds and wait for them to pop. Add cumin, a pinch of hing, curry leaves, a sliced green chilli and half an onion.",
+      "When the onion softens, add turmeric, chilli powder and salt, then a cup of thin buttermilk or whisked curd loosened with water. Keep the heat low and stir so that it doesn't split. Add the roti and let it drink up the liquid for three or four minutes.",
+      "Stop while it is still a little soupy. Finish with coriander and a pinch of sugar.",
+      "If you prefer it dry, skip the buttermilk, crisp the pieces in the pan and squeeze lime over the top. Peanuts are welcome in either version.",
+      "The deeper lesson is to cook one extra roti on purpose."
+     ],
+     "sources": [
+      {
+       "name": "Meat+Poultry",
+       "url": "https://www.meatpoultry.com/articles/34179-whole-foods-has-fresh-take-on-top-trends-for-2027"
+      },
+      {
+       "name": "Rangiloo",
+       "url": "https://www.rangiloo.com/food-drink/food-trends-2027/"
+      }
+     ]
+    },
+    {
+     "title": "How to eat at a famous restaurant for a sane amount",
+     "dek": "Nine Mumbai tables made La Liste's 2027 ranking. You don't need the tasting menu.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1767114915989-c6ab3c8fc42e",
+      "alt": "Three bowls of Indian food with rice and spices",
+      "by": "Chetanya Sharma",
+      "page": "https://unsplash.com/photos/three-bowls-of-indian-food-with-rice-and-spices-aq8v45EwCa0"
+     },
+     "body": [
+      "La Liste has put nine Mumbai restaurants among its thousand best in the world for 2027. Masque leads the city with 95.5 out of 100 and Papa's is half a point behind. Those two are special-occasion places with set menus, and priced like it.",
+      "The more useful news is one step down. Americano, The Bombay Canteen and The Table share a score of 92.5, and you can order from a normal menu there. That changes what an evening costs.",
+      "Go for lunch if you can. It is easier to book, the kitchen is the same, and nobody hurries you. Share small plates and one main between two instead of ordering in courses. Ask your server which dish the regulars come back for. Skip the second cocktail, which is usually where the bill gets ideas.",
+      "Then have dessert, because the savings were for something.",
+      "And keep perspective. A list like this tells you where the ambitious cooking is, not where the best meal is. In this city, that may still be a vada pav eaten standing up."
+     ],
+     "sources": [
+      {
+       "name": "La Liste",
+       "url": "https://www.laliste.com/restaurants/india/mumbai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "films",
+   "name": "Films",
+   "art": "art/films.svg",
+   "alt": "A full cinema watching a heist film, with two figures and a getaway car outside a bank",
+   "stories": [
+    {
+     "title": "January's best plot is a bank robbery, and you are allowed to enjoy it",
+     "dek": "Denzel Washington, Robert Pattinson and the richest bank in Manhattan. Leave the control failures at the office.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba",
+      "alt": "Rows of red cinema chairs",
+      "by": "Felix Mooneeram",
+      "page": "https://unsplash.com/photos/red-cinema-chair-evlkOfkQ5rE"
+     },
+     "body": [
+      "January is supposed to be where films go to be forgotten. Studios spend December on prestige and the start of the year clearing the cupboard. Not this time. There is a proper heist, two films about men with too much influence, and a bunker.",
+      "## The one to plan around: The Take",
+      "Due on Netflix and in some cinemas on 15 January. Denzel Washington is a master thief. Robert Pattinson is the former Army captain he recruits to rob Manhattan's richest bank. Daisy Edgar-Jones and Danai Gurira are in it too.",
+      "The name to notice is the director's. Fernando Meirelles made City of God, which moved like a runaway train, and The Constant Gardener, which did not. If this has some of the first film's energy, it will be a very good Friday night.",
+      "## The office-adjacent one: Artificial",
+      "Luca Guadagnino, of Call Me by Your Name and Challengers, turns to the early days of OpenAI. Andrew Garfield plays Sam Altman and Yura Borisov plays Ilya Sutskever. It goes wide in the US on 8 January. If you follow AI for a living, this may count as overtime. It may also be the first time anyone has made a board meeting tense on purpose.",
+      "## The newspaper one: Ink",
+      "Danny Boyle goes back to 1969, when a struggling British paper was relaunched as The Sun. Guy Pearce plays Rupert Murdoch, with Jack O'Connell and Claire Foy. It comes from James Graham's stage play and lands on Netflix on 8 January. Expect fast talk and slow regret.",
+      "## The strange one: Bunker",
+      "Florian Zeller made The Father, a film that put you inside a failing memory. Here Javier Bardem and Penélope Cruz star in a story about an architect hired to build a survival shelter for a tech billionaire. Nobody has ever hired an architect for that in a film and had it go well.",
+      "A note on dates: these are for the US, and they move. Netflix films usually arrive everywhere together, but check Indian listings before you promise anyone popcorn."
+     ],
+     "sources": [
+      {
+       "name": "Tribe",
+       "url": "https://tribechat.com/blog/january-2027-movie-releases"
+      },
+      {
+       "name": "The Numbers",
+       "url": "https://www.the-numbers.com/movies/release-schedule/2027"
+      }
+     ],
+     "box": {
+      "title": "Mark the calendar",
+      "rows": [
+       [
+        "8 January",
+        "Ink on Netflix; Artificial opens wide"
+       ],
+       [
+        "15 January",
+        "The Take, Bunker, The Beekeeper 2, Children of Blood and Bone"
+       ],
+       [
+        "22 January",
+        "Animal Friends"
+       ],
+       [
+        "29 January",
+        "Slayground, horror from A24"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Which January film is yours?",
+     "dek": "Four more releases, sorted by the mood you are in.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1485095329183-d0797cdc5676",
+      "alt": "An audience in a dark cinema facing a bright screen",
+      "by": "Jake Hills",
+      "page": "https://unsplash.com/photos/cinema-audience-in-dark-theater-23LET4Hxj_U"
+     },
+     "body": [
+      "You want to be swept away. Children of Blood and Bone opens on 15 January and will have IMAX showings. Tomi Adeyemi co-wrote it from her own novel, about a young woman, Zélie, trying to bring back the magic taken from her people. Thuso Mbedu plays her, with Viola Davis, Idris Elba, Cynthia Erivo and Chiwetel Ejiofor around her. Gina Prince-Bythewood directs. This is the big-screen pick of the month.",
+      "You want your brain switched off. The Beekeeper 2, same day. Jason Statham is back as Adam Clay, with Jeremy Irons. The studio is keeping the plot quiet, and you can probably guess it.",
+      "You want to laugh. Animal Friends, on 22 January, sends two fugitive animals on a road trip with a federal agent behind them. Ryan Reynolds, Jason Momoa and Aubrey Plaza are in the cast.",
+      "You want to be frightened. Slayground, on 29 January, is set in a haunted attraction where something goes properly wrong. Jeremy Saulnier made Green Room, so take the warning seriously.",
+      "As with everything here, these are US dates. Indian releases may differ."
+     ],
+     "sources": [
+      {
+       "name": "Tribe",
+       "url": "https://tribechat.com/blog/january-2027-movie-releases"
+      },
+      {
+       "name": "Film Countdown",
+       "url": "https://filmcountdown.com/january-2027"
+      }
+     ]
+    },
+    {
+     "title": "A double bill for a lazy Friday",
+     "dek": "Two films about smart people walking into beautiful houses.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1478720568477-152d9b164e26",
+      "alt": "A film projector switched on",
+      "by": "Jeremy Yap",
+      "page": "https://unsplash.com/photos/turned-on-projector-J39X2xX_8CQ"
+     },
+     "body": [
+      "Netflix adds a stack of older titles on 1 January, according to early listings, including Knives Out and David Fincher's The Game. They make an unexpectedly good pair. Check that both have reached Netflix India before you lay in the snacks.",
+      "Start with The Game, from 1997. Michael Douglas is a cold, rich banker whose brother buys him an odd birthday present: a game that won't explain its rules. His tidy life comes apart one detail at a time. It is glossy, paranoid and best watched knowing nothing more than that.",
+      "Follow it with Knives Out, which is the sorbet. A crime novelist dies after his birthday party, everyone in the family had a reason, and Daniel Craig arrives with an accent and a coin to flip. Ana de Armas, as the nurse who can't tell a lie, quietly walks off with the film.",
+      "One is about a man who controls everything. The other is about a family that thinks it owns everything. Neither ends the way the furniture suggests.",
+      "Start by eight and you will be in bed soon after midnight. Put the interval in the right place: tea after the first, ice cream before the second."
+     ],
+     "sources": [
+      {
+       "name": "Tribe",
+       "url": "https://tribechat.com/blog/january-2027-movie-releases"
+      }
+     ]
+    },
+    {
+     "title": "Make the living room feel like a cinema",
+     "dek": "No new equipment. Mostly, it's about the lights.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1535016120720-40c646be5580",
+      "alt": "An LED projector switched on, on a table",
+      "by": "Alex Litvin",
+      "page": "https://unsplash.com/photos/turned-on-led-projector-on-table-MAYsdoYpGuk"
+     },
+     "body": [
+      "A film at home loses to your phone for one reason: nothing about the room says this is different from scrolling. A few small changes fix that.",
+      "Kill the overhead light. Leave one lamp on behind the screen, not facing it. The picture looks deeper and your eyes tire less.",
+      "Then open the television's settings. Choose the mode called Cinema, Movie or Filmmaker, and turn off motion smoothing. That is the feature that makes expensive films look like a soap opera. The picture will seem dull for five minutes, and right after that.",
+      "Sort out the voices. If dialogue is muddy, look for a speech or clear-voice setting before you reach for the volume. Subtitles are not a defeat.",
+      "Pick the film before dinner. The half-hour spent browsing is where most movie nights die. Agree that whoever chooses gets no complaints, and take turns.",
+      "Phones go in another room. Not face down on the sofa. Another room.",
+      "And make real popcorn: a heavy pan with a lid, oil, a single layer of kernels, medium heat, and a shake now and then. Salt it while it is hot. It costs less than the parking at the multiplex."
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "art": "art/books.svg",
+   "alt": "A ginger cat asleep on a stack of books at a rainy window, beside a glass of chai",
+   "stories": [
+    {
+     "title": "Five novels for five kinds of tired",
+     "dek": "Pick by mood, not by what you feel you ought to have read.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1784331720198-bb8f01db6023",
+      "alt": "An open book in soft light",
+      "by": "Sebastian Schuster",
+      "page": "https://unsplash.com/photos/an-open-book-with-pages-and-text-in-soft-light-VRA6vWsDqBU"
+     },
+     "body": [
+      "Year-end lists are long and your weekend is not. So we took the critics' favourites of 2026 and sorted five by the state you are likely to be in when you finally sit down.",
+      "## Tired of being sensible: Cool Machine by Colson Whitehead",
+      "Ray Carney sells furniture in Harlem and is only slightly crooked, or so he tells himself. We met him in Harlem Shuffle, he got in deeper in Crook Manifesto, and this book closes the trilogy in the 1980s. Whitehead has won the Pulitzer twice for serious novels. These are the ones where you can hear him enjoying himself.",
+      "You could start here, but it is more fun to begin with the first. Think of it as three weekends sorted.",
+      "## Tired of the news: Exit Party by Emily St. John Mandel",
+      "It is 2031, and a civil war has broken up the United States. That sounds like more news, but Mandel has a gift for finding calm in a catastrophe. She did it with a pandemic in Station Eleven, years before the real one. The critics describe this one as literary writing with a thriller's grip, and some jokes.",
+      "## Tired of people: Whistler by Ann Patchett",
+      "A married teacher finds her long-lost stepfather again after a close friend dies. Little explodes. Patchett writes about decent people trying to do right by each other, which is rarer in fiction than murder. It is one for a long, quiet Sunday.",
+      "## Missing people: Stations by Louise Kennedy",
+      "Two Irish teenagers, both outsiders, move to London together and slowly lose each other. Decades later one goes looking for the other, who has fallen into addiction and poverty. Kennedy's earlier novel, Trespasses, was tender and unsparing in the same breath. Have someone in mind to message afterwards.",
+      "## Too tired for a novel: Python's Kiss by Louise Erdrich",
+      "Short stories, about small moments that only make sense much later. One before bed is a complete experience. That still counts as reading, and don't let anyone tell you otherwise.",
+      "## How to actually finish one",
+      "Give any book fifty pages. If you are still checking the page number, stop without guilt. Leave the phone in another room for the first ten minutes, because that is when you're most likely to reach for it. Keep the book where you usually sit, not where you usually keep books."
+     ],
+     "sources": [
+      {
+       "name": "Orange County Register, via The Recorder",
+       "url": "https://www.recorderonline.com/features/entertainment_news/75-best-books-and-notable-novels-and-nonfiction-of-2026/article_e630ed72-4659-5e10-ba61-10f2b1cccbe2.html"
+      }
+     ],
+     "box": {
+      "title": "Which one tonight",
+      "rows": [
+       [
+        "A bit of crime",
+        "Cool Machine"
+       ],
+       [
+        "A fast plot",
+        "Exit Party"
+       ],
+       [
+        "A quiet Sunday",
+        "Whistler"
+       ],
+       [
+        "An old friendship",
+        "Stations"
+       ],
+       [
+        "Twenty minutes",
+        "Python's Kiss"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "True stories that read like thrillers",
+     "dek": "Two of 2026's most praised non-fiction books begin with a mystery and end with a family.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1556791019-0128aa6892f8",
+      "alt": "A person beside books and eyeglasses",
+      "by": "Ellie Ellien",
+      "page": "https://unsplash.com/photos/person-besides-books-and-eyeglasses-aaahLCYVPA4"
+     },
+     "body": [
+      "Patrick Radden Keefe starts London Falling with a teenager's fatal fall from a building in London, and with parents who want to know what really happened. He follows them as they search. If you read Say Nothing, on the Troubles in Northern Ireland, or Empire of Pain, on the family behind OxyContin, you know his method. He begins with one human question, then keeps opening doors until you can see the whole house.",
+      "Robert Kolker works in a similar way. His Hidden Valley Road followed a family of twelve children, six of whom developed schizophrenia. The Vanishing Family is a companion to it. This time the subject is a genetic mutation linked to early dementia, and what it does to one large family in the American Midwest.",
+      "Part of it is scientific detective work. The harder part is what the relatives have to decide: whether to be tested, who to tell, how to plan a life around an answer. The Boston Globe put it among its best books of the year.",
+      "Neither is light. Both are hard to put down, and they stay with you in a useful way. If you want one for a flight, take the Keefe. If you want one to talk about, take the Kolker."
+     ],
+     "sources": [
+      {
+       "name": "Orange County Register, via The Recorder",
+       "url": "https://www.recorderonline.com/features/entertainment_news/75-best-books-and-notable-novels-and-nonfiction-of-2026/article_e630ed72-4659-5e10-ba61-10f2b1cccbe2.html"
+      },
+      {
+       "name": "The Boston Globe",
+       "url": "https://www.bostonglobe.com/2026/12/21/arts/best-books-2026/"
+      }
+     ]
+    },
+    {
+     "title": "A dinner party of a shortlist",
+     "dek": "The Baillie Gifford Prize put Alexander the Great and Barbara Cartland in the same room.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1557078905-de94225df803",
+      "alt": "An opened book on white",
+      "by": "Debbie Tea",
+      "page": "https://unsplash.com/photos/opened-white-b-XQD-eLInH6s"
+     },
+     "body": [
+      "Prize shortlists for fiction can feel like homework. The Baillie Gifford, for non-fiction, tends to feel like eavesdropping. Its 2026 shortlist had some excellent company.",
+      "Edmund Richardson's Alexander: God, King, Man takes on Alexander the Great, a man buried under two thousand years of other people's opinions.",
+      "Nicholas Boggs's Baldwin: A Love Story looks at James Baldwin, the American novelist and essayist, through the people he loved. If you have only met Baldwin in quotations online, begin with his own The Fire Next Time. It is short, and it will rearrange your afternoon.",
+      "Then there is The Great Dictator by Matthew Sweet, a life of Barbara Cartland, queen of the romance novel. She dictated her books at an astonishing rate, which explains the joke in the title.",
+      "Three lives, three completely different ideas of ambition. One wanted the world, one wanted the truth, and one wanted a happy ending by Thursday.",
+      "A good way to use a list like this is to pick the subject you care about least. A great writer on a topic you'd never choose is the best bargain in a bookshop."
+     ],
+     "sources": [
+      {
+       "name": "Five Books",
+       "url": "https://fivebooks.com/books/best-books-2026/"
+      }
+     ]
+    },
+    {
+     "title": "How to read more without trying very hard",
+     "dek": "No challenge, no tracker, no two pages of guilt at midnight.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1681287584712-2df730c0b28b",
+      "alt": "A person reading a book on a couch",
+      "by": "Worshae",
+      "page": "https://unsplash.com/photos/a-person-reading-a-book-on-a-couch-FB5ovczPM7o"
+     },
+     "body": [
+      "Every January, people promise to read fifty books and finish four. The number is the problem. It turns a pleasure into a target, and you have enough of those at work.",
+      "Try a time instead. Twenty minutes, attached to something you already do: the first chai, the train, the stretch between the gym and dinner. At a normal pace that is around fifteen pages, or a book every three weeks or so. You never have to be heroic.",
+      "Keep two going at once. One should ask something of you and one should ask nothing. On a bad day you pick up the easy one, and the habit survives.",
+      "Use your ears. An audiobook on a commute is not cheating. Memoirs are especially good, because the author often reads them.",
+      "Buy fewer and borrow more. An unread pile starts to look at you. Three books waiting is exciting. Thirty is a debt.",
+      "Talk about it. Tell one friend what you're reading, badly and briefly. It fixes the book in your mind better than any note.",
+      "And quit freely. Nobody is marking this. The best reader you know has abandoned more books than you have started."
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "wellness",
+   "name": "Wellness",
+   "art": "art/wellness.svg",
+   "alt": "A sleeper whose quilt turns into moonlit hills with a walker on the path",
+   "stories": [
+    {
+     "title": "Walk to sleep better. Lift to feel like you did",
+     "dek": "A new review of 84 trials suggests that different kinds of exercise help sleep in different ways.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1766102925604-c8358adab43f",
+      "alt": "A man walking along a sunlit forest path",
+      "by": "chrli",
+      "page": "https://unsplash.com/photos/man-walking-through-a-sunlit-forest-path-NP7DfxARMFw"
+     },
+     "body": [
+      "Exercise is good for sleep. You knew that. The more useful question is which exercise, and a review published online on 26 December in the Journal of Sleep Research has a go at it.",
+      "## What they did",
+      "The researchers, from the China University of Geosciences, pooled 84 randomised trials covering 8,548 people. All of them had sleep disorders. A method called network meta-analysis let them compare types of exercise that had never been tested side by side.",
+      "## What they found",
+      "Walking, running, other aerobic exercise and mind-body practices improved sleep as instruments measure it. Resistance training did more for how well people felt they had slept. Relaxation exercises alone had only limited effects.",
+      "Neither kind of result is the lesser one. A tracker can tell you that you slept well while you feel terrible, and you have to live in the second opinion.",
+      "## What didn't change",
+      "Total hours. Exercise made time in bed more efficient, not longer. If you are short of sleep because you go to bed at one, no squat will fix that. The dull answer, an earlier bedtime, is still the answer.",
+      "## What to do with it",
+      "The study does not support an exact dose or time of day, so treat this as common sense and not a prescription. Mix the two. Walk on most days, and make it brisk enough that talking takes some effort. Lift something two days a week. If your evenings belong to the gym, keep the hardest effort early in the session and let the last part be easy.",
+      "Then watch for two or three weeks, not two or three nights. One bad night means nothing.",
+      "## When it isn't about exercise",
+      "Everyone in these trials had a diagnosed problem, so good sleepers may notice less. And some sleep problems need more than a walk. If you struggle on most nights for weeks, snore heavily, wake up gasping, or feel sleepy at the wheel, see a doctor. We can't diagnose you from a magazine, and neither can your watch."
+     ],
+     "sources": [
+      {
+       "name": "PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43242337"
+      },
+      {
+       "name": "GSM News",
+       "url": "https://gsmglobalnews.com/article/d20261226-sub15508-sleepexercise1.html"
+      }
+     ],
+     "box": {
+      "title": "The review in brief",
+      "rows": [
+       [
+        "Trials",
+        "84"
+       ],
+       [
+        "People",
+        "8,548, all with sleep disorders"
+       ],
+       [
+        "Helped measured sleep",
+        "Walking, running, aerobic, mind-body"
+       ],
+       [
+        "Helped felt sleep",
+        "Resistance training"
+       ],
+       [
+        "Didn't change",
+        "Total hours asleep"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "If your only gym slot is at night",
+     "dek": "Late exercise isn't the villain. Hard exercise, very late, might be.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1771011521821-e3d984f30522",
+      "alt": "A person walking on a path at sunset",
+      "by": "Rafael Garcin",
+      "page": "https://unsplash.com/photos/a-person-walks-on-a-path-at-sunset-Sy4JcBGW9cU"
+     },
+     "body": [
+      "Plenty of people finish work at half past seven and train after that. Then they read that evening exercise ruins sleep, and feel that they can't win.",
+      "Here is the fuller picture. An analysis of about four million nights found that the harder the workout and the closer to bedtime, the worse people slept. They slept less, their heart rate stayed higher, and quality dropped. It was a pattern in tracker data, so it shows a link and doesn't prove a cause.",
+      "But notice what it says. The trouble was strain plus lateness, not evenings. A moderate session that ends a couple of hours before bed is a different thing from sprints at ten.",
+      "So arrange the week around it. Put the heaviest day on a weekend morning. On weeknights, do your main lifts first, while you're fresh, and drop the finisher. Spend the last ten minutes walking and stretching.",
+      "Afterwards, take a warm shower, not an icy one. Eat something, but not a feast. Dim the lights on the way home, so to speak: the bright phone screen in the locker room is not helping.",
+      "And if the choice is a late workout or none at all, go. Just go easier."
+     ],
+     "sources": [
+      {
+       "name": "Mind Body Dad",
+       "url": "https://www.mindbodydad.com/newsletter-archive-list/december-2026"
+      }
+     ]
+    },
+    {
+     "title": "Six moves, no gym",
+     "dek": "A simple strength session for the living-room floor.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1774866563481-d9a5793de1b7",
+      "alt": "A peaceful park path with benches at sunset",
+      "by": "Mark Ashford",
+      "page": "https://unsplash.com/photos/a-peaceful-park-path-with-benches-and-trees-at-sunset-z1mgnRfwJrc"
+     },
+     "body": [
+      "The World Health Organization suggests that adults do 150 to 300 minutes of moderate activity a week, plus muscle work on two or more days. Most of us manage some of the first and skip the second. This fixes the second in about 25 minutes.",
+      "Squat to a chair, ten times. Sit back, touch the seat, stand up.",
+      "Push-ups, eight times. Hands on a table or the sofa edge if the floor is too much.",
+      "Backpack row, ten each side. Put some books in a bag, lean on a chair, and pull the bag to your hip.",
+      "Glute bridge, twelve times. Lie on your back with your feet flat, and lift your hips.",
+      "Reverse lunge, eight each side. Hold the wall if you wobble.",
+      "Plank, for as long as your back stays flat. Twenty seconds is fine.",
+      "Rest a minute and go round again. Three rounds is plenty. When it feels easy, slow down the lowering part before you add weight.",
+      "Leave a day between sessions. Muscles aching the next day is normal, but sharp or joint pain is a sign to stop. If you have a heart condition, an injury, or haven't exercised in a long while, check with a doctor first."
+     ],
+     "sources": [
+      {
+       "name": "World Health Organization",
+       "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+      }
+     ]
+    },
+    {
+     "title": "The real shutdown button",
+     "dek": "Good sleep makes better work. It starts with ending the day properly.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a",
+      "alt": "A lamp beside a white pillow",
+      "by": "Rhema Kallianpur",
+      "page": "https://unsplash.com/photos/gray-table-lamp-beside-white-bed-pillow-uocSnWMhnAs"
+     },
+     "body": [
+      "A new review in Frontiers in Public Health sets out what most of us have learned the hard way. Poor sleep dulls attention, slows reactions and weakens decisions. It reports that workers with sleep problems faced a 62 per cent higher risk of injury, across more than 268,000 people.",
+      "You may not operate a crane, but you do send emails.",
+      "The trouble is that work rarely ends. It fades, with one more message at ten and a quick look at eleven. Try giving it an edge.",
+      "Ten minutes before you stop, write down what is unfinished and the first thing you'll do tomorrow. Your mind lets go of things more easily once they are parked somewhere.",
+      "Then do something with your body that says the day is over. Change your clothes. Walk round the block. Cook.",
+      "Take work email off the phone's first screen, or off the phone. If that is impossible, choose one time in the evening to check, and keep it.",
+      "An hour before bed, go dim and boring. Lower lights, no news, nothing that can start an argument. If you're still awake after twenty minutes or so, get up, read something dull, and try again.",
+      "None of this is new. It works on the nights you do it."
+     ],
+     "sources": [
+      {
+       "name": "GSM News",
+       "url": "https://gsmglobalnews.com/article/d20261217-sub14881-sleepwork1.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lifestyle",
+   "name": "Lifestyle",
+   "art": "art/lifestyle.svg",
+   "alt": "A warm living room with green handmade tiles, a dark wood sideboard, a brass lamp and an orange armchair",
+   "stories": [
+    {
+     "title": "Good news: you may now hide your clutter",
+     "dek": "Designers are done with open shelves and pale wood. Your home can stop posing.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1787238347818-6c016f07f770",
+      "alt": "A potted plant and a vintage radio on a dark wooden cabinet",
+      "by": "Benjamin Chambon",
+      "page": "https://unsplash.com/photos/vintage-radio-and-plant-on-cabinet-t76rtvhWiFo"
+     },
+     "body": [
+      "For years, the fashionable kitchen had open shelves, six matching bowls and nobody living in it. That is over. In Apartment Therapy's latest survey of designers, 93 per cent prefer closed cabinets. You may shut the door on the pressure cooker with a clear conscience.",
+      "## The wood gets darker",
+      "The same survey found that 85 per cent expect mid-tone and deeper woods to keep beating the pale kind in 2027. They call it brunette wood. In India we call it the old cupboard. If there is a heavy piece of sheesham or teak in the family that everyone keeps offering you, this is the year to say yes.",
+      "## The walls get warmer",
+      "Seventy per cent and more choose zellige, the uneven, handmade-looking Moroccan tile, over plain subway tile. Brass beats polished nickel. Color drenching, which means one deep shade carried over the walls, trim and ceiling, is still on the rise. All of it points the same way: rooms with some warmth and a few flaws.",
+      "## How to join in on a normal budget",
+      "Start with light, because it changes everything else. Swap cold white bulbs for warm ones, around 2700K on the box. Use two or three lamps in place of one bright ceiling light. That alone will make the room look more expensive.",
+      "Next, hide things. One closed cabinet or a few lidded baskets do more for a small flat than any amount of styling. Keep one open surface clear, and put a single object on it that you like.",
+      "Then paint one small space all the way round: the entrance, the study corner or the bathroom. Deep green, rust and oxblood are all forgiving. If you rent, ask first, or do it with a large rug and curtains.",
+      "Last, buy one old thing. Second-hand furniture markets, such as Jogeshwari's Oshiwara in Mumbai, reward a slow Saturday and a measuring tape. Check the joints, open every drawer, smell the inside, and bargain kindly.",
+      "You don't need a renovation. You need warm bulbs, a door to close, and a free morning."
+     ],
+     "sources": [
+      {
+       "name": "Apartment Therapy",
+       "url": "https://www.apartmenttherapy.com/home-decor-stylish-homes-will-have-in-2027-37703294"
+      }
+     ],
+     "box": {
+      "title": "What designers voted for",
+      "rows": [
+       [
+        "Closed cabinets",
+        "93%"
+       ],
+       [
+        "Natural wood panelling",
+        "87%"
+       ],
+       [
+        "Darker wood",
+        "85%"
+       ],
+       [
+        "Zellige tile",
+        "Over 70%"
+       ],
+       [
+        "Brass fixtures",
+        "61%"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "A corner with nothing to scroll",
+     "dek": "The screen-free den is a trend for 2027. You can make one with a chair.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1761590127383-1c15a79803e7",
+      "alt": "A dimly lit room with a vintage lamp and flowers",
+      "by": "Caroline Badran",
+      "page": "https://unsplash.com/photos/a-dimly-lit-room-with-a-vintage-lamp-and-flowers-9neY3OgiykM"
+     },
+     "body": [
+      "Forbes counts the digital-detox living room among the interiors ideas that will last through 2027. In a large house, that means a whole room without a television. In a Mumbai flat, it means a corner. The corner works just as well.",
+      "Choose the spot with the best light, or the one furthest from a socket. That second part is not an accident.",
+      "Put in one comfortable chair, not the one that collects laundry. Add a lamp you can reach without standing up, and a small table big enough for a cup and a book.",
+      "Then give your hands something to do. A few magazines, a pack of cards, a sketchbook, an instrument you used to play. Boredom is what sends you back to the phone, so plan for it.",
+      "Now the rule. Phones live in a basket by the door, or on charge in the kitchen. If you're expecting a call, turn the ringer on and walk to it, as people did in 1995.",
+      "Don't make it a project of self-improvement. No one has to meditate here. The point is to have one place at home that never asks you for anything.",
+      "Try it for half an hour on Sunday evening. The first ten minutes are itchy. After that it's lovely."
+     ],
+     "sources": [
+      {
+       "name": "Forbes",
+       "url": "https://www.forbes.com/sites/amandalauren/2026/12/22/12-interior-design-trends-that-are-here-to-stay-in-2027-according-to-designers/"
+      }
+     ]
+    },
+    {
+     "title": "Save the table",
+     "dek": "Refinishing old furniture is back. A small piece is a good weekend's work.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1640924011945-2f7f2b83d08c",
+      "alt": "A wooden table with a plant on top",
+      "by": "Bruno Guerrero",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-wooden-table-with-a-plant-on-top-of-it-SxCCjP9r0rI"
+     },
+     "body": [
+      "Yelp's forecast for 2027 sees more people reviving the furniture they own, and signing up for classes to make things by hand. It is cheaper than buying new, and you end up with a story instead of a delivery slot.",
+      "Start with something small and solid: a stool, a side table, a tray. Avoid anything carved, anything valuable, and anything with old flaking paint, which can contain lead.",
+      "Clean it with a damp cloth and a little mild soap, and let it dry overnight.",
+      "Sand it lightly, always along the grain. Use a medium paper first, around 120 grit, then a fine one, around 220. You are removing the tired surface, not the character. Wear a mask and open the windows.",
+      "Wipe away every trace of dust.",
+      "Rub in a thin coat of furniture oil or wood stain with an old cotton cloth. Leave it for the time given on the tin and wipe off what hasn't soaked in. Let it dry, then do it again. Two thin coats beat one thick one.",
+      "One warning that matters: cloths soaked in oil can heat up and catch fire by themselves. Lay them flat outdoors to dry completely before you throw them away.",
+      "Finish with wax and a lot of rubbing. Then put a plant on it and wait for someone to ask."
+     ],
+     "sources": [
+      {
+       "name": "Forbes",
+       "url": "https://www.forbes.com/sites/jamiegold/2026/11/30/5-home-design-and-decorating-predictions-for-2027-from-new-trend-report/"
+      }
+     ]
+    },
+    {
+     "title": "In defence of chairs that don't match",
+     "dek": "The full dining set is on its way out. Your odd chairs just became a decision.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1759774310455-80dba1348cbd",
+      "alt": "A living room with yellow armchairs and a fireplace",
+      "by": "Magic Fan",
+      "page": "https://unsplash.com/photos/elegant-living-room-with-yellow-armchairs-and-fireplace-NA2OV1OAGs8"
+     },
+     "body": [
+      "One designer's list of things to leave behind in 2026 includes the perfectly matching dining set. The advice is to be creative and mix. For anyone whose table is surrounded by survivors from three different homes, this is wonderful news.",
+      "There is a difference between mixed and random, though, and it comes down to having one thing in common.",
+      "It can be colour. Four unrelated chairs painted the same deep green look like a set with a past.",
+      "It can be material. All wood, in different shapes. Or all cane.",
+      "It can be height. This one is not optional. Keep the seats within two or three centimetres of each other, or someone will spend dinner looking up at everyone else.",
+      "The easiest version is pairs. Two chairs of one kind at the ends, four of another along the sides. Or swap one side for a bench, which also seats the extra cousin.",
+      "Test before you buy. Sit for ten minutes, not ten seconds. A beautiful chair that empties the table by nine is a bad chair.",
+      "Tie it together with matching cushions if it still looks accidental. Then stop fiddling. The best dining rooms look as if people keep turning up."
+     ],
+     "sources": [
+      {
+       "name": "Yahoo Shopping",
+       "url": "https://shopping.yahoo.com/home-garden/home-decor/articles/6-home-trends-designers-ready-145600705.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sex",
+   "name": "Sex & relationships",
+   "art": "art/sex.svg",
+   "alt": "A couple in silhouette at a window at night, in a dim room with wine glasses and a loosened tie on the bed",
+   "stories": [
+    {
+     "title": "Desire doesn't die. It changes how it arrives",
+     "dek": "If you've stopped wanting sex out of nowhere, that may be the most normal thing about your relationship.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1648415198825-7c805bfa043e",
+      "alt": "A dimly lit room with a bed and two lamps",
+      "by": "Luwadlin Bosman",
+      "page": "https://unsplash.com/photos/a-dimly-lit-room-with-a-bed-and-two-lamps-g1kSmrogixY"
+     },
+     "body": [
+      "At the start, wanting each other takes no effort. It turns up in lifts, in meetings, halfway through dinner. Then a few years pass, and one night you notice that it hasn't turned up on its own for a while. Most people reach for the worst explanation. There is a better one.",
+      "## Two kinds of wanting",
+      "Researchers separate spontaneous desire, which appears uninvited, from responsive desire, which appears once something has begun: a hand on the back of the neck, a long kiss, skin. The idea goes back to the clinician Rosemary Basson, who described people starting from neutral, open to closeness, and finding that the wanting follows.",
+      "In a survey of Portuguese women, nearly a third of the partnered women who got aroused easily said desire usually came only after arousal had started. Starting sex without feeling desire first was far more common after ten years together than in the first year. Men experience it too. Neither kind is better, and plenty of people have both.",
+      "So the useful question isn't whether you were thinking about it all day. It's whether, once you are there and unhurried, you're glad to be.",
+      "## The accelerator and the brake",
+      "Low desire is often less about a missing spark than about a foot on the brake. The research keeps finding the same ones: poor sleep, stress, resentment over who does the housework, unspoken conflict, and pain. A new set of lingerie doesn't fix any of those. A fair division of the dishes might.",
+      "## The case for planning it",
+      "Planned sex sounds like a dentist's appointment. Yet in an experiment with 514 parents of young children, those encouraged to rethink that prejudice and plan for intimacy reported more sex, and more desire, two weeks later than a comparison group. Two weeks is a short time, but the logic is sound. You planned your first dates as well. That was half the pleasure.",
+      "What you plan is the time, not the act. An evening with the door shut, the phones elsewhere and no obligation to finish anything. Flirt about it on the day. Let the message sit there, being read.",
+      "## How to say it",
+      "Talk about it with your clothes on, away from the bedroom, and start with what you like. \"I love it when you\" gets you further than \"you never\". Ask what helps your partner switch off, and what helps them switch on. They are different questions, and most couples have only ever asked the second.",
+      "And both people have to want to be there. Being open to desire arriving is not the same as going along with something. Either of you can stop at any point, without a debate.",
+      "## When to get help",
+      "See a doctor if desire drops suddenly, if sex hurts, if there is bleeding, if it began with a new medicine, or if it comes with low mood. New erection problems are also worth a proper check-up, because they can be an early sign of heart or blood-vessel trouble. If you feel pressured or unsafe, that is not a desire problem, and you deserve support with it."
+     ],
+     "sources": [
+      {
+       "name": "Welltory research review",
+       "url": "https://welltory.com/blog/responsive-desire-long-relationship"
+      },
+      {
+       "name": "Desire In Real Life",
+       "url": "https://desireinreallife.substack.com/p/myths-we-believe-about-sex-and-long"
+      }
+     ],
+     "box": {
+      "title": "Worth trying tonight",
+      "rows": [
+       [
+        "Take away the goal",
+        "An hour of touch that needn't lead anywhere"
+       ],
+       [
+        "Find the brake",
+        "Each name one thing that kills the mood"
+       ],
+       [
+        "Plan the time",
+        "One evening this week, door shut"
+       ],
+       [
+        "Say it plainly",
+        "One thing you'd like more of"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "The orgasm gap, honestly",
+     "dek": "Straight men and straight women are not having the same evening. The reason is no mystery.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1541679368093-5c967ac6de11",
+      "alt": "Two people holding hands",
+      "by": "Gift Habeshaw",
+      "page": "https://unsplash.com/photos/V1sB2VwLNLQ"
+     },
+     "body": [
+      "In a large American study, about 95 per cent of heterosexual men said they usually or always had an orgasm with a partner. For heterosexual women the figure was 65 per cent.",
+      "It's tempting to call that biology. The evidence points at technique, or rather at the script. In a survey of just over a thousand women, only 18 per cent said intercourse alone was enough for them to climax. The rest needed, or did better with, clitoral touch. Yet the usual script treats everything else as a warm-up and intercourse as the event.",
+      "So rewrite the order of events. What gets called foreplay is, for many women, the main course. Hands and mouths are not a preliminary round. Slow down well past the point that feels slow. When something is working, keep doing exactly that. The urge to go faster or harder is usually yours, not hers.",
+      "Ask. \"Like this, or softer?\" is a very good sentence. So is showing someone with your own hand.",
+      "Then drop the scoreboard. An orgasm is a lovely thing to happen and a terrible thing to be assigned. Pressure is one of the most reliable ways to prevent one, and it's the reason people fake it. If you have been faking, you don't need to confess to every past occasion. Just stop, and say what you'd like tonight.",
+      "These are self-reported figures from American samples, so don't treat them as exact. The direction is hard to argue with."
+     ],
+     "sources": [
+      {
+       "name": "Desire In Real Life",
+       "url": "https://desireinreallife.substack.com/p/myths-we-believe-about-sex-and-long"
+      }
+     ]
+    },
+    {
+     "title": "How much sex is enough?",
+     "dek": "There is a number in the research. It's smaller than you fear, and it isn't a target.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1587666422187-765f31064eef",
+      "alt": "Silhouettes of two people on a seashore at sunset",
+      "by": "Takrim Ahmed",
+      "page": "https://unsplash.com/photos/1WctB6GrIbU"
+     },
+     "body": [
+      "Everyone believes that other couples are doing it more. So here is the calmest finding in the field. Across studies covering more than 30,000 people, wellbeing rose with how often couples had sex, then levelled off at about once a week. More than that did no harm. It just didn't add happiness.",
+      "It's an average, and a link. It does not mean that a couple content with once a month has a problem, or that a weekly quota will rescue an unhappy one.",
+      "What does cause trouble is a gap. In a British national survey, around one in four people said that they and their partner didn't share the same level of interest. Bigger gaps go with more conflict and less satisfaction. A gap is also almost guaranteed over a long relationship, because two people's sleep, stress and hormones will not stay in step for twenty years.",
+      "The usual trap goes like this. One person asks, the other declines, the first feels unwanted, the second feels hunted, and soon neither dares to kiss in the kitchen in case it is taken as an opening bid.",
+      "Break it by bringing back touch that leads nowhere. Say so out loud: this is only a kiss. Let the person with lower desire start things, at their own pace. If you're the one saying no, offer a when, but only if you mean it.",
+      "Couples who handled a mismatch together, by talking or finding some other way to be close, tended to be more satisfied than those who dealt with it alone."
+     ],
+     "sources": [
+      {
+       "name": "Welltory research review",
+       "url": "https://welltory.com/blog/responsive-desire-long-relationship"
+      }
+     ]
+    },
+    {
+     "title": "The cure for boredom is not more time together",
+     "dek": "Couples do better when they do something new. The bedroom counts, but so does a dance floor.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1514446750685-c27ac87a4403",
+      "alt": "Two people linking little fingers",
+      "by": "Hunter Newton",
+      "page": "https://unsplash.com/photos/vptuRAtlLX4"
+     },
+     "body": [
+      "The pandemic ran an experiment no ethics board would have approved: it shut couples in together for months. Researchers followed more than 850 people in 33 countries, and 188 couples in the US and Canada. The extra hours alone did not bring them closer.",
+      "What helped was using the time for something new or absorbing. Couples who did were less bored. Less boredom went with more satisfaction, more passion, and less interest in anyone else. The study, led by Rhonda Balzarini of Texas State University, appears in the Archives of Sexual Behavior.",
+      "It makes sense if you remember how you met. You were both slightly nervous, slightly dressed up, and paying attention. Novelty brings that attention back. You see the person across the table as someone separate from you again, and wanting needs a little distance.",
+      "So be beginners together. Take a class you will both be bad at. Go to a part of the city neither of you knows and get dinner there. Travel by the slow train. Meet at a bar and arrive separately.",
+      "In bed, novelty needn't mean equipment. A different room. The lights on, or off. A change in who leads. Each of you writes down three things you're curious about, you swap lists, and you talk only about the ones that appear on both.",
+      "The study followed people and didn't assign them to groups, so take it as a strong hint and not a law. As homework goes, it's hard to complain."
+     ],
+     "sources": [
+      {
+       "name": "Texas State University",
+       "url": "https://news.txst.edu/research-and-innovation/2026/sharing-new-experiences-could-be-key-to-stronger-relationships.html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

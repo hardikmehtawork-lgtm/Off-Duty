@@ -2,10 +2,24 @@
 
 Static site. `index.html` reads `editions/index.json` and renders `editions/YYYY-MM-DD.json`. Never edit or delete a past issue or any art it uses.
 
-1. Date the issue with Friday's date in IST. Copy the shape of the newest edition file exactly.
-2. Seven sections, in this order, with these ids: travel, food, films, books, wellness, lifestyle, sex. Each has one feature (4 short paragraphs), one fact box (4-5 rows), and 3 picks.
-3. Use reputable, recent sources: news from the last two weeks where the section allows, otherwise something timely for the coming weekend. Open every source you cite. Every feature and pick needs a working https link. Don't repeat a subject from the last 8 issues.
-4. Write in your own words: warm, dry, short sentences, for a busy professional in Mumbai. No copied sentences. Say when a survey was paid for by a brand, when a study shows only a link, and when dates are US dates.
-5. "Sex & relationships" is written like a mainstream magazine: relationships, intimacy, sexual health and research. Never explicit.
-6. Pictures are original flat illustrations, 1600x900 SVG, saved as `art/YYYY-MM-DD-<id>.svg` and named in the edition's `art` field with real `alt` text. Match the existing drawings: mango #ffc22e, hibiscus #e8336d, sea #0b7a8f, plum #2b1033, leaf #1f8562. No real people, characters, logos, book covers or film posters. Draw a new one for each feature and look at it before publishing.
-7. Validate the JSON, preview at 390px and 1280px wide, add the date to `editions/index.json`, commit `Issue <date>` and push to `main`.
+**The reader** wants to read everything here, without going to other websites. Source links are for checking, never the only way to get the point. Every story must be complete and useful on its own.
+
+## Shape
+1. Date the issue with Friday's date in IST. Copy the JSON shape of the newest edition exactly.
+2. Seven sections, in this order, with these ids: travel, food, films, books, wellness, lifestyle, sex.
+3. Each section has 4 `stories`. The first is the lead: 450-700 words, with 3-6 subheadings (body lines starting `## `) and a `box` of 4-5 facts. The other three: 200-300 words each. Practical detail beats general comment: steps, recipes, routes, prices, what to order, what to skip.
+
+## Content
+4. Reputable, recent sources: news from the last two weeks where the section allows, otherwise something timely for the weekend. Open every source you cite. Don't repeat a subject from the last 8 issues.
+5. Own words: warm, dry, short sentences, for a busy professional in Mumbai. No copied sentences. Say when a survey was paid for by a brand, when a study shows only a link, and when dates are US dates.
+6. **Travel is about places, not stays.** Keep stays to one short paragraph, mid-range: comfortable and well located, roughly Rs 2,500-6,500 a night in India. Never feature luxury hotels, and don't go bare-bones either. Restaurants and shopping follow the same middle path.
+7. **Sex & relationships is for adults** and should read that way: frank, grown-up, well researched and sensual in tone, on desire, technique, communication, consent and sexual health. No cute or childish jokes or pictures. Not pornographic: no explicit scenes or images. Include when to see a doctor where it matters.
+8. Health pieces are general reading, with a line on when to get help.
+
+## Pictures: both kinds, every issue
+9. Drawings: one original flat illustration per section, 1600x900 SVG, at `art/YYYY-MM-DD-<id>.svg`, with real `alt` text. Palette: mango #ffc22e, hibiscus #e8336d, sea #0b7a8f, plum #2b1033, leaf #1f8562. The sex section uses a dark, moody palette instead (wine, burgundy, lamplight). No real people, characters, logos, book covers or posters. Look at each one before publishing.
+10. Photos: one real photo per story, from Unsplash search pages (`https://unsplash.com/s/photos/<topic>`). Free photos only: the image address must start with `https://images.unsplash.com/photo-`; never use `plus.unsplash.com`. Copy the address, photographer and photo page exactly from the page; never guess one. Don't reuse a photo from the last 8 issues. No public figures, no children, nothing nude. Describe only what the photo's own description says; don't claim it shows a particular place unless the photo page says so.
+
+## Publish
+11. Validate the JSON. Open the page at 390px and 1280px wide, open several stories, and check nothing overflows.
+12. Add the date to `editions/index.json`, commit `Issue <date>` and push to `main`.
