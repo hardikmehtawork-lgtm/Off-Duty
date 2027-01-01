@@ -1,0 +1,1264 @@
+{
+ "date": "2027-01-02",
+ "name": "The First Saturday issue",
+ "cover": {
+  "line": "Nobody knows you here.",
+  "text": "The city Taiwan started in, a pot of pongal that should slump, subtitles worth reading, two weeks of resting for a marathon, one matching set that makes five outfits, and a stranger at the bar who knows exactly how you take your tea."
+ },
+ "sections": [
+  {
+   "id": "travel",
+   "name": "Travel & leisure",
+   "art": "art/2027-01-02-travel.svg",
+   "alt": "A harbour town at dusk with a red-roofed temple hung with lanterns, a brick fort on a hill and a small boat on the water",
+   "stories": [
+    {
+     "tag": "International",
+     "title": "Tainan, the city Taiwan started in",
+     "dek": "Dutch forts, a pirate's son, four-century-old streets and some of the best snacking in Asia. Go before the summer heat does.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1582557881844-12b774f6abb6",
+      "alt": "Red and white temple under a blue sky",
+      "by": "Packie Chen",
+      "page": "https://unsplash.com/photos/red-and-white-temple-under-blue-sky-during-daytime-ujHUGOl_5zY"
+     },
+     "body": [
+      "Most people who go to Taiwan see Taipei, eat a dumpling and come home pleased. They have missed the older half of the story. Tainan, in the south-west, was the island's capital for most of two centuries before Taipei was anybody's idea of a city. It is now a relaxed, low-rise place of temples, lanes and lunch counters, and it is happy to let Taipei have the skyscrapers.",
+      "## How it got here",
+      "The Dutch East India Company built Fort Zeelandia on the coast here in 1624, as a base for trading with China and Japan. In the early 1660s it was driven out by Koxinga, a commander loyal to China's fallen Ming dynasty and the son of a merchant pirate. His family's small kingdom lasted 22 years. Then the Qing dynasty took the island and ran it from Tainan, until the capital moved north in 1887. Japan ruled from 1895 to 1945 and left behind some handsome public buildings. You can walk through all four chapters in a day, and they are mostly within a short taxi ride of each other.",
+      "## What to see",
+      "Begin in Anping, by the old harbour. The fort is the headline, but the lanes behind it are better: brick houses, shrines and shops selling prawn crackers and candied fruit. In the centre, look for Chihkan Tower, which stands on the remains of a second Dutch fort, and the calm red courtyards of the Confucius Temple.",
+      "Then just go into temples. Tainan has hundreds, and they are in use. People come in on the way to work, light incense, ask a god about an exam and leave. Dress normally, keep your voice down, and don't photograph someone who is praying.",
+      "Outside town, boats go through the Sicao Green Tunnel, a channel roofed over by mangroves. Winter is a good time for it, and also for black-faced spoonbills, rare wading birds that spend the cold months on the mudflats nearby. The old Jingzijiao salt pans are free and glow at sunset.",
+      "## What to eat",
+      "Everything, in small amounts. Danzai noodles come in a bowl the size of your palm, with minced pork and a prawn. Milkfish soup is a local breakfast. Try eel noodles, oyster rolls and then fruit: Tai Cheng is a well-known fruit shop. Night markets take turns. Garden runs from Thursday to Sunday, Dadong on Monday, Tuesday and Friday. Vegetarians do well here, because Buddhist canteens are common.",
+      "## When to go",
+      "November to March is mild and mostly dry, with light-jacket evenings. Summer is hot and wet, and brings typhoons. Hotels fill up around Lunar New Year, which falls on 6 February in 2027. Two weeks after it, the Yanshui district marks the Lantern Festival by firing rockets at a crowd in helmets and thick clothes. It is a real tradition and a genuinely dangerous one. Watch it on a screen.",
+      "## Getting there, and the visa",
+      "Fly to Taipei with one stop, usually through South-East Asia or Hong Kong. The fast train takes about an hour and 45 minutes to Tainan, and then it's 20 minutes by taxi or local train to the centre. The slow train takes three hours or more.",
+      "Indian passport holders need a visa, with one useful exception. If you hold a valid visa or residence card from the US, UK, Schengen area, Japan, Canada, Australia, New Zealand or South Korea, or one that ended less than ten years ago, you can apply online for a travel authorisation certificate. It is valid for 90 days and lets you stay up to 30 days at a time. Other conditions apply, so read the official page first.",
+      "Stay near the Confucius Temple or in Anping, in a mid-range hotel or a converted old house. Allow three nights, and plan them around lunch."
+     ],
+     "sources": [
+      {
+       "name": "Taiwan Obsessed, Tainan guide",
+       "url": "https://www.taiwanobsessed.com/tainan-taiwan-guide/"
+      },
+      {
+       "name": "Taiwan Bureau of Consular Affairs, entry rules for Indian passports",
+       "url": "https://www.boca.gov.tw/cp-220-1885-b6ae7-2.html"
+      }
+     ],
+     "box": {
+      "title": "Tainan in brief",
+      "rows": [
+       [
+        "From Taipei",
+        "About 1 h 45 min by fast train"
+       ],
+       [
+        "Best months",
+        "November to March"
+       ],
+       [
+        "Time needed",
+        "Three nights"
+       ],
+       [
+        "Visa",
+        "Needed, unless you qualify for the online certificate"
+       ],
+       [
+        "Skip",
+        "The Yanshui fireworks, unless it's on a screen"
+       ]
+      ]
+     }
+    },
+    {
+     "tag": "International",
+     "title": "Karakol: skis, a mosque without nails and a very cold noodle",
+     "dek": "At the far end of a huge mountain lake in Kyrgyzstan is a small town where several Asias meet.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1551189496-17e968f1d52a",
+      "alt": "Landscape photograph of a mountain",
+      "by": "Vladimir Ivanov",
+      "page": "https://unsplash.com/photos/landscape-photography-of-mountain-8TUCgXlrVmY"
+     },
+     "body": [
+      "Karakol began in 1869 as a Russian army outpost, near the eastern end of Lake Issyk-Kul. Traders, explorers and refugees did the rest. About 84,000 people live here now: Kyrgyz, Russians, Uyghurs and Dungans, who are Chinese-speaking Muslims whose families fled over the mountains in the winter of 1877.",
+      "The Dungans gave the town its best building. Their wooden mosque, finished in 1910, was put up without nails and looks at first glance like a Chinese temple. The Soviets used it as a storehouse until 1947. Close by is a dark timber Russian cathedral from 1895, made of wood because an earthquake had flattened the stone one. Both are free to visit.",
+      "The Dungans also gave it lunch. Ashlan-fu is a bowl of cold noodles and starch jelly in a sour, spicy broth. Locals swear by it after a late night.",
+      "On Sundays, get up early for the animal market north of town, where sheep are discussed like second-hand cars. In winter the ski base is 20 minutes away, with about 20 kilometres of runs through forest and a day pass at roughly 10 to 15 dollars. From May to October, people come to hike, and to reach the hot springs at Altyn-Arashan.",
+      "Fly to Bishkek, usually with a stop, then take a shared taxi for five or six hours, at around 8 to 10 dollars a seat. Family guesthouses are the thing to book: warm, central, with a large breakfast.",
+      "Indians need a visa. A travel site lists an e-visa for stays up to 60 days, but warns that some applicants are asked for an invitation letter. Rules were revised in 2026, so check evisa.e-gov.kg before you pay for a flight."
+     ],
+     "sources": [
+      {
+       "name": "Visit Kyrgyzstan, things to do in Karakol",
+       "url": "https://visitkyrgyzstan.org/things-to-do-karakol/"
+      },
+      {
+       "name": "Wikiwand, Karakol",
+       "url": "https://wikiwand.com/en/articles/Karakol"
+      },
+      {
+       "name": "ixigo, Kyrgyzstan visa for Indians",
+       "url": "https://www.ixigo.com/visa-for-indians/kyrgyzstan-kg"
+      }
+     ]
+    },
+    {
+     "tag": "International",
+     "title": "Rome in January, when it belongs to the Romans",
+     "dek": "The queues shrink, the light is low and gold, and there is now a small ticket for one famous fountain.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1773590320601-b909dde1823d",
+      "alt": "Rooftops and domes of Rome under a cloudy sky",
+      "by": "Bernhard",
+      "page": "https://unsplash.com/photos/rooftops-and-domes-of-rome-under-a-cloudy-sky-2Mtik2K980Y"
+     },
+     "body": [
+      "Rome's trouble is that it has been the capital of something for most of 2,500 years, and nobody ever tidied up. A temple becomes a church. A stadium becomes a square. Once you notice the layers, you stop needing a list.",
+      "See three of them slowly. The Colosseum opened in AD 80 and could hold around 50,000 people, which makes it the ancestor of every badly behaved stadium crowd. The Pantheon, from about AD 126, still has the largest unreinforced concrete dome in the world, with a hole in the top that lets in the rain. And Piazza Navona keeps the exact shape of the racetrack buried under it.",
+      "One thing is new. Since 1 February 2026, visitors pay 2 euros to go down to the edge of the Trevi Fountain between 9 am and 10 pm. Looking from the square is still free, and so is late at night, which was always the best time.",
+      "Book the Colosseum and the Vatican Museums ahead, even now. January is cool, around 4 to 12 degrees, with some rain, so bring proper shoes for the cobbles.",
+      "Eat away from the monuments. Testaccio, once the slaughterhouse district, is where the plain Roman pastas belong: cacio e pepe, carbonara, amatriciana. Trastevere is prettier and busier. Coffee costs less if you drink it standing up.",
+      "Stay in Monti, Testaccio or Prati, in a small three-star place. There is a city tax per night on top. From Mumbai it is usually one stop. You need a Schengen visa, and appointments can take weeks, so apply early. Four days is right."
+     ],
+     "sources": [
+      {
+       "name": "Dolcevia, Rome's admission fees in 2026",
+       "url": "https://www.dolcevia.com/en/articles/new-admission-fees-rome-what-travellers-need-to-know-in-2026"
+      }
+     ]
+    },
+    {
+     "tag": "International",
+     "title": "Cusco: the capital under the capital",
+     "dek": "The Spanish built their city on top of the Incas' one. The Inca walls are the ones that don't fall down.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1769358730767-ea63216351b7",
+      "alt": "Plaza de Armas in Cusco with the cathedral and mountains",
+      "by": "Sophia Simoes",
+      "page": "https://unsplash.com/photos/plaza-de-armas-in-cusco-with-cathedral-and-mountains-pw7eT19wz4c"
+     },
+     "body": [
+      "Everyone goes through Cusco on the way to Machu Picchu. Stay. For about a century this was the centre of the largest empire in the Americas, and its plan, by the ruler Pachacuti after 1438, is said to trace the shape of a puma.",
+      "The Spanish arrived in November 1533, took the gold and put churches on the foundations. Then came the earthquake of 1650. Much of the new work fell. The Inca stone beneath, cut to fit without mortar, mostly didn't. You can see the join at Qorikancha, the sun temple with a convent sitting on it.",
+      "Walk up to Sacsayhuaman, the fortress whose stones are taller than you. Then drift down through San Blas, the craftsmen's quarter. The cathedral has paintings by local artists who quietly slipped their own world into Bible scenes. Have lunch at the market by San Pedro station: soup, fresh juice, a great many kinds of potato. Trout is good. So, if you're curious, is roast guinea pig.",
+      "The city is at 3,399 metres, and you will feel it. Take two easy days, drink water, go slowly with alcohol. A headache is common. Breathlessness at rest or confusion means going lower and seeing a doctor at once. If you have a heart or lung condition, ask yours first.",
+      "May to September is dry. January is green, cheaper and wet, usually in short downpours.",
+      "From India it is two stops or more to Lima, then a short flight. Indians generally need a visa. Holders of a US, UK, Canadian, Australian or Schengen visa with six months left are reportedly exempt, so get the Peruvian embassy to confirm it in writing. Choose a small mid-range hotel near the centre, with heating."
+     ],
+     "sources": [
+      {
+       "name": "Rough Guides, Cusco",
+       "url": "https://www.roughguides.com/destinations/south-america/peru/cusco-and-around"
+      },
+      {
+       "name": "HappyFares, Peru visa for Indians",
+       "url": "https://www.happyfares.in/blog/?p=16868"
+      }
+     ]
+    },
+    {
+     "tag": "India",
+     "title": "Bundi: the painted town Rajasthan forgot to advertise",
+     "dek": "A palace full of turquoise murals, more than fifty stepwells and very few selfie sticks.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1719656266036-8f6f31585c75",
+      "alt": "A body of water with a hill in the background",
+      "by": "Sanya Kakkar",
+      "page": "https://unsplash.com/photos/a-body-of-water-with-a-hill-in-the-background-fji2eOJ2ugk"
+     },
+     "body": [
+      "Jaipur has the crowds and Udaipur has the lake. Bundi, tucked into a fold of hills in the south-east, has the paintings. Artists here built a whole style of miniature, all monsoon skies, elephants and dense green gardens, and at the palace they put it straight on the walls.",
+      "Garh Palace was begun around 1607, and later rulers kept adding to it for three centuries. Go to the Chitrashala first, while the light is good, then to the Badal Mahal, with murals from the late 1600s. Above it is Taragarh fort, crumbling and overgrown, with the best view in town. Take a stick for the monkeys and someone who knows the path. One recent guide paid Rs 500 for the two together.",
+      "Then look down. Bundi has more than 50 stepwells, which stored water and also gave women somewhere cool to sit and talk. Raniji ki Baori, built by a queen in 1699, goes down about 150 feet between carved pillars. Dabhai Kund is a geometry lesson made of steps. See the 84-pillared cenotaph late in the day, when it is lit.",
+      "October to March is the time to go. By May it can be 45 degrees.",
+      "From Mumbai, take an overnight train to Kota, which is on the main line to Delhi. Buses leave Kota for Bundi every 15 minutes or so and take about 40 minutes. From Jaipur it's five hours by bus.",
+      "Stay in one of the old family havelis below the palace, roughly Rs 2,500 to 5,000 a night. Most sights are within two kilometres. Two nights, good shoes, and at least three glasses of somebody's famous chai."
+     ],
+     "sources": [
+      {
+       "name": "The Common Wanderer, guide to Bundi",
+       "url": "https://thecommonwanderer.com/blog/guide-to-bundi-things-to-do"
+      },
+      {
+       "name": "Wikivoyage, Bundi",
+       "url": "https://en.wikivoyage.org/wiki/Bundi"
+      }
+     ]
+    },
+    {
+     "tag": "India",
+     "title": "Majuli, an island that is being slowly taken back",
+     "dek": "Monks who dance, masks made of cane and mud, and a river that keeps editing the map.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1752584345269-f516d19c62c9",
+      "alt": "A fisherman paddles his boat under a cloudy sunrise",
+      "by": "Rohan Reddy",
+      "page": "https://unsplash.com/photos/a-fisherman-paddles-his-boat-under-a-cloudy-sunrise-XNRvQnd9AaI"
+     },
+     "body": [
+      "Majuli lies in the Brahmaputra in upper Assam. Earthquakes and a great flood in 1750 moved the river and left the island behind. It was about 1,255 square kilometres a century ago and is nearer 880 now. More than 35 villages have gone since 1991. People here talk about the river as you might about a difficult relative.",
+      "What makes it matter is the satras. In the 16th century the saint and playwright Sankardev taught a simpler Hindu devotion, through song, drama and dance instead of ritual and rank. His followers set up monasteries, and Majuli became their heart. Once there were 65. Recent counts say between 23 and 31 are left.",
+      "Visit Auniati or Uttar Kamalabari, where young monks learn to dance. Ask before you take pictures, and take off your shoes. At Samaguri, 12 kilometres from Kamalabari, a family makes masks from cane, cloth, mud and dung for the religious plays. They'll usually show you how.",
+      "About four in ten islanders are Mising, who live in bamboo houses on stilts and weave beautifully. Try their fish, greens and rice beer if a family offers. Hire a bicycle, because the roads are flat, and keep an eye on the wetlands for storks and ducks.",
+      "November to March is the season. Raas in November is the big festival, and the Mising spring festival comes in February. Skip the monsoon.",
+      "Fly to Jorhat, usually through Kolkata or Guwahati, then cross from Nimati Ghat. Boats go several times a day, in daylight, so ask about the last one. Bamboo cottages and small lodges are simple and friendly. Book one with hot water and dinner. Two nights at least."
+     ],
+     "sources": [
+      {
+       "name": "Outlook Traveller, Majuli",
+       "url": "https://www.outlookindia.com/traveller/ot-getaway-guides/majuli-heritage-island"
+      },
+      {
+       "name": "Wikiwand, Majuli",
+       "url": "https://www.wikiwand.com/en/articles/Majuli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "art": "art/2027-01-02-food.svg",
+   "alt": "A brass pot of pongal boiling over on a stove, with sugarcane, a banana leaf, strawberries and a jar of purple kanji",
+   "stories": [
+    {
+     "title": "Pongal: khichdi with better manners and far more pepper",
+     "dek": "The Tamil harvest breakfast takes forty minutes. Here is how to keep it loose, and why you shouldn't count the ghee.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1625398407796-82650a8c135f",
+      "alt": "A traditional South Indian meal served on a large green banana leaf",
+      "by": "Saktheeswaran Govindarajan",
+      "page": "https://unsplash.com/photos/traditional-south-indian-meal-on-leaf-yCIcDyKm440"
+     },
+     "body": [
+      "In the middle of January, much of Tamil Nadu boils a pot of rice and milk until it spills over, and everybody cheers. It's the one day of the year when making a mess of the stove is the whole idea. The festival is Pongal, the word means boiling over, and the dish has the same name.",
+      "There are two main ones. Sakkarai pongal is sweet, dark with jaggery. Ven pongal is the savoury one, which Mumbai knows from Matunga breakfasts. Make that first. It is four ordinary things, rice, dal, pepper and ghee, being much better than they need to be.",
+      "## What you need, for four",
+      "One cup of raw short-grain rice. Not basmati, which stays too proud. Half a cup of split yellow moong. Six cups of water. A teaspoon and a half of salt.",
+      "For the tempering: four tablespoons of ghee, two teaspoons of whole black peppercorns, two teaspoons of cumin, a tablespoon of chopped ginger, a dozen cashews, two stems of curry leaves and a good pinch of hing.",
+      "## Toast the dal",
+      "Dry-roast the moong on a low flame for about four minutes, until it smells like biscuits and just starts to colour. This is the step people skip, and it's the one you can taste. Add the rice for the last minute. Then wash the two together.",
+      "## Cook it past the point of comfort",
+      "Put it all in the pressure cooker with the water and salt. Give it five or six whistles on medium heat, and let the pressure drop by itself. Open it and mash with the back of a ladle. It should slump, not stand. If it holds its shape, stir in hot water, half a cup at a time. Remember that it goes on thickening on the plate, so stop when it looks slightly too loose.",
+      "## Temper it properly",
+      "Heat the ghee. Fry the cashews until golden and lift them out. Crush half the peppercorns roughly and leave the rest whole, then put them in with the cumin. When they crackle, add the ginger, curry leaves and hing. Stand back, as the leaves spit. Ten seconds, then pour everything over the rice, sizzling, and fold it in.",
+      "Yes, it's a lot of ghee. You can halve it. You'll get a perfectly good khichdi.",
+      "## The sweet one",
+      "Cook the same rice and dal without salt. Melt a cup and a half of jaggery in half a cup of water, strain it, and simmer it with the rice for five minutes. Finish with ghee, cashews, raisins, cardamom and, if you have it, a crumb of edible camphor the size of a mustard seed. No more than that, or breakfast will taste of cupboards.",
+      "## What goes with it",
+      "Coconut chutney and a thin sambar. Medu vada, if you are ambitious or live near someone who is. Leftovers set like cement, so loosen them with hot water and a little more ghee.",
+      "Then do as Tamil Nadu does. Eat it at ten in the morning, and make no plans before two."
+     ],
+     "sources": [
+      {
+       "name": "Deccan Herald, Pongal dishes",
+       "url": "https://www.deccanherald.com/lifestyle/food-and-drink/pongal-2026-five-traditional-dishes-you-cant-miss-this-festival-3860591"
+      }
+     ],
+     "box": {
+      "title": "Ven pongal, the short version",
+      "rows": [
+       [
+        "Rice to dal",
+        "2 parts to 1"
+       ],
+       [
+        "Water",
+        "Six cups for 1.5 cups of grain"
+       ],
+       [
+        "Whistles",
+        "Five or six"
+       ],
+       [
+        "Don't skip",
+        "Toasting the moong"
+       ],
+       [
+        "Texture",
+        "It slumps"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Strawberries have arrived. Buy the ugly ones",
+     "dek": "A short guide to choosing them, keeping them alive in a Mumbai kitchen, and doing almost nothing to them.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2",
+      "alt": "Red strawberry on a white background",
+      "by": "Allec Gomes",
+      "page": "https://unsplash.com/photos/red-strawberry-fruit-with-white-background-xnRg3xDcNnE"
+     },
+     "body": [
+      "Somewhere on your road right now is a man with a cart of strawberry boxes, and a second layer that he would prefer you didn't see. Look at it anyway. Turn the box over. Juice stains or damp paper mean the bottom row has already given up.",
+      "Most of ours come down from Mahabaleshwar and Panchgani, and January is when they get good. Go by smell before size. The big, pale-shouldered ones are mostly water and optimism. Smaller ones that are red right up to the leaf taste of something.",
+      "At home, don't wash them yet. Water is what rots them. Spread them on kitchen paper in a wide box, one layer deep, and put them in the fridge. Rinse only what you're about to eat, with the leaves still on so they don't drink it. Two or three days is their limit.",
+      "Now, dessert for four in ten minutes. Slice 300 grams. Toss with a tablespoon and a half of sugar, a squeeze of lime, a tiny pinch of salt and a few turns of black pepper. The pepper sounds like a mistake and isn't. Leave it for 20 minutes, until there is a red syrup. Whip 200 ml of cold cream until it just holds, or use thick hung curd. Spoon one over the other, and break a plain biscuit on top.",
+      "If you want somebody else to do it, Zaro in Bandra West built its December menu around the fruit, with an eggless strawberry tiramisu and a strawberry-pistachio kunafa. It was a festive menu, so call and ask what has stayed on.",
+      "The soft ones left over? Simmer with sugar for ten minutes. That's jam, or close enough."
+     ],
+     "sources": [
+      {
+       "name": "Luxebook India, Mumbai's newest menus",
+       "url": "https://luxebook.in/mumbais-newest-menus-to-have-on-your-radar/"
+      }
+     ]
+    },
+    {
+     "title": "Where to eat this fortnight, without dressing for it",
+     "dek": "A vegetarian pizza counter in Fort, winter Italian in the suburbs, and a place to go for undhiyu if you didn't make your own.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38",
+      "alt": "Pizza on a chopping board",
+      "by": "Chad Montano",
+      "page": "https://unsplash.com/photos/pizza-on-chopping-board-MqT0asuoIcU"
+     },
+     "body": [
+      "The festive menus are being folded away, and what's left is more useful: places you can walk into on a Wednesday.",
+      "Start in Fort. Fiamma is an all-day vegetarian pizzeria doing New York-style pies, pasta made in-house, coffee and drinks without alcohol. New York style means wide, thin and bendy, so fold the slice lengthways and lean forward. It would make a sensible stop after an afternoon at the galleries. We didn't find prices in print, so look at the menu before you sit down.",
+      "CinCin, which now has branches in BKC, Bandra and Goregaon, launched a winter menu in December. The thing to order on a cool evening is the lasagne with potato and pesto, which comes from Liguria and is carbohydrate on carbohydrate in the best sense. There's fonduta too, which is melted cheese with a passport.",
+      "In Juhu, Makaan cooks Gujarati vegetarian food and added undhiyu for the winter. If our New Year's Eve recipe looked like too much chopping, here is your way out. Ring first, because undhiyu is a dish that runs out.",
+      "For something small, Tokyo Matcha Bar in Bandra West has redone its menu, with a strawberry matcha latte and a basque cheesecake. It's listed at about Rs 1,500 for two. Matcha has caffeine, so it is a bad idea at 9 pm.",
+      "What to skip: anything still calling itself a Christmas special. And go early. At half past seven you'll get a table and a waiter with time to talk. At nine you'll get a buzzer."
+     ],
+     "sources": [
+      {
+       "name": "Local Samosa, December's fourth week",
+       "url": "https://www.localsamosa.com/news/local-eats-edit-december-fourth-week-12943123"
+      },
+      {
+       "name": "Luxebook India, Mumbai's newest menus",
+       "url": "https://luxebook.in/mumbais-newest-menus-to-have-on-your-radar/"
+      }
+     ]
+    },
+    {
+     "title": "Kanji: leave a jar in the sun and wait",
+     "dek": "North India's winter drink is purple, sour, mustardy and alive. It asks for four days and hardly any work.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1771541897176-44a3e01dc484",
+      "alt": "Various colourful spices arranged in metal bowls on a tray",
+      "by": "Deepak Adhikari",
+      "page": "https://unsplash.com/photos/various-colorful-spices-arranged-in-metal-bowls-on-a-tray-SvM3z6WcYO8"
+     },
+     "body": [
+      "Long before anyone paid Rs 400 for kombucha, people in Delhi, Punjab and Uttar Pradesh were putting jars of carrot water on the roof. Kanji is made in winter, when black carrots turn up in the market and the sun is kind. It comes out a deep wine colour. It tastes sour, salty and hot, and the mustard goes up your nose like a small telegram.",
+      "Black carrots can be hard to find in Mumbai. Ask at the bigger vegetable markets, or use ordinary red winter carrots with one small beetroot for the colour.",
+      "For a two-litre jar: 400 grams of carrots, peeled and cut into fingers. Three tablespoons of yellow mustard seeds, ground to a coarse powder. Four teaspoons of salt without iodine. A teaspoon of chilli powder. Two litres of boiled water, cooled completely.",
+      "Wash the jar with very hot water and dry it. Put everything in, stir with a clean, dry spoon, and tie a cloth over the top. Keep it in a sunny window. Stir once a day.",
+      "Start tasting on the third day. When it's properly sour, which takes three to five days here, strain it and put it in the fridge. Drink it cold, in small glasses, before lunch. Eat the carrots too. They are the best part. Finish it within a week.",
+      "Small bubbles and a sharp smell are fine. Fuzz, slime or a rotten smell means throw it out, jar and all if you have to. Kanji is salty, so go easy if you watch your blood pressure. It's also a live ferment, so anyone who is pregnant or has weak immunity should ask a doctor first."
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "films",
+   "name": "Films",
+   "art": "art/2027-01-02-films.svg",
+   "alt": "A cinema at night by a palm-lined backwater, its screen showing two people on a train platform, with the audience watching from boats",
+   "stories": [
+    {
+     "title": "January's best cinema comes with subtitles",
+     "dek": "An 85-year-old master, a Mani Ratnam romance and a Tamil film that took its time. Here's the southern slate, in the order you should book it.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1762541693135-fb989de961e1",
+      "alt": "Projector light beams illuminate an empty cinema auditorium",
+      "by": "Rafi Mohammed",
+      "page": "https://unsplash.com/photos/projector-light-beams-illuminate-an-empty-cinema-auditorium-L70rE9UChmI"
+     },
+     "body": [
+      "Mumbai has two kinds of January filmgoer. One is waiting for Love & War. The other has noticed that the more interesting films this month are in Malayalam and Tamil, and is quietly booking an aisle seat at ten in the morning. Join the second group. You can still go to the first.",
+      "## 8 January: Padayaatra",
+      "Adoor Gopalakrishnan has made only a handful of films in half a century, and students have been writing about them ever since. He works in Malayalam, slowly and exactly, about people trapped by habit, class or their own front door. His new one stars Mammootty, with Indrans and Grace Antony. The two men have not worked together for decades.",
+      "Their last films as a pair are the reason to care. In Mathilukal, Mammootty is a writer in prison who falls in love with a woman's voice on the other side of a wall. In Vidheyan he is a landlord so frightening that you forget you've ever liked him. If either is streaming where you are, watch it first.",
+      "## 14 January: Pocket Novel",
+      "Thiagarajan Kumararaja has directed two features, and both have devoted followings. Aaranya Kaandam was a gangster film with a sense of humour. Super Deluxe threaded together four very strange days in the lives of very ordinary people, and gave Vijay Sethupathi one of his finest roles. Now Sethupathi is back with him, alongside Raj B Shetty and Malavika Mohanan. It's described as a film about chance meetings and moral choices. Go without reading any more.",
+      "## 14 January: Picnic",
+      "The same day brings something lighter, from Bhavana Studios, and a first-time director, Kiran Josey. It's a family comedy-drama in Malayalam with Sandeep Pradeep, Indrajith Sukumaran and Dileesh Pothan. This is the one for a parent.",
+      "## 29 January: Inji Vellam",
+      "Mani Ratnam, A R Rahman, Vijay Sethupathi, Sai Pallavi, and a couple followed from first dates through marriage to parenthood. If you have ever owned a Rahman cassette, you have already decided.",
+      "## The one to wait on",
+      "Mysaa opened yesterday with Rashmika Mandanna fighting her way through a forest. The early critics admire her and not much else. One round-up of Telugu reviews puts it at 33 out of 100, with complaints about the writing, the violence and a tired second half. That's a small sample, from one day. Still, it will be on your television soon enough.",
+      "## How to see them here",
+      "Look for the original language with English subtitles, and check that the listing says so, since dubbed shows often share the same title. Cinemas in Matunga, Sion, Chembur and Navi Mumbai are usually good bets for southern films. Shows can vanish after the first week, so go early and not \"sometime\". Dates can also move, so look again before you plan an evening around one.",
+      "And sit through the credits at Inji Vellam. Nobody walks out on Rahman."
+     ],
+     "sources": [
+      {
+       "name": "Esquire India, southern releases in January",
+       "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/south-indian-ott-releases-in-january-2027-plus-theatres-dates-jiohotstar-aha-netflix-prime-video"
+      },
+      {
+       "name": "Sacnilk, Mysaa review round-up",
+       "url": "https://www.sacnilk.com/reviews/Mysaa_2027_Review-of-Reviews"
+      }
+     ],
+     "box": {
+      "title": "The southern slate",
+      "rows": [
+       [
+        "8 January",
+        "Padayaatra, Malayalam"
+       ],
+       [
+        "14 January",
+        "Pocket Novel, Tamil"
+       ],
+       [
+        "14 January",
+        "Picnic, Malayalam"
+       ],
+       [
+        "29 January",
+        "Inji Vellam, Tamil"
+       ],
+       [
+        "Check before booking",
+        "Original language, English subtitles"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Baawri: a murder, a policewoman and her mother-in-law",
+     "dek": "Prime Video's 8 January mystery has the best job-sharing arrangement of the month.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1742759697248-cd458db96f59",
+      "alt": "An ancient corridor in a building",
+      "by": "Claudio Poggio",
+      "page": "https://unsplash.com/photos/an-ancient-corridor-in-a-building-NsQET0CybGk"
+     },
+     "body": [
+      "A man in Rajasthan is crushed by a car. It might be an accident. The sub-inspector on the case, Durga, doesn't think so, and then more people start to die. She begins to suspect one killer. Her seniors begin to suspect that she's tiresome.",
+      "So far, so familiar. The twist is the constable working next to her: Binda, loud, sharp and unimpressed, who also happens to be her mother-in-law. Durga outranks her at the station. At home, the chain of command is less clear.",
+      "Taapsee Pannu plays Durga, and Sakshi Tanwar is Binda. That is the casting to watch. Tanwar spent years as television's ideal daughter-in-law, and it must be enjoyable to come back as the other half of the argument. Saurabh Shukla and Kumud Mishra are the senior officers, one dismissive and one who actually listens. Anubhav Sinha, who made Article 15 and Thappad, co-wrote the screenplay. Both of those were about what polite society prefers not to see, so don't expect the murders to be the only crime.",
+      "It arrives on 8 January. Listings disagree about whether to call it a series or a film. The Hollywood Reporter India says film, so look at the running time before you say \"just one episode\".",
+      "What could go wrong? The joke. Saas-bahu sparring can be wonderful for twenty minutes and wearing by forty. If the film lets the two of them be good at their work, it'll be fine.",
+      "Watch it with your mother-in-law, if you have one and feel brave. Otherwise phone her afterwards. Either way, don't guess the killer out loud."
+     ],
+     "sources": [
+      {
+       "name": "The Hollywood Reporter India, Baawri trailer",
+       "url": "https://www.hollywoodreporterindia.com/features/insight/bawri-trailer-taapsee-pannu-and-sakshi-tanwar-chase-a-serial-killer"
+      }
+     ]
+    },
+    {
+     "title": "Four films from 1931 that still have teeth",
+     "dek": "Dracula, Frankenstein, Chaplin and a child-murderer's whistle have all just gone out of copyright in America.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1536440136628-849c177e76a1",
+      "alt": "A cinema",
+      "by": "Myke Simon",
+      "page": "https://unsplash.com/photos/photography-of-cinema-atsUqIm3wxo"
+     },
+     "body": [
+      "On 1 January, work first published in 1931 became free to copy and share in the United States. India counts differently, at 60 years from release for a film, so these have been out of copyright here for decades. Still, it's a good excuse. Each is short, famous and better than its reputation.",
+      "City Lights. Chaplin had watched the talkies arrive and decided to go on not talking. His tramp falls for a blind flower seller who thinks he's rich. The last minute is among the most moving in cinema, and it's two people looking at each other. Start here.",
+      "M. Fritz Lang's Berlin is hunting a killer of children. The police are failing, so the city's criminals take over the search, mainly because all these raids are bad for business. Peter Lorre whistles a tune, and you'll never enjoy it again. Nothing violent is shown. You do that part yourself.",
+      "Frankenstein. James Whale's film runs just over an hour. Ignore the bolts and the jokes, and watch Boris Karloff's hands. The monster is the only innocent person in it.",
+      "Dracula. Bela Lugosi, a cape, and long silences where the music should be. It's creaky, and it's where every vampire you know got his accent. A Spanish version was shot at night on the same sets, and many people think it's the better one.",
+      "How to watch: choose a restored version, because a bad copy makes old films feel older. Restorations and new scores can have rights of their own, so use a proper service or a library. Lights off. Give each one fifteen minutes before you decide. People blinked more slowly then."
+     ],
+     "sources": [
+      {
+       "name": "The Public Domain Review, Public Domain Day 2027",
+       "url": "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027/"
+      }
+     ]
+    },
+    {
+     "title": "Three Mani Ratnam love stories, before the fourth",
+     "dek": "His new romance is due on 29 January. That leaves four weekends and three very good couples to study.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1760611052651-51969c2cd347",
+      "alt": "Two people watch islands across the water",
+      "by": "Chalo Gallardo",
+      "page": "https://unsplash.com/photos/two-people-watch-islands-across-the-water-aLW675B6t3E"
+     },
+     "body": [
+      "Inji Vellam follows a couple from dating to parenthood. Mani Ratnam has been working up to it for forty years, one stage of love at a time. Here is the homework. It's not hard.",
+      "This weekend: Mouna Ragam, from 1986. Divya is married off to a decent man she doesn't want. On the first morning he asks what she would like as a present, and she asks for a divorce. What follows is two people being careful with each other in a Delhi flat. Revathi is superb, and Karthik, as the old boyfriend, is on screen for a short while and nearly steals the film.",
+      "Next weekend: Alaipayuthey, from 2000. Madhavan and Shalini meet on a train, marry in secret and then have to do the washing-up. It's the rare romance that starts where others stop. You may know the Hindi version, Saathiya. Watch this one anyway, for the suburban trains, which Mumbai will recognise, and for the songs, which it already knows.",
+      "The one after: O Kadhal Kanmani, from 2015. Dulquer Salmaan and Nithya Menen live together in Mumbai and agree not to get attached. You can guess how that goes. The surprise is the older couple they lodge with, where Prakash Raj looks after a wife who is losing her memory. They're the real love story, and the film knows it.",
+      "See them in order and you'll notice the rooms. In each film, somebody is always in a doorway, deciding whether to come in.",
+      "Look for the Tamil originals with subtitles. Streaming rights move around, so search by title. Then take someone to the new one, and have the argument on the way home."
+     ],
+     "sources": [
+      {
+       "name": "Esquire India, southern releases in January",
+       "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/south-indian-ott-releases-in-january-2027-plus-theatres-dates-jiohotstar-aha-netflix-prime-video"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "art": "art/2027-01-02-books.svg",
+   "alt": "Open books flying like birds over a pink city of arches and domes, with a reader sitting on a wall",
+   "stories": [
+    {
+     "title": "Five writers to read before they land in Jaipur",
+     "dek": "The literature festival runs from 14 to 18 January. You have twelve days and, realistically, time for two of these.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1780535196998-ffca01a77055",
+      "alt": "Open books and hanging light bulbs in a display",
+      "by": "Hale Burus",
+      "page": "https://unsplash.com/photos/open-books-and-hanging-light-bulbs-create-a-unique-display-zQpJD0rBmlA"
+     },
+     "body": [
+      "The Jaipur Literature Festival turns twenty this year, at Hotel Clarks Amer, over five days. You can go for the writers, for the chai, or for the sport of watching people pretend to have read the book. It's easy to avoid being one of them. Here are five of the announced guests, and one good way into each.",
+      "## Olga Tokarczuk: start with the dead hunters",
+      "The Polish Nobel winner can look forbidding. Her big novels are very big. So begin with Drive Your Plow Over the Bones of the Dead. Janina is elderly, lives alone near the Czech border, studies horoscopes and prefers animals to most people. Then the local hunters start turning up dead. It's a murder mystery with a wonderful, furious narrator, and you can finish it in a weekend.",
+      "## Geetanjali Shree: start with the back",
+      "Tomb of Sand won the International Booker in 2022, in Daisy Rockwell's translation from Hindi. An eighty-year-old widow turns her back on the family and refuses to get up. Then she gets up, and nobody can stop her. The language plays all the time, so don't rush. If you read Hindi comfortably, Ret Samadhi is the original and the better joke.",
+      "## Marlon James: start with a strong stomach",
+      "A Brief History of Seven Killings takes off from the attempt to kill Bob Marley in 1976 and ends up being about a whole country. It has dozens of voices, a lot of patois and a great deal of violence. It won the Booker in 2015. Read fifty pages with patience and then it reads you.",
+      "## Tahmima Anam: start at home",
+      "A Golden Age is set during Bangladesh's war of 1971, seen from one widow's house in Dhaka, where her children are taking sides and hiding things in the garden. It is warm, clear and short. It would also be a useful thing to have read before Love & War, which uses the same war as its backdrop.",
+      "## Omar El Akkad: start with the future",
+      "American War imagines a second civil war in the United States, late in this century, and shows how an ordinary child is turned into a weapon. He was a war reporter before he was a novelist, and you can tell.",
+      "## If you go, and if you don't",
+      "The full programme is on the festival's own site, and you'll need to register there before you travel. Jaipur fills up that week, so book the bed before the books. Mornings are cold and afternoons are not, so wear layers. Choose three sessions a day, no more, and always one on a subject you know nothing about. That's the one you'll quote in February.",
+      "Historians are strong this year, with Caroline Elkins, David Van Reybrouck, Anita Anand and William Dalrymple on the list, along with the geneticist Sir Paul Nurse.",
+      "If you aren't going: most years, many of the talks go online afterwards, free. Make your own festival: one book, one talk, one friend, and somebody else's turn to make the tea."
+     ],
+     "sources": [
+      {
+       "name": "ThePrint, Jaipur Literature Festival line-up",
+       "url": "https://theprint.in/india/jaipur-literature-festival-announces-line-up-for-landmark-20th-edition-in-january-2027/3111219/"
+      }
+     ],
+     "box": {
+      "title": "Jaipur in brief",
+      "rows": [
+       [
+        "Dates",
+        "14 to 18 January"
+       ],
+       [
+        "Where",
+        "Hotel Clarks Amer, Jaipur"
+       ],
+       [
+        "Shortest of the five",
+        "A Golden Age"
+       ],
+       [
+        "Best on a train",
+        "Drive Your Plow Over the Bones of the Dead"
+       ],
+       [
+        "Before you go",
+        "Register on the festival site"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Evelyn Waugh is now yours, if you live in India",
+     "dek": "Every 1 January, a few more writers go out of copyright. This year's Indian batch is unusually good company.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1765969934461-2f945e5aacb8",
+      "alt": "A row of old books on a shelf",
+      "by": "Antony Hyson Seltran",
+      "page": "https://unsplash.com/photos/a-row-of-old-books-on-a-shelf-wPCfwvdTdJs"
+     },
+     "body": [
+      "In India, a writer's work stays in copyright for 60 years after the year of their death. So on New Year's Day, the writers who died in 1966 became free for anyone here to print, read and share. Three names stand out.",
+      "Evelyn Waugh. Very funny and not at all nice. Begin with Scoop, in which a shy man who writes about country animals is sent by mistake to cover a war in Africa. Every foreign correspondent since has recognised the office. Be warned that the book shares the racial attitudes of its time. Then try A Handful of Dust, which starts as a comedy and ends somewhere you won't forget.",
+      "Frank O'Connor. An Irish master of the short story. Guests of the Nation is about soldiers who have become friends with the prisoners they're guarding, and it does in a few pages what most war novels can't do in four hundred. My Oedipus Complex, about a small boy annoyed by his father's return from the war, is the antidote.",
+      "Lao She. The great novelist of old Beijing. Rickshaw Boy follows a strong young man who wants only to own his own rickshaw. That's the entire ambition, and the city can't allow it. His Chinese text is free, but the good modern translations belong to their translators, so buy one.",
+      "America has its own list, by date of publication. Virginia Woolf's The Waves, William Faulkner's Sanctuary and Dashiell Hammett's The Glass Key all came free there this week.",
+      "Free doesn't mean well made. Plenty of cheap reprints are full of errors. Spend a little on a good paperback, or use a careful volunteer site such as Standard Ebooks or Project Gutenberg, which follow American rules, so check what applies here."
+     ],
+     "sources": [
+      {
+       "name": "Shelfinn, how Public Domain Day works",
+       "url": "https://shelfinn.com/blog/public-domain-day-2027"
+      },
+      {
+       "name": "The Public Domain Review, Public Domain Day 2027",
+       "url": "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027/"
+      }
+     ]
+    },
+    {
+     "title": "Poisoners, parents and a novel that knows too much",
+     "dek": "Three January books worth a note in your phone, one of them set just outside India in 326 BC.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1610116306796-6fea9f4fae38",
+      "alt": "A pile of open paperback books",
+      "by": "Gülfer ERGİN",
+      "page": "https://unsplash.com/photos/pile-of-open-paperback-books-LUGuCtvlk1Q"
+     },
+     "body": [
+      "The Poison Palace by Shreya Ila Anasuya, 12 January. Alexander's army is getting close to India. Two women enter his camp on a secret mission, and the mission involves poison. Old Indian stories tell of the vishkanya, a girl fed tiny doses from childhood until her touch could kill. It's one of those legends that has mostly been told by nervous men, so it will be good to hear it from inside the tent. This is the one I'd pre-order.",
+      "The Messenger in White by Pico Iyer, 26 January. Iyer has spent his life writing about travel and then about staying still. This is a book-length essay on growing older and on looking after a parent, with Shakespeare for company. If you have begun to have certain phone calls with your own parents, or about them, you'll know whether you want it now or in a year. He's gentle company on a hard subject.",
+      "Two Lives by Alexis Schaitkin, 26 January. A retired woman in Florida reads a novel and finds details in it that only one other person in the world could know. She goes looking for the author. That's a first chapter you can't argue with. Keep it for a flight.",
+      "These are American dates. Indian editions often follow within weeks, sometimes as paperbacks, which is the better format anyway. Ask your bookshop to order a copy, because they like being asked.",
+      "If you want only one, choose by mood. For plot, take the poison. For a quiet evening, take Iyer. And if you have a three-hour delay at Terminal 2, take Two Lives, then eye your fellow passengers with suspicion."
+     ],
+     "sources": [
+      {
+       "name": "Read 2027, January releases",
+       "url": "https://www.read2027.com/releases/january-2027/"
+      }
+     ]
+    },
+    {
+     "title": "Read it again",
+     "dek": "New books get the attention. The one you loved at nineteen is sitting there with a different ending.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1541963463532-d68292c34b19",
+      "alt": "Person holding an open book with a mountain view",
+      "by": "Kourosh Qaffari",
+      "page": "https://unsplash.com/photos/person-holding-open-book-viewing-mountain-view-RrhhzitYizg"
+     },
+     "body": [
+      "Nobody boasts about rereading. It doesn't add to the count, and there's no photograph to post. It may still be the best reading you do this year.",
+      "The first time through a novel, you're busy. You want to know who did it and whether they kiss. The second time you know, so you can look around. You see the clue on page twelve. You notice that the narrator was lying, and that the funny uncle was the saddest person in the room.",
+      "And you've changed. At nineteen you were on the side of the daughter. At forty you catch yourself thinking that the mother had a point. The book didn't move. You did, and it's an honest way of finding out how far.",
+      "How to do it. Pick something you loved at least ten years ago and haven't opened since. Before you start, write three lines on what you remember. You'll be wrong in interesting ways. Use your old copy if you can find it, and enjoy the underlining done by a person who thought everything was about them.",
+      "Good candidates: The God of Small Things, which is built to be read twice. Pride and Prejudice, where Mr Bennet gets worse every time. The Great Gatsby, now that you have met some Gatsbys. Any detective story whose solution you remember, because then you can watch the trick being done.",
+      "Give up if it's dead. Some books belong to a year, and it's fine to let them stay there.",
+      "Then put it back on the shelf with the date inside the cover. In ten years, somebody is going to enjoy that."
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "wellness",
+   "name": "Wellness",
+   "art": "art/2027-01-02-wellness.svg",
+   "alt": "A pair of running shoes resting on a cushion in front of a cable-stayed bridge at sunrise",
+   "stories": [
+    {
+     "title": "The marathon is two weeks away. Put your feet up",
+     "dek": "On 17 January, Mumbai runs. What you do between now and then is mostly less.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1777788613992-5f2655a97e72",
+      "alt": "A large group of runners taking part in a marathon",
+      "by": "Daniel Stiel",
+      "page": "https://unsplash.com/photos/a-large-group-of-runners-participating-in-a-marathon-race-fW-drUfhcwc"
+     },
+     "body": [
+      "Somewhere in your office is a person who has stopped drinking, started going to bed at nine and can't walk down the stairs normally. Be kind to them. The Tata Mumbai Marathon is on Sunday 17 January, and they're about to go slightly mad, because the next part of the training is to train less.",
+      "If that person is you, read on. If you're doing a shorter race that morning, the same ideas apply with smaller numbers.",
+      "## Nothing you do now will make you fitter",
+      "It takes weeks for the body to turn hard work into strength. A heroic long run this weekend will reach you as tiredness on race day. What you can still do is arrive rested. The usual advice is to cut your weekly distance by roughly a third this week and by more than half in the final one, while keeping a few short bursts at race pace, so your legs remember the job.",
+      "You'll feel heavy, twitchy and sure that you have a new injury. Coaches call it taper madness. It's normal.",
+      "## Practise the boring things",
+      "Wear your race shoes and socks on two short runs. Nothing new on the day: not the shoes, not the gel, not the breakfast a cousin recommends. Run at least once at five in the morning, and work out when you need to eat and go to the loo. Trim your toenails now, not the night before.",
+      "## The morning itself",
+      "Race day in January has been around 20 degrees at 5 am in recent years, warming only slightly by nine, but humidity has sat near 78 per cent. Sweat doesn't dry well in that, so start slower than feels clever. Go easily on the climbs to the bridges, where people spend energy they'll want back at Mahim.",
+      "Marathon runners start in waves from 5 am, and the line closes at 5.30, with seven hours to finish. Collect your bib yourself at the expo, between the 14th and 16th. Reach the gates early, since the queues are the first event of the day. Details can change, so read the organisers' last email twice.",
+      "## Drink to thirst",
+      "Dehydration is a problem. So is drinking far too much plain water, which can thin the salt in your blood and make you very ill. Take a few sips at the stations when you're thirsty, and have some electrolyte drink along the way.",
+      "## When not to run",
+      "If you have a fever, a chest infection or a stomach bug in the days before, don't start. There's another race. Any chest pain, fainting or unusual breathlessness, in training or on the day, means stop and get medical help immediately. If you have a heart condition, high blood pressure or diabetes, see your doctor this week, not next Saturday.",
+      "## If you're only watching",
+      "Go. Stand anywhere quiet, where the crowd is thin, because that's where it's needed. Clap for the slow ones. Don't say \"nearly there\" unless it's true. Hold out orange segments, and be amazed at who takes them."
+     ],
+     "sources": [
+      {
+       "name": "26weeks, Tata Mumbai Marathon 2027 guide",
+       "url": "https://26weeks.ai/blog/races/marathon/tata-mumbai-marathon"
+      }
+     ],
+     "box": {
+      "title": "Race fortnight",
+      "rows": [
+       [
+        "Race day",
+        "Sunday 17 January"
+       ],
+       [
+        "This week",
+        "About a third less running"
+       ],
+       [
+        "Last week",
+        "Less than half"
+       ],
+       [
+        "Bib",
+        "In person, 14 to 16 January"
+       ],
+       [
+        "Don't run with",
+        "Fever, chest symptoms or a stomach bug"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "The pamphlet didn't work. That's the useful part",
+     "dek": "Nearly 50,000 older women were encouraged to move more for years. Their hearts didn't notice, and the reason matters.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5",
+      "alt": "Silhouettes of three women running on a road",
+      "by": "Fitsum Admasu",
+      "page": "https://unsplash.com/photos/silhouette-of-three-women-running-on-grey-concrete-road-oGv9xIl7DkY"
+     },
+     "body": [
+      "Here's a result that will be badly reported. A large American trial, published in JAMA Cardiology on 16 December, took tens of thousands of women whose average age was nearly 80. Half got years of encouragement: newsletters, a pedometer, resistance bands, exercise guides and a monthly recorded phone call. The other half got on with their lives.",
+      "Heart attacks, strokes and similar events happened at almost the same rate in both groups, 2.88 per cent a year against 2.92. Hip fractures and other deaths didn't differ much either.",
+      "So exercise is useless? No. Look at how much the exercise changed. The encouraged group reported 3.2 per cent more walking, 4.4 per cent more strength work and 1.5 per cent less sitting. That's hardly anything. The trial didn't test whether moving helps. It tested whether being posted good advice makes people move, and the answer was \"barely\". The pandemic fell in the middle of it too.",
+      "Anyone who has forwarded a walking article to their mother will recognise this.",
+      "What does get people going is duller and kinder: a fixed time, somebody to go with, and a route that's pleasant. So if you have an older parent, don't send the link. Go round on a Sunday and walk with them for fifteen minutes, slowly, at their pace. Then make it every Sunday. A standing appointment with company is worth any number of pedometers.",
+      "For somebody over 70 who has been inactive, a doctor should have a say first, and a physiotherapist can show them safe balance and leg work. Any chest pain, dizziness or a recent fall needs a check-up before the walk, not after.",
+      "It works for the rest of us as well. You don't need more information. You need Priya from the third floor, downstairs, at 6.45."
+     ],
+     "sources": [
+      {
+       "name": "SciTechDaily, the WHISH trial",
+       "url": "https://scitechdaily.com/massive-study-of-50000-women-challenges-assumptions-about-exercise-and-heart-health/"
+      }
+     ]
+    },
+    {
+     "title": "Eat like a Spaniard, walk like one too",
+     "dek": "A six-year trial cut new cases of diabetes by nearly a third. It took less food, more walking and somebody checking in.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd",
+      "alt": "Bowl of vegetable salads",
+      "by": "Anna Pelzer",
+      "page": "https://unsplash.com/photos/bowl-of-vegetable-salads-IGfIGP5ONV0"
+     },
+     "body": [
+      "The Mediterranean diet is the teacher's pet of nutrition research. A Spanish trial asked whether it could do better still. Doctors there followed 4,746 people aged 55 to 75 for six years. All were overweight and had early warning signs such as a large waist or raised blood pressure, but not diabetes.",
+      "One group was told to eat the traditional diet: vegetables, pulses, nuts, fish, olive oil. The other ate the same food but about 600 calories a day less, walked briskly, did some strength and balance work, and had regular support. After six years, an estimated 9.5 per cent of the second group had developed diabetes, against 12 per cent of the first. That's 31 per cent lower, or about three fewer people in every hundred.",
+      "The average weight loss was only 3.3 kilos. It's a modest change, held for years.",
+      "Some honesty. These were older Spaniards at high risk, and they reported their own meals. Diabetes was a secondary question in the trial. The paper first came out in 2025 and has been doing the rounds again this month.",
+      "Could you do it here? More or less. Groundnut or mustard oil, used lightly, can stand in for olive oil. Dal, chana and rajma are already on your side. Fill half the plate with vegetables that aren't potato. Use a smaller bowl for rice and don't make a speech about it. Walk for twenty minutes after dinner. Lift something twice a week.",
+      "Don't cut calories without advice if you're pregnant, underweight, take diabetes medicines or have ever struggled with eating. Indians tend to get diabetes younger and at a lower weight, so ask your doctor about a fasting sugar or HbA1c test if it runs in the family."
+     ],
+     "sources": [
+      {
+       "name": "ScienceDaily, the PREDIMED-Plus trial",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+      }
+     ]
+    },
+    {
+     "title": "One good pair of shoes, bought slowly",
+     "dek": "You don't need the pair the champions wear. You need the pair you forget you have on.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1571008887538-b36bb32f4571",
+      "alt": "Pair of blue-and-white running shoes",
+      "by": "sporlab",
+      "page": "https://unsplash.com/photos/pair-of-blue-and-white-adidas-running-shoes-XiZ7pRvCzro"
+     },
+     "body": [
+      "Marathon fortnight is when sports shops do well out of guilty people. Before you join them, slow down.",
+      "Go late in the day. Feet swell by evening, and a shoe that fits at eleven in the morning may pinch at seven. Take the socks you'll actually wear. Ask them to measure both feet, and buy for the bigger one.",
+      "Leave about a thumb's width in front of your longest toe, which isn't always the big one. The heel shouldn't slide when you walk. The widest part of your foot should sit in the widest part of the shoe. If it feels tight across there, ask for a wide fitting, not a longer size. A good shoe is comfortable in the first minute. \"It'll loosen up\" is something salesmen say.",
+      "Then run in it. To the door and back is fine. Any decent shop will let you.",
+      "Ignore the vocabulary. Comfort is the most sensible guide that most healthy people have. Very thick, bouncy race shoes cost a lot, wear out quickly and are made for going fast. For walking, the gym and the odd five kilometres, last year's ordinary cushioned model at a discount will do beautifully.",
+      "In Mumbai, think about water. Mesh dries fastest. Stuff wet shoes with newspaper and keep them out of fierce sun, which hardens the glue. Two cheaper pairs, worn in turn, beat one expensive damp one.",
+      "Change them when the tread is smooth, when the sole creases easily or when your shins begin to complain. For many runners that's somewhere between 500 and 800 kilometres.",
+      "Pain that lasts more than a couple of weeks, numbness, or any foot wound if you have diabetes needs a doctor and not a new insole."
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "lifestyle",
+   "name": "Lifestyle",
+   "art": "art/2027-01-02-lifestyle.svg",
+   "alt": "A gallery wall with four bright abstract paintings, a bench, a potted plant and two visitors seen from behind",
+   "stories": [
+    {
+     "title": "Four days when Mumbai's galleries would like you to come in",
+     "dek": "Mumbai Gallery Weekend is on from 14 to 17 January. It's the easiest way into an art world that often forgets to look friendly.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1770747717041-069127dad7d8",
+      "alt": "People walk through a modern art gallery exhibition",
+      "by": "Evgeniy Bezkorovayniy",
+      "page": "https://unsplash.com/photos/people-walk-through-a-modern-art-gallery-exhibition-Yxq8sdl20Hs"
+     },
+     "body": [
+      "Commercial galleries have a door problem. It's heavy, there's a bell, and behind it sits a young person with a laptop and superb shoes. You assume you're not allowed. You are. Most of them cost nothing to enter, and nobody expects you to buy.",
+      "For four days in January the door problem goes away. Galleries across the city open good shows at the same time, keep the same hours, noon to 8 pm, and fill up with people who are also wondering where to stand.",
+      "## Where to go",
+      "The festival's site names 35 galleries, though it was still being updated for 2027 when we looked, so use its map before you set out. The thickest cluster is in the south. In Colaba you have Chatterjee & Lal, Project 88, Experimenter and Jhaveri Contemporary, all an easy walk or a very short cab ride apart. In Fort and Kala Ghoda there are Chemould Prescott Road and TARQ.",
+      "Don't try to see everything. Five galleries is a full afternoon. Six is a headache.",
+      "## A route for a beginner",
+      "Start at two o'clock on the Friday, if you can steal it, because Saturday evening is for being seen. Do Colaba first, on foot. Stop for a cold coffee. Then take in two in Fort, and end with a pizza or a beer nearby. On Saturday 16 January there's also a talk on how curators in South-East Asia work together.",
+      "## How to look",
+      "Here's a method that works for anyone. Walk round the whole room once without reading anything. Go back to the one piece that pulled at you, even if it's out of annoyance. Stay for two full minutes, which is longer than it sounds. What is it made of? Where does your eye go first, and where does it get stuck? Then read the label, and see whether it helps or gets in the way.",
+      "You don't have to like it. \"I don't get this one, what am I missing?\" is a perfectly good question, and the person with the superb shoes has been waiting all day for someone to ask it. Often, the artist is in the room.",
+      "## If you're tempted",
+      "Ask for the price list. It's normal, and it isn't a promise. Look for prints, photographs and works on paper by younger artists, which cost far less than big canvases. Ask about the edition size, whether the frame is included, and for a certificate of authenticity. Then go home and sleep on it. Buy something because you want to see it every morning, and never because somebody says it will go up.",
+      "## Take someone",
+      "Art is better with a companion who disagrees. Choose one favourite each in every gallery, don't tell each other, and compare on the pavement. By the third one you'll know something new about them.",
+      "Wear flat shoes, carry a small bag, and eat before you go. The wine, if there is any, is never as good as the company."
+     ],
+     "sources": [
+      {
+       "name": "Mumbai Gallery Weekend",
+       "url": "https://www.mumbaigalleryweekend.com/"
+      },
+      {
+       "name": "Mumbai Gallery Weekend, participating galleries",
+       "url": "https://www.mumbaigalleryweekend.com/pages/participating-galleries"
+      }
+     ],
+     "box": {
+      "title": "Gallery weekend",
+      "rows": [
+       [
+        "Dates",
+        "Thursday 14 to Sunday 17 January"
+       ],
+       [
+        "Hours",
+        "Noon to 8 pm"
+       ],
+       [
+        "Cost to look",
+        "Usually nothing"
+       ],
+       [
+        "Start with",
+        "Colaba, on foot"
+       ],
+       [
+        "Sensible number",
+        "Five in an afternoon"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Six leave days, five long breaks",
+     "dek": "The 2027 calendar is generous if you move early. Here's what to ask your manager for on Monday.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1721901194224-d91f30cbeac5",
+      "alt": "A person walking down a dirt road in the mountains",
+      "by": "Mikhail Blinov",
+      "page": "https://unsplash.com/photos/a-person-walking-down-a-dirt-road-in-the-mountains-wY1ZUbgTbqw"
+     },
+     "body": [
+      "Leave is like good tomatoes. If you don't plan for it, you find it has gone bad in December. Get the holiday list out today and apply before anybody else does.",
+      "Three long weekends cost you nothing if your office follows the Maharashtra list: 19 to 21 February for Shivaji Jayanti, 26 to 28 March for Good Friday, and 29 to 31 October for Diwali. Mahavir Jayanti, 17 to 19 April, and Bakri Id, 15 to 17 May, also make three-day weekends.",
+      "Now spend some leave.",
+      "Monday 25 January gives you four days with Republic Day, and that's three weeks away. Book tonight.",
+      "Monday 22 March gives you four days, ending with Holi. Go somewhere that plays it properly, or somewhere that doesn't play it at all.",
+      "Monday and Tuesday, 5 and 6 April, give you five days up to Gudi Padwa.",
+      "Friday 16 April is the prize. One day of leave joins up Ambedkar Jayanti, Ram Navami, the weekend and Mahavir Jayanti into six days off, from 14 to 19 April. Half of Mumbai will work this out by February.",
+      "Friday 21 May gives you four days after Buddha Purnima. The hills will be packed, so try Spiti's lower villages, or Sri Lanka.",
+      "That's six days of leave. Keep the seventh for no reason at all. Take it on a Wednesday in July, in the rain, and tell nobody.",
+      "Two cautions. Private offices don't all follow the state list, so check yours. And holidays tied to the moon, above all Id, can shift by a day. Book things you can cancel.",
+      "Then put the dates in a shared calendar with whoever you holiday with. An idea in two calendars is a plan."
+     ],
+     "sources": [
+      {
+       "name": "CityBit, long weekends 2027 in Maharashtra",
+       "url": "https://www.citybit.in/long-weekends-2027/maharashtra/"
+      }
+     ]
+    },
+    {
+     "title": "Move your social life to eight in the morning",
+     "dek": "Mumbai has about six weeks of pleasant mornings a year. Dinner can have the other forty-six.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1782177261793-823b94aa0555",
+      "alt": "Outdoor table with breakfast, fresh fruit and iced coffee",
+      "by": "Anastase Maragos",
+      "page": "https://unsplash.com/photos/outdoor-table-with-breakfast-fresh-fruit-and-iced-coffee-0jVZkTGmRNs"
+     },
+     "body": [
+      "Think about how dinner with friends actually goes. It's fixed for eight and begins at nine. Two people are stuck at Vakola. Everyone shouts over the music, the bill arrives like a court summons, and you're home after midnight with a working day's tiredness still on you.",
+      "Now picture Saturday at eight in the morning. It's 19 degrees. The roads are empty, so Bandra to Fort takes twenty-five minutes. The café has tables. You're all sober, awake and funny, or at least two of those. By ten it's done, and you still have the whole day.",
+      "January is the month to start, because mornings here are never this nice again until next winter.",
+      "Make it work. Choose a place that really does open at eight, not one that unlocks at eight. Irani cafés, udupis and club lawns are ideal. Keep it to four people, so there's one conversation. Order the same way each time, because deciding is tiring before coffee. Nobody is allowed to be late by more than ten minutes, and the penalty is paying for the bun maska.",
+      "Or do it at home. A table by the window, fruit cut up the night before, eggs, toast, a big pot of coffee. People don't expect much of a breakfast, which is why they love it.",
+      "It costs about a third of dinner, and it suits friends with small children, who have been up since five and would like to speak to an adult.",
+      "If the group agrees to one thing, make it a standing date: the first Saturday of every month. No polls or thumbs-up, and whoever turns up, turns up. That's how friendships survive this city."
+     ],
+     "sources": []
+    },
+    {
+     "title": "One shelf, one hour, no philosophy",
+     "dek": "You don't need a system for your cupboard. You need four bags and a song you like.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1721637286605-ae9be19d681f",
+      "alt": "A pile of jeans lying on top of each other",
+      "by": "TuanAnh Blue",
+      "page": "https://unsplash.com/photos/a-pile-of-jeans-laying-on-top-of-each-other-XdXk39Bj3B0"
+     },
+     "body": [
+      "Sorting the whole cupboard is a weekend, and that's why you've never done it. Sorting one shelf is an hour, including tea.",
+      "Take everything off it. All of it, on to the bed. Wipe the shelf. Then give each thing one look and one destination.",
+      "Back on the shelf: worn in the last year, fits today, no repairs needed. Today is the important word. Clothes for a future body take up the room of the one you've got.",
+      "Mend: one missing button, a fallen hem. Take this bag to the tailor tomorrow. If it's still in the car on Sunday, you've made a decision about it.",
+      "Give: clean, whole, and something you'd hand to a friend without an apology. Goonj collects clothes in many cities, and sorts them for people who need them. Housing societies and local shelters often run drives in winter too. Ring first to check what they need, and never give torn or stained things. That isn't charity, it's moving the bin.",
+      "Cloth: old cotton T-shirts, cut into squares, are the best dusters there are. Towels past their prime go to an animal shelter, which will be delighted.",
+      "Then a harder rule. If you're holding something and telling a story, it isn't a garment any more. Keep two or three of those in a box, guilt-free, and let the others go. Take a photograph first if that helps.",
+      "Put back what remains with some air around it. You'll find a shirt you forgot, and that counts as shopping.",
+      "Next Saturday, do the next shelf. By March you'll have finished without once having decided to become a tidy person."
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "fashion",
+   "name": "Fashion",
+   "art": "art/2027-01-02-fashion.svg",
+   "alt": "A rust matching set, a white eyelet blouse, an indigo kurta, dark jeans and a tan belt laid out on a mango background",
+   "stories": [
+    {
+     "tag": "For women",
+     "title": "The co-ord set is really five outfits in a good mood",
+     "dek": "Two matching pieces, one decision at 7 am. Here's how to buy one that won't look like nightclothes.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5",
+      "alt": "Beige linen fabric, close up",
+      "by": "Annie Spratt",
+      "page": "https://unsplash.com/photos/beige-linen-fabric-texture-background-xTaOPMa6wAE"
+     },
+     "body": [
+      "The best thing about a matching set is that it looks like effort and isn't. You put on two things that were introduced to each other at the factory, and everybody assumes you had a plan. The Daily Jagran has textured co-ords on its list of five styles for the year, and for once a trend suits both our weather and our mornings.",
+      "The risk is obvious. In the wrong cloth, a loose shirt and loose trousers in the same print are pyjamas. People will be too polite to say so.",
+      "## Cloth decides everything",
+      "You want some weight and some surface. Cotton and linen mixed together, a crinkled weave, a slub, a small jacquard. Texture catches the light and says daytime. Flat, thin, shiny fabric says bedtime.",
+      "Hold it up to the window. If you can see your hand clearly, you'll need a slip under it, and you won't wear it. Crush a corner in your fist for ten seconds. Some creasing is charming. A map of the Western Ghats isn't.",
+      "## Choose a plain one first",
+      "Prints are fun in the shop and memorable in the office. Everyone will know that it's Tuesday's set. A solid colour disappears into different outfits. Good ones for most Indian skin tones are rust, olive, deep teal, wine and a warm sand. Black is handsome, but it loses the texture you paid for.",
+      "## Get the shape right",
+      "One half should have some structure. If the trousers are wide, the top needs a clear shoulder and should end around the hip bone. If the top is long and easy, make the trousers straight or slightly tapered. The waistband matters more than anything else: flat in front with elastic at the back is comfortable and still looks like proper trousers. All-round elastic with a drawstring is where the pyjama rumour starts.",
+      "Check for real pockets. Sit down. Raise both arms as if you were holding the rail on the 8.12 to Churchgate.",
+      "## Now make five",
+      "One: the whole set, flat sandals, gold hoops, for a work day without a board meeting. Two: the top, half tucked into dark jeans, for Saturday. Three: the trousers with a plain white T-shirt and sneakers, for the airport. Four: the top worn open over a fitted tank and a slim skirt, for dinner. Five: the trousers with a short kurta in a close shade, which looks far more expensive than it was.",
+      "If you can't think of three of these while you're in the trial room, put it back.",
+      "## Look after the pair",
+      "Always wash the two pieces together, even if you've worn only one. Otherwise they fade at different speeds, and by June you own two things that nearly match. Cold water, inside out, dried in the shade. Steam it instead of ironing hard, which flattens the weave.",
+      "## What to skip",
+      "Anything with three pieces and a belt that only works one way. Sets in cream, unless you travel by a different Mumbai from the rest of us. And heavy jewellery, which fights with the texture. Pick one good thing and let the cloth talk."
+     ],
+     "sources": [
+      {
+       "name": "The Daily Jagran, five styles for 2027",
+       "url": "https://www.thedailyjagran.com/fashion/women-fashion-trends-2027-india-5-wearable-styles-leading-the-year-10342005"
+      }
+     ],
+     "box": {
+      "title": "Before you pay",
+      "rows": [
+       [
+        "Fabric",
+        "Cotton-linen or a crinkled weave"
+       ],
+       [
+        "First colour",
+        "One solid, not a print"
+       ],
+       [
+        "Waistband",
+        "Flat front, elastic back"
+       ],
+       [
+        "The test",
+        "Three outfits in your head"
+       ],
+       [
+        "Washing",
+        "Always both halves together"
+       ]
+      ]
+     }
+    },
+    {
+     "tag": "For women",
+     "title": "Eyelet: the holes are the point",
+     "dek": "Cutwork cotton is pretty, cool and older than every trend that has claimed it. Wear one piece and keep everything else quiet.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1594734415578-00fc9540929b",
+      "alt": "White textile on a brown wooden table",
+      "by": "Rue S",
+      "page": "https://unsplash.com/photos/white-textile-on-brown-wooden-table-XivbqAPEoJg"
+     },
+     "body": [
+      "Every few years fashion rediscovers cotton with holes in it and behaves as if it had found water. You'll see it sold as broderie anglaise, schiffli or just eyelet. Your grandmother had a petticoat edged with it. It's back on the lists for 2027, and this time it's worth joining in, since fabric with ventilation is exactly what Mumbai ordered.",
+      "The rule is one piece at a time. An eyelet blouse with plain trousers looks sharp. An eyelet blouse with an eyelet skirt looks like a very nice tablecloth.",
+      "The easiest place to start is a shirt. Look for cutwork on the sleeves or the yoke, with plain cotton over the chest. You get the detail without having to think about what's underneath. Tuck it into dark, straight jeans or navy trousers, and add flat tan sandals.",
+      "The Jagran's writer likes trousers with a lace hem and a plain T-shirt, which is the cleverer idea. All the interest is at the ankle, so nobody at a desk sees it until you stand up.",
+      "If the whole top is cutwork, wear a slip close to your skin tone. White under white shows more, which surprises people. A white camisole glows through the holes like a torch.",
+      "White isn't the only choice. Navy, black and olive eyelet look more grown-up and survive an auto ride.",
+      "Check the back of the fabric before you buy. Good work has tidy, tight stitching round each hole. Loose threads there will become bigger holes by March.",
+      "Wash it inside out in a mesh bag, and take off rings and bracelets before you put it on. Skip lace over lace, and any trim that scratches in the shop. It won't get friendlier."
+     ],
+     "sources": [
+      {
+       "name": "The Daily Jagran, five styles for 2027",
+       "url": "https://www.thedailyjagran.com/fashion/women-fashion-trends-2027-india-5-wearable-styles-leading-the-year-10342005"
+      }
+     ]
+    },
+    {
+     "tag": "For women",
+     "title": "A belt is the cheapest new outfit you'll buy",
+     "dek": "Waists are back. You can get there with a strip of leather and two minutes at the mirror.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1778882996728-952ed23dc6f4",
+      "alt": "Close-up of textured brown leather",
+      "by": "Igor Karimov",
+      "page": "https://unsplash.com/photos/close-up-of-textured-brown-leather-material-OAO6msc_Y9w"
+     },
+     "body": [
+      "For several years we've all been dressed as elegant tents. It was comfortable and nobody complained. Now the shape is coming back in, with corset seams, soft peplums and belts worn over loose things. Ignore the corset. Take the belt.",
+      "Look in the cupboard for what you own that's good but shapeless: a long shirt, a flowing dress, a straight kurta, last year's oversized blazer. Each one is an outfit waiting for a middle.",
+      "Where it goes matters more than what it is. Put your hands on your sides and bend sideways. The crease is your waist, and the belt sits there or just above, never on the widest part of the hip. If you're short in the body, choose a narrow one. If you're tall or broad, a wide one looks balanced and a thin one looks like string.",
+      "Then blouse the fabric. Fasten the belt, raise both arms, and let a little cloth fall over the top. That small step is the difference between styled and parcelled.",
+      "Three to try. A long white shirt over slim trousers, belted in tan. A plain cotton dress with a wide woven belt and flat shoes. And a straight kurta with a narrow leather belt and dark trousers, which gives you a nearly free office outfit.",
+      "Buy tan or dark brown before black, because it goes with more of what we wear here. Real leather will outlast several fake ones that peel in the humidity. Ask the shop or a cobbler for two extra holes, one on each side, because lunch is real.",
+      "Skip logos on the buckle, and elastic that pinches. If you can't sit through a film in it, it's armour."
+     ],
+     "sources": [
+      {
+       "name": "The Daily Jagran, five styles for 2027",
+       "url": "https://www.thedailyjagran.com/fashion/women-fashion-trends-2027-india-5-wearable-styles-leading-the-year-10342005"
+      }
+     ]
+    },
+    {
+     "tag": "For men",
+     "title": "A kurta and jeans, done like you meant it",
+     "dek": "Everybody owns both. The trouble is the length, the shoe and the word 'ethnic'.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1615799998603-7c6270a45196",
+      "alt": "Plain white woven textile, close up",
+      "by": "Kiwihug",
+      "page": "https://unsplash.com/photos/plain-white-woven-textile-texture-MS9Tnh3if1o"
+     },
+     "body": [
+      "Most men keep the kurta for festivals, and take it out once a year with fold lines as sharp as a map. A shame. In Mumbai there is no better Saturday shirt. It's loose, it breathes, and it forgives a second helping.",
+      "Get the length right, and the rest is easy. With jeans, the kurta should be short, ending at mid-thigh. A knee-length one over denim looks as though you lost half an outfit. Keep the long ones for slim pyjamas or churidars.",
+      "Next, the shoulder. The seam should sit at the edge of the bone. You want about a fist of space at the chest, so that it skims without billowing. Sleeves should reach the wrist bone, and then you can roll them twice. Test it by sitting cross-legged on the shop floor. Shreeman, which sells kurtas, recommends this, and the staff will have seen worse.",
+      "Cloth: handloom cotton or khadi for now, mulmul and linen from March. Solid colours are easier than prints. Try indigo, rust, bottle green or plain white, with a band collar and the top button open.",
+      "The jeans should be straight, dark and without holes. Light ripped denim under a handmade kurta is two people arguing.",
+      "On your feet: Kolhapuris, leather sandals or loafers. Clean white sneakers are fine with a short one. Laced Oxfords aren't, and nor are rubber slippers.",
+      "For Friday at work, put a plain, collarless waistcoat over it. Carry a proper bag, not a laptop backpack with a bank's name on it.",
+      "Wash it gently and dry it in the shade. Skip the heavy ironing. A kurta that's slightly soft looks worn by somebody, and that's the idea."
+     ],
+     "sources": [
+      {
+       "name": "Shreeman, a guide to kurtas (they sell them)",
+       "url": "https://shreeman.in/en-us/blogs/insights/kurta-for-men-complete-guide"
+      }
+     ]
+    },
+    {
+     "tag": "For men",
+     "title": "The knitted polo does the work of three shirts",
+     "dek": "Smarter than a T-shirt, cooler than a shirt and tie, and very hard to get wrong.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1562157873-818bc0726f68",
+      "alt": "Assorted coloured folded shirts on a wooden panel",
+      "by": "Md Salman",
+      "page": "https://unsplash.com/photos/assorted-color-folded-shirts-on-wooden-panel-tWOz2_EK5EQ"
+     },
+     "body": [
+      "There are three sorts of polo shirt. Piqué is the one with the waffle texture that you wore on sports day. Jersey is a T-shirt with a collar. And then there's the knitted one, in fine cotton or merino, which hangs like a light jumper and makes its owner look as if he reads.",
+      "Buy the third. It's the smartest of them, it works under a soft jacket, and it crosses from a client lunch to a bar without asking you to change.",
+      "The fit is simple. The shoulder seam sits at the edge of your shoulder. The sleeve ends around the middle of the upper arm and touches it without gripping. The hem covers your belt and stops well before the seat of your trousers. The chest is close, not stretched. If you can count buttons by their strain, go up a size.",
+      "Three ways. Navy, tucked into pleated grey trousers with a brown belt, for the office. Cream or olive, untucked, over dark jeans and white sneakers, for Saturday. Dark brown or wine, under an unlined jacket, for dinner. Keep the top button open and the collar down. It is no longer 2006.",
+      "For Mumbai, choose cotton. Merino is lovely on a flight and for an evening in Delhi in January. Anything with a lot of polyester will smell by the second meeting.",
+      "Avoid big logos, shiny sports fabric with chinos, and a polo under a full suit, which looks like a man whose luggage is in Frankfurt.",
+      "Wash it cold and dry it flat on a towel. If you hang it wet, gravity will turn it into a dress. Fold it, never use a hanger, and it'll look after you for years."
+     ],
+     "sources": [
+      {
+       "name": "Men's Array, how to style a polo",
+       "url": "https://mensarray.com/how-to-style-a-polo-shirt/"
+      }
+     ]
+    },
+    {
+     "tag": "For men",
+     "title": "Dark jeans: buy once, wash rarely, hem properly",
+     "dek": "One good pair can do most of a week. Here is how to find it and then leave it alone.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1714729382668-7bc3bb261662",
+      "alt": "Five pairs of jeans hanging on a clothes rack",
+      "by": "TuanAnh Blue",
+      "page": "https://unsplash.com/photos/five-pairs-of-jeans-hanging-on-a-clothes-rack-2QSK4kFoVZE"
+     },
+     "body": [
+      "If your office has relaxed about jeans, don't make it regret that. The pair that gets you through Friday meetings, flights and dinner is dark, even and boring. Boring is the compliment here.",
+      "Choose deep indigo with no fading on the thighs, no whiskers and no holes. Look for a straight leg, neither tight at the calf nor wide enough for two. A medium-high waist keeps a shirt tucked in and is kinder to the stomach than a low one.",
+      "For our weather, weight matters. Ask for something around 10 to 12 ounces. The heavy stuff that denim lovers adore is magnificent in Manali and a punishment at Dadar. One or two per cent of stretch is plenty. More than that, and the knees will bag by lunch.",
+      "Try them on properly. Squat. Sit for a full minute. You should be able to slide two fingers into the waistband, not your whole hand. Denim gives a little at the waist and not at all in the thigh, so if the thigh is tight, move on.",
+      "Then the hem, where most pairs are ruined. It should just touch the top of the shoe. Ask the tailor to keep the original edge and sew it back on, which costs little more and looks factory-made. Wash the jeans once before he cuts.",
+      "After that, leave them alone. Wash every five or six wears, inside out, in cold water, and dry them in the shade. In between, air them overnight. New indigo rubs off, so keep them away from pale sofas and white car seats for the first month.",
+      "Skip coloured stitching that shouts, and the matching denim jacket. One half at a time."
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "sex",
+   "name": "Sex & relationships",
+   "art": "art/2027-01-02-sex.svg",
+   "alt": "A dim hotel bar at night with two glasses on the counter, a room key, a black leather glove and a gold mask",
+   "stories": [
+    {
+     "title": "Strangers at the bar",
+     "dek": "You've been together for years. On Friday you'll meet for the first time. A guide to role play for people who think they can't act.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1562846900-6429fa09e156",
+      "alt": "Gold and white masquerade ball mask",
+      "by": "Vlad Hilitanu",
+      "page": "https://unsplash.com/photos/gold-and-white-masquerade-ball-mask-kEqcai34ce4"
+     },
+     "body": [
+      "You get there first and take a stool at the end. Ten minutes later somebody walks in, in a shirt you've never seen. They don't wave. They sit down two places away, order, and look at you for slightly too long. Then they ask if you're waiting for someone.",
+      "You know exactly how this person takes their tea. Tonight you don't know anything at all. That's the whole trick, and it works because desire likes a gap to cross, and living together closes most of them.",
+      "## It isn't acting",
+      "People refuse role play because they imagine a script, an accent and a cape. Forget those. You don't need to be good at it. You need to be willing to stay in it for ten minutes without winking. Emma Velicski, who makes role-play kits for a living and so has an interest in the matter, says to build a scene round one simple action, not a plot. Start with five minutes. If it fades into ordinary sex, nothing has failed.",
+      "## Choose who has the power",
+      "Every scene worth doing has a tilt in it. Somebody wants something, and somebody decides. Pick the tilt first, and the costumes take care of themselves. The stranger who does the choosing, and the one who gets chosen. The strict hotel manager and the guest who has broken a rule. The thief, and the owner who came home early. The interviewer with very personal questions. The masseur who has been told to be professional, and a client who'd rather he weren't.",
+      "Everyone in the scene is an adult, always. Skip anything built on youth.",
+      "## Settle it in daylight",
+      "Decide over coffee, dressed. What's the scene? What is each of you hoping will happen? What's off the table? In role play, \"no\" and \"stop\" may be part of the script, so choose a word that couldn't be. \"Red\" ends everything at once. \"Yellow\" means ease off, and you can say it without leaving the room. If a mouth will be busy, agree on a hand signal: three taps.",
+      "Say what you don't want to be called, too. Words land harder than you'd expect.",
+      "## The bar, minute by minute",
+      "Arrive separately. Wear one thing that your partner hasn't seen, and a different scent. Use another name if it helps. Don't use your real history, because the fun is in inventing. Ask what a stranger would ask. Lie well. Touch nothing for the first half-hour, then only a wrist.",
+      "Let one of you lead. \"I have a room\" is a very good sentence, even if the room is your own flat and the other one has the keys. Keep the game between the two of you. The barman and the next table haven't agreed to be in it, so in public it should look like flirting and nothing more.",
+      "## Behind the door",
+      "Stay in character as you go in. The stranger doesn't know where the light switch is. The stranger asks before unbuttoning anything, in a low voice, and enjoys the answer. Undress one person fully before the other takes off a shoe. Give instructions, if that's your tilt. \"Stand there. Turn round. Slowly.\" If you're the one obeying, take your time about it.",
+      "You'll laugh at some point. Good. Let it pass, hold their eye and carry on with the last line you remember. Laughing isn't the end of a scene. Explaining is.",
+      "## Afterwards",
+      "Come back properly. Use their real name. Take off the shirt, the ring, the voice. Bring water and something to eat, lie close, and ask one question: which moment would you do again? A scene with strong feelings in it, such as jealousy, shame or being refused, can leave somebody low the next day. Check in the next evening. If it keeps hurting, don't repeat that one. If it stirs up something old, a sex therapist is a good person to tell.",
+      "And keep the shirt at the back of the cupboard. The stranger may be in town again."
+     ],
+     "sources": [
+      {
+       "name": "Talk Sex with Annette, Role Play 101",
+       "url": "https://www.buzzsprout.com/1692988/episodes/19324040-role-play-101-from-cringe-to-craving"
+      }
+     ],
+     "box": {
+      "title": "The first meeting",
+      "rows": [
+       [
+        "Decide first",
+        "Who holds the power"
+       ],
+       [
+        "Stop word",
+        "Red, never just no"
+       ],
+       [
+        "Mouth busy",
+        "Three taps"
+       ],
+       [
+        "Length",
+        "Five minutes is a scene"
+       ],
+       [
+        "In public",
+        "Flirting only"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Say it slowly",
+     "dek": "Dirty talk isn't a performance. It's a commentary, delivered very close to the ear by someone who is paying attention.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1727515546577-f7d82a47b51d",
+      "alt": "A black leather jacket lying on a bed",
+      "by": "Anna Evans",
+      "page": "https://unsplash.com/photos/a-black-leather-jacket-laying-on-top-of-a-bed-YehJ089r0uY"
+     },
+     "body": [
+      "Most people can do it in their heads. Then they open their mouths and sound like a customer survey. The cure is to aim lower. You aren't writing a scene. You're telling one person the truth, one line at a time.",
+      "Start with what's happening. \"Your hands are cold.\" \"You're holding your breath.\" It's only description, but said against a neck in the dark it becomes something else, because it proves that you're watching.",
+      "Then say what you want. \"I've been thinking about this since lunch.\" \"Don't move yet.\" Short sentences work best. So does silence. Say it, then wait, and make them feel the wait.",
+      "Then ask. Questions are where the power is. \"Do you want it?\" \"How much?\" \"Say it properly.\" Making someone say aloud what they'd like is one of the gentlest and most ruthless things you can do with your clothes on.",
+      "Settle the vocabulary first, in the daytime. Which words for bodies turn you on, and which kill it? Is praise the thing, or a bit of scolding, or being called something filthy? If you like being talked down to, agree on exactly which words, because the line between hot and hurtful is one word wide. Never use a real insecurity. \"Red\" stops everything.",
+      "Hindi, Marathi, English, all three. Use the language that makes you blush, as that's the one that works.",
+      "If you're shy, begin by message. Send one line at four in the afternoon and nothing more until dinner. Check they're free to read it, and keep faces and names out of any pictures.",
+      "If you get it wrong, say sorry, ask what would have been better, and go on. And if nothing comes, just say their name. Slowly. It has never failed."
+     ],
+     "sources": [
+      {
+       "name": "Healthline, a beginner's guide to talking dirty",
+       "url": "https://www.healthline.com/health/healthy-sex/talking-dirty"
+      }
+     ]
+    },
+    {
+     "title": "Second skin: leather, latex and why it works",
+     "dek": "For some people it's the smell. For others it's the shine, or the sound of a zip. A beginner's guide to getting dressed for it.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1769674277892-2c46fa0b4216",
+      "alt": "Close-up of black leather",
+      "by": "yinrong liu",
+      "page": "https://unsplash.com/photos/close-up-texture-of-black-leather-material-WusUsHLHcH4"
+     },
+     "body": [
+      "A leather glove, drawn on slowly, finger by finger, while somebody watches. Nothing has happened yet. Everything has been announced.",
+      "A material fetish is just that: the cloth itself is the charge. Leather is weight, warmth and smell. It creaks. It suggests authority, and it goes on changing with the person inside it. Latex is the opposite. It's tight, cool, silent and glossy, and it makes the wearer feel both covered and completely exposed.",
+      "Start small. One pair of gloves. A belt, worn over nothing. Boots left on. Let your partner see it, then smell it, then feel it across the back of the neck, in that order. Give the clothes a rule: while the gloves are on, one of you is in charge.",
+      "Leather is easy to live with. Wipe it, hang it somewhere dry, and watch for mould in the monsoon.",
+      "Latex needs a little ceremony. Cut your nails and take off your rings. Put some powder or silicone lubricant inside, then ease it on. Don't tug. Getting dressed is half the fun if you have help. Never let oil near it, including body lotion and coconut oil, because oil destroys it. That's true of latex condoms too. Afterwards, rinse it, dry it, dust it and keep it out of the sun.",
+      "It's hot in there. Keep the air conditioning on, drink water, and take it off if you feel faint or sick. Nothing should ever cover the nose and mouth.",
+      "If you have a latex allergy, or condoms and rubber gloves make you itch, don't try it, whatever a shop tells you. Hives, swelling or trouble breathing is an emergency. Shiny vinyl will give you the look without the rubber.",
+      "Then come closer, and listen to it move."
+     ],
+     "sources": [
+      {
+       "name": "NOW Toronto, a beginner's guide to latex",
+       "url": "https://nowtoronto.com/lifestyle/a-beginners-guide-to-latex/"
+      }
+     ]
+    },
+    {
+     "title": "Kinky people are doing fine, thank you",
+     "dek": "A new Spanish study of 1,884 adults found calmer, more secure people where the old theories expected damaged ones.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1740644544854-fab320fef7df",
+      "alt": "A black and white photo of a person holding a mask",
+      "by": "Adhitya Sibikumar",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-person-holding-a-mask-ypUoIc9uheo"
+     },
+     "body": [
+      "For a hundred years, the polite assumption was that anyone who liked being tied up must have been hurt.  The evidence has been walking away from it for some time.",
+      "The latest comes from Madrid. A team led by Óscar Lecuona at the Complutense University gave personality questionnaires to 1,884 adults in Spain, about 60 per cent of whom practised BDSM. That group was more likely to be secure in close relationships, more conscientious, less anxious in temperament and less afraid of being rejected. Dominants scored highest of all, on well-being as well. For submissives and people who switch, the differences were smaller. Those with more experience tended to look healthier still. It appeared in the Journal of Homosexuality, and it backs up a Dutch study from 2013.",
+      "Now the small print, because it matters. This is one snapshot, and people reported on themselves. They were recruited online and through a sex-toy shop's newsletter, with a median age of 28, and more than half were LGBTQIA+. It shows a link. It doesn't show that a pair of cuffs will calm you down. Secure people may simply find it easier to ask for what they want.",
+      "Still, that last part is worth borrowing, whatever you like in bed. Kink makes you discuss it first. What do you want? What's forbidden? How will I know you've had enough? Most couples never have that conversation once.",
+      "So have it tonight. One thing each that you'd like, one that you wouldn't, one you're curious about. Say it out loud, looking at each other. You may not even make it to the cuffs.",
+      "If a desire frightens you, or you can't stop when you want to, talk to a kink-aware therapist. That's a reason for help, not for shame."
+     ],
+     "sources": [
+      {
+       "name": "Men's Journal, on the Spanish BDSM study",
+       "url": "https://www.mensjournal.com/health/bdsm-emotionally-stable-secure-attachment-study-1884-adults"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
