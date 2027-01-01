@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Off Duty magazine</title>
-<meta name="claude:search" content="A weekend magazine with full-length stories on travel, food, films, books, wellness, lifestyle, and adult relationships. Readers open stories in place, move to the next one, and choose past issues from a calendar. Bright drawings and photographs, hand-lettered titles, and a dark, moody look for the relationships section.">
+<meta name="claude:search" content="A weekend magazine with full-length stories on travel, food, films, books, wellness, lifestyle, fashion, and adult relationships. Readers open stories in place, move to the next one, and choose past issues from a calendar. Bright drawings and photographs, hand-lettered titles, and a dark, moody look for the relationships section.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="A weekend magazine: travel, food, films, books, wellness, lifestyle, and relationships.">
+<meta name="description" content="A weekend magazine: travel, food, films, books, wellness, lifestyle, fashion, and relationships.">
 <meta name="theme-color" content="#2b1033">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -70,6 +70,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 <style>
 #travel,[data-s=travel]{--c:#0b6f82;--t:#fff}#food,[data-s=food]{--c:#ffc22e;--t:#2b1033}#films,[data-s=films]{--c:#6d0f3a;--t:#fff}#books,[data-s=books]{--c:#b8450f;--t:#fff}
 #wellness,[data-s=wellness]{--c:#3a2f96;--t:#fff}#lifestyle,[data-s=lifestyle]{--c:#0f4f45;--t:#fff}
+#fashion,[data-s=fashion]{--c:#b5174f;--t:#fff}
 #sex,[data-s=sex]{--c:#2a0714;--t:#f6e3d3;--paper:#180309;--ink:#f3dfd3;--soft:#c9a294;--rule:#4d1b2a;--pop:#f0b768;--show:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;background:var(--paper);color:var(--ink)}
 #sex h2,[data-s=sex] h1{font-style:italic;font-weight:500}
 .open{color:inherit;text-decoration:none;display:block}
@@ -82,7 +83,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .cards{display:grid;gap:26px;padding-block:30px 52px}
 .card{display:grid;grid-template-columns:116px minmax(0,1fr);gap:16px;align-items:start}
 .pic{background:var(--c);aspect-ratio:1;overflow:hidden;border-radius:6px}.pic img{display:block;width:100%;height:100%;object-fit:cover}
-.card h3{font-size:21px;line-height:1.2;font-weight:700}.card p{font-size:17px;line-height:1.4;margin-top:6px;color:var(--soft)}.card small{font-size:15px;color:var(--pop);font-weight:700;display:block;margin-top:6px}
+.card em{display:block;font-style:normal;font-weight:700;font-size:16px;color:var(--pop);margin-bottom:2px}.card h3{font-size:21px;line-height:1.2;font-weight:700}.card p{font-size:17px;line-height:1.4;margin-top:6px;color:var(--soft)}.card small{font-size:15px;color:var(--pop);font-weight:700;display:block;margin-top:6px}
 .open:hover h3,.open:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 @media(min-width:760px){
  .head{grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(600px,52vw)}
@@ -111,7 +112,7 @@ footer b{font:400 34px/1 var(--show);color:#ffc22e}
 <main id="main"><p class="wrap" style="padding-block:40px">Opening the latest issue…</p></main>
 </div>
 <article id="story" tabindex="-1" hidden></article>
-<footer><div class="wrap"><b>Off Duty</b><p>A new issue every Friday evening. Prices, dates and listings were checked when the issue was written, so confirm before you book. Photos are illustrative and come from Unsplash photographers. Health pieces are for general reading, not medical advice.</p></div></footer>
+<footer><div class="wrap"><b>Off Duty</b><p>A new issue every Tuesday, Thursday and Saturday morning. Prices, dates and listings were checked when the issue was written, so confirm before you book. Photos are illustrative and come from Unsplash photographers. Health pieces are for general reading, not medical advice.</p></div></footer>
 
 <style>
 dialog{border:0;border-radius:18px;padding:20px;width:min(380px,calc(100vw - 32px));background:var(--paper);color:var(--ink)}
@@ -135,8 +136,8 @@ const get=async f=>{const r=await fetch('editions/'+f+'.json',{cache:'no-store'}
 const src=a=>a&&a.length?`<div class="src">Sources: ${a.map(s=>`<a href="${link(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</div>`:'';
 const mins=s=>Math.ceil(s.body.join(' ').split(/\s+/).length/190)+' min read';
 const photo=(p,w,h)=>p?`<img src="${link(p.src)}?auto=format&fit=crop&q=70&w=${w}&h=${h}" alt="${esc(p.alt)}" data-p>`:'';
-const card=(sec,i)=>{const s=sec.stories[i];return `<a class="open card" href="#${esc(sec.id)}-${i+1}"><div class="pic">${photo(s.photo,600,i?600:400).replace('<img','<img loading="lazy"')}</div><div><h3>${esc(s.title)}</h3><p>${esc(s.dek)}</p><small>${mins(s)}</small></div></a>`};
-const section=(s,i)=>{const l=s.stories[0];return `<section id="${esc(s.id)}" class="${i%2?'flip':''}"><a class="open head" href="#${esc(s.id)}-1"><figure><img src="${esc(s.art)}" alt="${esc(s.alt)}"${i>1?' loading="lazy"':''}></figure><div><span>${esc(s.name)}</span><h2>${esc(l.title)}</h2><p>${esc(l.dek)}</p><b class="go">Read the story, ${mins(l).replace(' read','')}</b></div></a>
+const card=(sec,i)=>{const s=sec.stories[i];return `<a class="open card" href="#${esc(sec.id)}-${i+1}"><div class="pic">${photo(s.photo,600,i?600:400).replace('<img','<img loading="lazy"')}</div><div>${s.tag?`<em>${esc(s.tag)}</em>`:''}<h3>${esc(s.title)}</h3><p>${esc(s.dek)}</p><small>${mins(s)}</small></div></a>`};
+const section=(s,i)=>{const l=s.stories[0];return `<section id="${esc(s.id)}" class="${i%2?'flip':''}"><a class="open head" href="#${esc(s.id)}-1"><figure><img src="${esc(s.art)}" alt="${esc(s.alt)}"${i>1?' loading="lazy"':''}></figure><div><span>${esc(s.name)}${l.tag?', '+esc(l.tag.toLowerCase()):''}</span><h2>${esc(l.title)}</h2><p>${esc(l.dek)}</p><b class="go">Read the story, ${mins(l).replace(' read','')}</b></div></a>
 <div class="wrap cards">${s.stories.slice(1).map((_,k)=>card(s,k+1)).join('')}</div></section>`};
 // A photo that can't load gives way to the drawing in lists, and disappears from a story.
 document.addEventListener('error',e=>{const i=e.target;if(!i.dataset||!('p' in i.dataset))return;const f=i.closest('figure');if(f){f.remove();return}const s=i.closest('section'),x=ed.sections.find(q=>s&&q.id===s.id);if(x){delete i.dataset.p;i.src=x.art}else i.remove()},true);
@@ -145,7 +146,7 @@ function read(id){
   if($('story').hidden)at=scrollY;
   const all=ed.sections.flatMap(q=>q.stories.map((_,k)=>[q,k])),k=all.findIndex(([q,z])=>q===sec&&z===i),[ns,nk]=all[(k+1)%all.length];
   const el=$('story');el.dataset.s=sid;
-  el.innerHTML=`<header class="sh"><div class="wrap"><button id="back">‹ Back to the issue</button><span>${esc(sec.name)}, ${mins(s)}</span><h1>${esc(s.title)}</h1><p>${esc(s.dek)}</p></div></header>
+  el.innerHTML=`<header class="sh"><div class="wrap"><button id="back">‹ Back to the issue</button><span>${esc(sec.name)}${s.tag?' '+esc(s.tag.toLowerCase()):''}, ${mins(s)}</span><h1>${esc(s.title)}</h1><p>${esc(s.dek)}</p></div></header>
 ${s.photo?`<figure class="big">${photo(s.photo,1400,820)}<figcaption><i>${esc(s.photo.alt)}. Illustrative photo: <a href="${link(s.photo.page)}" target="_blank" rel="noopener">${esc(s.photo.by)}, Unsplash</a></i></figcaption></figure>`:''}
 <div class="txt">${s.body.map(p=>p.startsWith('## ')?`<h2>${esc(p.slice(3))}</h2>`:`<p>${esc(p)}</p>`).join('')}${s.box?`<aside><h3>${esc(s.box.title)}</h3><dl>${s.box.rows.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></aside>`:''}${src(s.sources)}</div>
 <div class="wrap next"><b>Read next</b><section id="n-${esc(ns.id)}" style="background:none">${card(ns,nk).replace('class="open card"','class="open card"')}</section></div>`;

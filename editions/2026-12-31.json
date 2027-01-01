@@ -1,0 +1,1233 @@
+{
+ "date": "2026-12-31",
+ "name": "The New Year's Eve issue",
+ "cover": {
+  "line": "Nothing is due tonight.",
+  "text": "Chikoo by the sea, a pot of undhiyu, a kidnapping with too many shareholders, the truth about hangovers, a suit that breathes, and two words that make someone wait."
+ },
+ "sections": [
+  {
+   "id": "travel",
+   "name": "Travel & leisure",
+   "art": "art/2026-12-31-travel.svg",
+   "alt": "A train passing between a chikoo orchard and a wide beach as the sun goes down",
+   "stories": [
+    {
+     "title": "Bordi: a beach, an orchard and a fruit with its own festival",
+     "dek": "Under two hours by train, then thirty-five minutes in an auto. Go in January, when the chikoo gets a party.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1562753205-f8d7672e5eaa",
+      "alt": "Brown round fruit",
+      "by": "Utsman Media",
+      "page": "https://unsplash.com/photos/brown-round-fruit-W2fv3mNODM8"
+     },
+     "body": [
+      "Nobody brags about going to Bordi. That is the first thing to like about it. It sits near the top edge of Maharashtra's coast, past Dahanu, with a wide, flat beach on one side and chikoo orchards on the other. There is very little to do, and the place doesn't apologise for it.",
+      "## Take the train, not the highway",
+      "It is 154 kilometres from Dadar, which means about four hours by car if you leave at ten in the morning. The Gujarat Superfast does Dadar to Dahanu Road in roughly an hour and forty minutes. Shared autos wait outside the station and take about 35 minutes to Bordi, at around Rs 50 a seat. You will be looking at the sea while your friends are still looking at the toll plaza.",
+      "## What a day looks like",
+      "Walk on the beach early. The tide goes a long way out here and leaves a mirror of wet sand, and for an hour you may share it with a few dogs and a man on a cycle. There are no lifeguards, so paddle and stay in the shallows.",
+      "Then go inland. The lanes behind the beach run between orchards, and the shade is real. Look for farm stalls selling chikoo by the kilo, along with whatever has been made from it that week: chips, pickle, sweets. A good chikoo is soft like a ripe avocado, smells faintly of brown sugar, and should never be squeaky. If it squeaks, it needs two more days on the kitchen counter.",
+      "In the afternoon, do nothing. Take a book. At sunset the whole village seems to drift back to the beach, and so will you.",
+      "## The festival",
+      "The Chikoo Festival runs from 15 to 17 January, noon to ten at night. Expect crowds, food and local craft, and a much livelier Bordi than the one described above. If you want the quiet version, go a weekend earlier. If you want the chikoo ice cream, don't.",
+      "## Where to stay",
+      "Pick a farm stay over a beach hotel, because the orchard is the point. Save Farm and Ambadnya Farm are two comfortable ones. Save Farm was recently listed at Rs 7,500 plus tax for two with three vegetarian meals, which is a little above our usual range until you take out the food. Ask about hot water, and book early for the festival.",
+      "## Getting back",
+      "On Sundays a local leaves Dahanu Road at 5:45 pm and reaches Dadar just before eight. The last one goes at 7:45 pm. Buses in Bordi stop soon after seven, so arrange your auto before you go to watch the sun set. Check the train times the day before, as they do change.",
+      "Carry a cloth bag. You are going to buy more chikoo than you can eat, and your neighbours are about to like you."
+     ],
+     "sources": [
+      {
+       "name": "Travelsa",
+       "url": "https://travelsa.ai/blog/weekend-getaways-near-mumbai"
+      }
+     ],
+     "box": {
+      "title": "Bordi in brief",
+      "rows": [
+       [
+        "From Dadar",
+        "About 1 h 40 min to Dahanu Road"
+       ],
+       [
+        "Shared auto",
+        "About Rs 50, 35 minutes"
+       ],
+       [
+        "January weather",
+        "17 to 28 degrees"
+       ],
+       [
+        "Chikoo Festival",
+        "15 to 17 January, noon to 10 pm"
+       ],
+       [
+        "Last Sunday local",
+        "7:45 pm, Dahanu Road"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Thirteen evenings of ragas in Ahmedabad",
+     "dek": "The Saptak festival starts on New Year's Day. It is a very good reason to take an evening train.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1646765495885-8a61595cb9cf",
+      "alt": "A man playing a musical instrument in front of a microphone",
+      "by": "Saubhagya gandharv",
+      "page": "https://unsplash.com/photos/a-man-playing-a-musical-instrument-in-front-of-a-microphone-XQ3zQmywpX8"
+     },
+     "body": [
+      "While the rest of us recover from the 31st, Ahmedabad tunes a tanpura. The Saptak Annual Music Festival runs from 1 to 13 January at the L D Arts College campus. This is its 48th year: thirteen evenings of Indian classical music, mostly Hindustani.",
+      "You don't need to know your ragas. You need a shawl, a light dinner and some patience. The opening of a raga is slow on purpose, a bit like watching someone walk through a dark house and switch on the lamps one by one. Give it fifteen minutes. When the tabla comes in, you will feel the room sit up.",
+      "Look up the schedule and how seats or passes work before you book your train, since these things fill up. Then plan the day around the night. Concerts run late, so sleep in.",
+      "Spend the late morning in the pols, the old city's tight neighbourhoods of carved wooden houses, hidden squares and bird feeders on poles. Go on foot with a guide if you can, because the best doorways don't look like much from the lane. The Calico Museum of Textiles is the other great thing here. Visits are limited, so write to them well ahead.",
+      "For a place to sleep, look for one of the restored old houses in the pols or a plain business hotel near the river. Either should sit in the middle of the price range, and you will mostly be using it for a bath.",
+      "Eat on the street in the evening, then go and listen. Two nights is right. Three, and you'll start humming on calls."
+     ],
+     "sources": [
+      {
+       "name": "Outlook Traveller",
+       "url": "https://www.outlooktraveller.com/experiences/places-of-interest/january-2027-long-weekends-8-best-places-to-plan-a-short-holiday"
+      }
+     ]
+    },
+    {
+     "title": "The flamingos are in Airoli. Check the tide, not the traffic",
+     "dek": "A boat, a creek and a very pink commute, without leaving the city.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1506857170102-783e03df14ed",
+      "alt": "Three flying flamingos",
+      "by": "Vincent van Zalinge",
+      "page": "https://unsplash.com/photos/three-flying-flamingos-ZRsX3uoQxNY"
+     },
+     "body": [
+      "Mumbai has a wildlife sanctuary with a view of its own power lines. Thane Creek fills up in winter with lesser and greater flamingos, which come for the food in the mud. They stand about in their thousands looking like spilt paint, and then they all take off at once.",
+      "The way to see them is the boat from the Coastal and Marine Biodiversity Centre at Airoli. It goes out for about an hour, past mangroves, egrets and herons. It runs with the high tide, so the timing changes every day.",
+      "That makes the phone call more important than the plan. Ring the centre before anything else, on 99876 73737, and ask three things: whether boats have started for the season, what time the tide is right on your day, and the current fare. Listings we checked ranged from about Rs 400 to Rs 650, with weekends costing more. Last season one operator's boats only began in mid-January, and the numbers of birds keep building after that. February and March are very good.",
+      "Weekend seats go quickly, so book about a week ahead. If the centre is full, Wildnest runs guided trips with binoculars for around Rs 1,350 on weekends, including the boat.",
+      "Wear dull colours and a cap. Sit on the side away from the sun if you want photographs, and ask the boatman to cut the engine for a minute. That minute is what you came for.",
+      "Afterwards, go and find breakfast in Thane. Misal is the correct answer."
+     ],
+     "sources": [
+      {
+       "name": "Mindtrip",
+       "url": "https://mindtrip.ai/attraction/airoli-maharashtra/thane-creek-flamingo-sanctuary/at-YtkVXTU0"
+      },
+      {
+       "name": "Wildnest",
+       "url": "https://www.wildnest.in/packages/view/flamingo-watching-at-flamingo-sanctuary-thane-creek"
+      },
+      {
+       "name": "The Tern Travellers",
+       "url": "https://theterntravellers.com/trip/flamingo-boat-safari-mumbai/"
+      }
+     ]
+    },
+    {
+     "title": "Daman is two forts and a long lunch",
+     "dek": "Leave Dadar before six and you can be on the ramparts by nine-thirty.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1606978185629-20fc53d75703",
+      "alt": "Green trees near the sea in daytime",
+      "by": "Mayur Deshpande",
+      "page": "https://unsplash.com/photos/green-trees-near-sea-during-daytime-eSduqXok0OU"
+     },
+     "body": [
+      "Daman has a reputation, and the reputation is mostly cheap beer. Go for the walls instead. Two Portuguese sea forts face each other across a small river, and both are free to enter.",
+      "Moti Daman, on the south bank, is the one to walk slowly. The walls hold a whole quiet quarter: old churches, big trees, government offices in buildings far too handsome for paperwork. Climb up to the ramparts for the view of the river mouth and the fishing boats. Then cross to Nani Daman, which is smaller and busier, and has the market at its feet.",
+      "Getting there is easier than people think. The Gujarat Superfast leaves Dadar at 5:52 am and reaches Vapi at 8:23. From there an auto or taxi takes about half an hour and costs Rs 300 to Rs 600 for the vehicle. To come home, the Saurashtra Express in the afternoon gets to Dadar at about 7:20 pm. Sunday seats fill up, so book the return first.",
+      "Have lunch by the water: fried fish, rice, a wedge of lime, no hurry. In the evening, the road along Devka beach is good for a walk. The shore is rocky, so treat it as a view and not a swim.",
+      "For a night's stay, Hotel Brighton is a comfortable middle choice.",
+      "One rule matters. You can drink in Daman's bars and hotels, but not on the beach or the street, and Gujarat begins at the border. Alcohol is banned there. Don't carry a bottle back through Vapi, not even as a present."
+     ],
+     "sources": [
+      {
+       "name": "Travelsa",
+       "url": "https://travelsa.ai/blog/weekend-getaways-near-mumbai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "art": "art/2026-12-31-food.svg",
+   "alt": "A clay pot of undhiyu over a fire, with purple yam, brinjals, beans and bananas around it",
+   "stories": [
+    {
+     "title": "Undhiyu is a pot of winter. Here is how to make it behave",
+     "dek": "Gujarat's great slow dish has a fearsome reputation. Most of the fear is chopping.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1596797038530-2c107229654b",
+      "alt": "Cooked food in a black cooking pot",
+      "by": "Sanket Shah",
+      "page": "https://unsplash.com/photos/cooked-food-in-black-cooking-pot-eEWlcfydzQ4"
+     },
+     "body": [
+      "Every cuisine has a dish that proves winter was worth it. In Gujarat it is undhiyu: purple yam, small potatoes, baby brinjals, raw banana, flat green beans and fenugreek dumplings, cooked slowly until they stop being separate vegetables and become an argument for staying home.",
+      "The name comes from the Gujarati word for upside down. Farmers packed the vegetables into a clay pot, sealed it, turned it over and buried it with fire on top. You have a kitchen in a fourth-floor flat, so we will use a heavy pan with a lid.",
+      "## The green paste does the work",
+      "Grind a big bunch of coriander, half a fresh coconut, a handful of green garlic if you can find it, four green chillies, a thumb of ginger, a spoon of sesame seeds, salt, a little sugar and the juice of a lime. It should smell so good that you consider eating it on toast. Make more than you need.",
+      "## The dumplings",
+      "For the muthia, mix a cup of chickpea flour with two cups of chopped fenugreek leaves, a pinch of turmeric, chilli, salt, a spoon of oil and a spoon of curd. Use just enough water to hold it together. Roll into small ovals and shallow-fry until brown. Eat two, for quality control.",
+      "## The pot",
+      "Slit the brinjals and the small potatoes and stuff them with paste. Cut the yam and the raw banana into large pieces. Large matters, because small ones turn to mash.",
+      "Heat more oil than feels polite, add ajwain and a pinch of asafoetida, then the beans with a pinch of baking soda. Put the yam and potatoes on top, then the bananas and brinjals. Spread over the rest of the paste, add a small cup of water, cover, and cook on the lowest flame for forty to fifty minutes. Don't stir it. Hold the pan by its ears and shake it now and then. Add the muthia for the last ten minutes, so that they drink up the juices without falling apart.",
+      "Rest it for half an hour. It is better at night than at noon, and better again tomorrow.",
+      "## Serve it properly",
+      "Hot puris, something cold and sweet like shrikhand, and a glass of chaas. Then a sofa.",
+      "## Or let someone else do it",
+      "No shame in that. Hiralal Kashidas Bhajiawala in CP Tank is the old favourite for the Surti kind. Swati Snacks in Tardeo does undhiyu with puri in season. In the suburbs, Jitendra in Goregaon West is a good neighbourhood answer. Varsoo at Chowpatty has it too, along with ubadiyu, its smoky, spicier cousin, and will pack both for home. Ring first, because on a cold weekend it sells out."
+     ],
+     "sources": [
+      {
+       "name": "Wikipedia: Undhiyu",
+       "url": "https://en.wikipedia.org/wiki/Undhiyu"
+      },
+      {
+       "name": "Curly Tales",
+       "url": "https://curlytales.com/india/food/undhiyu-season-is-here-mumbai-spots-to-relish-this-winter-gujarati-delicacy/"
+      },
+      {
+       "name": "The Nod",
+       "url": "https://thenodmag.com/content/mumbai-new-restaurants-bars-food-menus-november-2026"
+      }
+     ],
+     "box": {
+      "title": "The undhiyu rules",
+      "rows": [
+       [
+        "Cut the yam",
+        "Large, or it turns to mash"
+       ],
+       [
+        "Stir",
+        "Never. Shake the pan"
+       ],
+       [
+        "Flame",
+        "Lowest, 40 to 50 minutes"
+       ],
+       [
+        "Muthia go in",
+        "Last ten minutes"
+       ],
+       [
+        "Best eaten",
+        "The next day"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Ponk: the month when a grain becomes a treat",
+     "dek": "Young green jowar, roasted and gone by February. Catch it now.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1788618817416-77683bd32819",
+      "alt": "A serving of bhel puri with puffed rice and sev on newspaper",
+      "by": "Zoshua Colah",
+      "page": "https://unsplash.com/photos/bhel-puri-snack-on-newspaper-njTRk9XkYPc"
+     },
+     "body": [
+      "For most of the year jowar is the sensible flour your doctor approves of. For a few weeks in winter it is a party snack. Ponk is the same grain picked young, while it's still green and soft, then roasted in the ear and beaten loose. It tastes of smoke, grass and milk, and it pops a little between the teeth.",
+      "Surat goes slightly mad for it. The classic plate is warm ponk with lemon-and-pepper sev, a squeeze of lime and a glass of chaas. It is as good as it sounds, and it is finished in four minutes.",
+      "In Mumbai, look in the vegetable markets that serve Gujarati neighbourhoods, and at the better farsan shops. It spoils fast, so buy a small amount, keep it in the fridge and eat it within a day or two. Good ponk is bright green and smells fresh. If it is dull or sour, leave it.",
+      "At home, make bhel. Warm two cups of ponk for a minute in a dry pan. Toss it with chopped onion, tomato, coriander, green chilli, a handful of fine sev, lime and a spoon of green chutney. Add the sev last and eat it standing up, because it goes soft in no time.",
+      "If you'd rather be served, Makaan in Juhu is a new vegetarian place that cooks Gujarati home food and changes its menu with the season. Ponk was among its promised winter ingredients, and ponk bhel has been on the December menu. Call to check that it's on, then order the panki as well, for science."
+     ],
+     "sources": [
+      {
+       "name": "The Nod",
+       "url": "https://thenodmag.com/content/mumbai-new-restaurants-bars-food-menus-november-2026"
+      },
+      {
+       "name": "Bold Outline",
+       "url": "https://boldoutline.in/the-december-dining-edit-mumbai/"
+      }
+     ]
+    },
+    {
+     "title": "Green garlic eggs, for the first morning of the year",
+     "dek": "Ten minutes, one pan, and a smell that will wake up the whole house.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1559836833-2a2c99b1f54f",
+      "alt": "Green spring onions",
+      "by": "Laura Mitulla",
+      "page": "https://unsplash.com/photos/green-spring-onions-CQOm4U4E71M"
+     },
+     "body": [
+      "There is a short stretch of winter when garlic is sold as a green plant, with long leaves and a small pink-white bulb. Gujaratis call it lilu lasan. It is softer and sweeter than the dry kind, and the Parsis worked out long ago that it belongs with eggs.",
+      "For two people, take a good bunch, about as much as you can close your hand around. Wash it well, because mud hides between the leaves. Cut off the roots and chop everything else, white and green together.",
+      "Melt a big spoon of butter or ghee over medium heat. Add the garlic, one chopped green chilli and a pinch of salt. Cook it for three or four minutes until it slumps and turns glossy. Don't let it brown, or it goes bitter and blames you.",
+      "Add a handful of chopped coriander, then spread the lot out into a green bed and make four small hollows. Break an egg into each one. Put the lid on, turn the flame low and wait about four minutes. You want the whites set and the yolks still moving. Finish with black pepper and a squeeze of lime.",
+      "Eat it with pav, toasted in the same pan so that it picks up whatever is left behind. A soft roti also works, and so does yesterday's.",
+      "No green garlic? Use spring onions with two cloves of ordinary garlic. It won't be the same, but it will be breakfast.",
+      "Two notes. This is a good dish after a late night, since it's warm, salty and asks very little of you. And if you have a meeting afterwards, take it on the phone."
+     ],
+     "sources": []
+    },
+    {
+     "title": "Tilgul: make the peace offering at home",
+     "dek": "Sankranti is two weeks away. Sesame, jaggery and the right moment to stop cooking.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1610508500445-a4592435e27e",
+      "alt": "Brown cookies on a brown wooden tray",
+      "by": "Prchi Palwe",
+      "page": "https://unsplash.com/photos/brown-cookies-on-brown-wooden-tray-Bn4vWSX0d1Y"
+     },
+     "body": [
+      "In Maharashtra, mid-January comes with a sweet and an instruction: take the tilgul, and speak sweetly. It is a lovely custom, and a useful one. Hand somebody a laddoo and they can't very well go on being annoyed with you about the parking.",
+      "Making them takes twenty minutes and a little nerve. You need a cup of white sesame seeds, half a cup of peanuts, about three-quarters of a cup of grated soft jaggery (the chikki kind if your shop has it), a spoon of ghee and a pinch of cardamom.",
+      "Roast the sesame on a low flame, stirring all the time, until it smells nutty and starts to jump. Tip it out at once, as it goes on cooking in a hot pan. Roast the peanuts, rub off the skins and crush them roughly.",
+      "Now the nervous part. Melt the ghee and jaggery together on low heat and keep stirring until it foams. Drop a little into a bowl of cold water. If it makes a soft ball, turn off the heat. If it goes hard and snaps, you have made chikki, so spread it flat and pretend that was the plan.",
+      "Stir in the sesame, peanuts and cardamom. Wet your palms, or grease them, and roll small balls while it's still warm. Go quickly and carefully, because hot jaggery sticks and burns. Two people make this much easier. If the mixture sets, warm it for a few seconds.",
+      "They keep for two weeks in a tin. Carry a few in your bag on the day. Start with the person you least want to give one to."
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "films",
+   "name": "Films",
+   "art": "art/2026-12-31-films.svg",
+   "alt": "A yellow cab on a desert road at night with a line of cars following it",
+   "stories": [
+    {
+     "title": "The year begins with a kidnapping that nobody can afford",
+     "dek": "Jaideep Ahlawat, a cab app and a ransom that keeps going up. Hindi crime has found its sense of humour.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1691480213129-106b2c7d1ee8",
+      "alt": "A yellow and white striped cup filled with popcorn",
+      "by": "personalgraphic.com",
+      "page": "https://unsplash.com/photos/a-yellow-and-white-striped-cup-filled-with-popcorn-CkgqmxCRh5g"
+     },
+     "body": [
+      "Here is a small business problem. You have kidnapped a man. Before you can collect the ransom, a policeman would like a share. So would a politician. So would somebody whose job you never quite understood. Every time a new hand comes out, the price has to go up, and the victim starts to look like a badly run start-up.",
+      "That is the idea behind Pushpak Vimaan, which arrives on Netflix on 6 January. Pushpak is the name of a cab app, and the man in the back seat is one of its passengers. The makers say a true incident inspired it. Anyone who has tried to get a simple approval through five departments will believe them.",
+      "## Why the name to watch is behind the camera",
+      "Sudip Sharma directs and co-writes. He created Paatal Lok and Kohrra, two of the best crime series this country has made, and neither of them was known for jokes. What they had was patience with people: tired policemen, bad fathers, men who have been humiliated once too often. Put that eye on a comedy and something interesting should happen.",
+      "His co-writer is Abhishek Banerjee, who also acts in it as Gaurav Sikka, the smooth chief executive of the cab company.",
+      "## The faces",
+      "Jaideep Ahlawat plays Daulat, a policeman whose name means wealth and who has none. Ahlawat can get more out of a pause than most actors get out of a monologue, and he has rarely been allowed to be funny. Barun Sobti, so good in Kohrra, is Bhupinder, a politician who doesn't really want to be one. Saurabh Shukla is in there too, which is always a sign that somebody is going to eat while saying something terrible.",
+      "## And two days later",
+      "On 8 January, Prime Video has Baawri, a single film and not a series. Taapsee Pannu and Sakshi Tanwar play a mismatched pair of cops in rural Rajasthan, looking into a run of suspicious deaths. Esquire India's listing says it begins with dead camels and may lead to a serial killer. Anubhav Sinha produced it and co-wrote it, and Anupam Sinha and Maqbool Khan direct. It is described as a mystery with humour, and Saurabh Shukla is in this one as well. He is having a good week.",
+      "## How to watch them",
+      "Start Pushpak Vimaan on the Wednesday with something fried. Keep Baawri for Friday night, when you can finish it in one go. Lights down, phones away, subtitles on if the dialect is thick.",
+      "Dates and line-ups can still move, so check the app before you order the food."
+     ],
+     "sources": [
+      {
+       "name": "Cityscope",
+       "url": "https://www.cityscope.media/article/ott-releases-this-week-1-january-to-8-january-2027-pushpak-vimaan-baawri-and-the-twin"
+      },
+      {
+       "name": "Esquire India",
+       "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/what-to-watch-on-ott-in-january-2027-from-pushpak-viman-to-the-take"
+      }
+     ],
+     "box": {
+      "title": "The first week",
+      "rows": [
+       [
+        "Pushpak Vimaan",
+        "Netflix, 6 January"
+       ],
+       [
+        "Format",
+        "Series, crime comedy"
+       ],
+       [
+        "Director",
+        "Sudip Sharma"
+       ],
+       [
+        "Baawri",
+        "Prime Video, 8 January"
+       ],
+       [
+        "Format",
+        "Film, mystery"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Scam 2010, or what the slides never tell you",
+     "dek": "Hansal Mehta turns to Sahara and Subrata Roy. It is from 15 January on SonyLIV.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1565371767810-ef913a6c8315",
+      "alt": "Indian rupee banknotes, close up",
+      "by": "rupixen",
+      "page": "https://unsplash.com/photos/indian-rupee-banknote-lot-close-up-photography-5lw6CLBZlCg"
+     },
+     "body": [
+      "In 2020, Hansal Mehta made a series about a stockbroker and somehow turned bank receipts into edge-of-the-sofa television. Scam 1992 worked because it understood that a fraud is a story first. Somebody tells it well, and everyone else wants it to be true.",
+      "Now he goes back to the well. Scam 2010: The Subrata Roy Saga is due on SonyLIV on 15 January, with Siddharth Bodke in the lead. It follows the rise and the fall of the man who founded Sahara.",
+      "If you were around in the 2000s, you remember the name on the cricket team's shirts and the planes. You may remember less about the people who put small sums of money, week after week, into something they trusted because the man who collected it lived down the road. That is where a series like this can do what a news report can't. It has the time to sit in those houses.",
+      "Go in knowing that this is a drama. Scenes get invented, conversations get tidied up, and villains get better lighting than they had in life. Enjoy it, then read a proper account if you want to know who did what.",
+      "Some advice for anyone who works anywhere near money: don't pause it to explain controls to your family. They are having a nice evening. Write it down if you must and bring it up on Monday.",
+      "If you haven't seen Scam 1992, you have two weeks. It holds up, and so does that theme tune, which will now be in your head until Sunday."
+     ],
+     "sources": [
+      {
+       "name": "The Daily Jagran",
+       "url": "https://www.thedailyjagran.com/entertainment/news/january-2027-ott-and-theatrical-releases-golmaal-5-love-war-scam-2010-and-more-10341519"
+      }
+     ]
+    },
+    {
+     "title": "Two very different ways to go to the cinema",
+     "dek": "One has Ajay Devgn falling over things. The other has Sanjay Leela Bhansali. Pick your evening.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1620177088258-c84147ee601f",
+      "alt": "Popcorn in striped paper bags with a blurred background in a cinema",
+      "by": "Meg Boulden",
+      "page": "https://unsplash.com/photos/popcorn-in-striped-bags-cinema-z0cyJX3WTWI"
+     },
+     "body": [
+      "January in the theatres is shaped like a family argument. Half the house wants to laugh and the other half wants to be destroyed.",
+      "For the first half, there is Golmaal 5 on 8 January. Rohit Shetty is back in the director's chair, and Ajay Devgn, Arshad Warsi, Tusshar Kapoor, Shreyas Talpade and Kunal Kemmu are back in the mess, with Akshay Kumar joining them. You know what you're getting. Somebody will misunderstand something, a vehicle will suffer, and a grown man will make a noise instead of a sentence. See it in a full hall, in the evening, with the loudest people you know. A comedy like this is half film and half crowd.",
+      "For the other half, Love & War arrives on 21 January, in time for the Republic Day break. Bhansali has Ranbir Kapoor, Alia Bhatt and Vicky Kaushal in a romantic drama. Whatever else it turns out to be, it won't be small. His films are built for the biggest screen in your pin code: cloth, candlelight, longing, and somebody looking back from a staircase. Book good seats, go to an afternoon show, and leave time for a quiet tea after it.",
+      "If you want neither, Prakash Jha has Janaadesh: The Broken Verdict on the 29th, a political drama with Rahul Bose and Ishwak Singh.",
+      "A word about money. Weekday morning shows often cost much less than Saturday night ones, and the popcorn costs the same crime at any hour. Eat before you go.",
+      "Release dates move, so look again before you promise anyone anything."
+     ],
+     "sources": [
+      {
+       "name": "The Daily Jagran",
+       "url": "https://www.thedailyjagran.com/entertainment/news/january-2027-ott-and-theatrical-releases-golmaal-5-love-war-scam-2010-and-more-10341519"
+      }
+     ]
+    },
+    {
+     "title": "A short list for the long sofa",
+     "dek": "Five things to stream this month, sorted by how much brain you have left.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1707063017149-a3cd268776c4",
+      "alt": "A bowl filled with popcorn on a table",
+      "by": "Yasaman Abedini",
+      "page": "https://unsplash.com/photos/a-bowl-filled-with-popcorn-sitting-on-top-of-a-table-r8JrnhACEdg"
+     },
+     "body": [
+      "The problem isn't that there's nothing to watch. It's that you spend forty minutes finding out. Here is January, already argued over.",
+      "No brain at all. Culinary Class Wars is back on Netflix for a third season on 5 January. Unknown Korean cooks take on chefs with Michelin stars, everyone is very polite, and you will be hungry. Don't start it without food in the house.",
+      "Some brain. The Twin, on Netflix from 1 January, is a six-part British thriller with Jamie Dornan as both identical brothers. Six episodes is a fair price for a rainy mood.",
+      "A weekend's brain. 3 Body Problem comes back to Netflix for its second season on 14 January. If you remember the first one only as \"scientists, a countdown, something about a ship\", do yourself a favour and watch a recap.",
+      "All of your brain. Neuromancer is listed for Apple TV on 22 January. It's based on William Gibson's 1984 novel about a burnt-out hacker hired for one last job. Half of what you think the future looks like came out of that book.",
+      "And for anyone who likes crime with ink on its fingers, Criminal lands on Prime Video in two parts, on 13 and 27 January. It comes from the graphic novels by Ed Brubaker and Sean Phillips.",
+      "House rule: whoever complains about the choice picks next time. And once it has been twenty minutes, you're allowed to stop. Nobody is keeping the minutes of this meeting."
+     ],
+     "sources": [
+      {
+       "name": "Cityscope",
+       "url": "https://www.cityscope.media/article/ott-releases-this-week-1-january-to-8-january-2027-pushpak-vimaan-baawri-and-the-twin"
+      },
+      {
+       "name": "Esquire India",
+       "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/what-to-watch-on-ott-in-january-2027-from-pushpak-viman-to-the-take"
+      },
+      {
+       "name": "The Daily Jagran",
+       "url": "https://www.thedailyjagran.com/entertainment/news/january-2027-ott-and-theatrical-releases-golmaal-5-love-war-scam-2010-and-more-10341519"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "art": "art/2026-12-31-books.svg",
+   "alt": "An open book with a small snowbound inn standing up out of its pages, its windows lit",
+   "stories": [
+    {
+     "title": "Flaubert has some explaining to do",
+     "dek": "Elif Shafak hands Madame Bovary's creator over to thirty women. And four more reasons to clear the bedside table.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1497942304796-b8bc2cc898f3",
+      "alt": "A black and white photo of the Eiffel tower on top of a white envelope",
+      "by": "Joanna Kosinska",
+      "page": "https://unsplash.com/photos/grayscale-photo-of-eiffel-tower-on-top-of-white-envelope-spAkZnUleVw"
+     },
+     "body": [
+      "Gustave Flaubert is about to kill off Emma Bovary, and Emma Bovary would like a word. That is how Elif Shafak's new novel opens the door. In One Brief Moment All Eternity is out on 12 January, and it tells the life of one of literature's great control freaks through the voices of the women who made him, thirty of them, from a family maid to George Sand.",
+      "It is a good trick and also a fair question. Flaubert is supposed to have said that Emma was himself. Shafak seems to be asking who else was in the room.",
+      "## If you have never read her",
+      "Shafak is a storyteller before she is anything else. Her novels are full of smells, gossip, trees and the dead, who tend to have opinions. The Forty Rules of Love is the one that everybody's cousin has read. The Island of Missing Trees, partly told by a fig tree, is the better place to start.",
+      "## If you have never read Madame Bovary",
+      "You could do it this month, before the Shafak arrives. It is shorter than you fear and much meaner than you expect. A bored woman in a small town reads too many romances, marries a kind, dull doctor and starts to shop. Take out the carriages and it could be about anyone with a credit card and a phone. Older translations are free online, and a modern one is worth paying for.",
+      "## The rest of January's pile",
+      "Pure Ox by Mateo Askaripour, 5 January. Ox collects rubbish in Brooklyn and wants to be a writer. He gets his chance just as his colleagues go on strike. A comedy about ambition, and about who has to clean up after it.",
+      "Clarity by Tim O'Brien, 26 January. The author of The Things They Carried writes a love story that runs over decades and continents, between a minister who has lost his faith and a young woman on the run from her past.",
+      "The Endless Tryout by Jay Caspian Kang, 19 January. Non-fiction about children's sport and the parents on the touchline. It is an American book, but anyone who has seen a seven-year-old's coaching timetable in this city will recognise the species.",
+      "And A Court of Forgotten Melody, the seventh book in Sarah J. Maas's faerie series, on 12 January. If you know, you have already ordered it. If you don't, someone near you will shortly be unavailable for a week.",
+      "## Before you order",
+      "These are American publication dates. Indian editions of the big names usually turn up close to the day, and the quieter ones can take longer. Ask your bookshop to keep one for you. They like being asked."
+     ],
+     "sources": [
+      {
+       "name": "The Week",
+       "url": "https://theweek.com/culture-life/books/january-books-satire-nyc-publishing-seventh-romantasy-installment"
+      },
+      {
+       "name": "That Bookish Life",
+       "url": "https://thatbookishlife.substack.com/p/january-2027-new-book-releases"
+      },
+      {
+       "name": "Bookshop.org",
+       "url": "https://bookshop.org/lists/most-anticipated-books-of-2027-the-biggest-releases-month-by-month"
+      }
+     ],
+     "box": {
+      "title": "January's pile",
+      "rows": [
+       [
+        "5 Jan",
+        "Pure Ox, Mateo Askaripour"
+       ],
+       [
+        "12 Jan",
+        "In One Brief Moment All Eternity, Elif Shafak"
+       ],
+       [
+        "12 Jan",
+        "A Court of Forgotten Melody, Sarah J. Maas"
+       ],
+       [
+        "19 Jan",
+        "The Endless Tryout, Jay Caspian Kang"
+       ],
+       [
+        "26 Jan",
+        "Clarity, Tim O'Brien"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "One night, one hotel, two strangers",
+     "dek": "Sarah Moss's The Winter Guest is short, tense and made for a single evening.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1757796859729-270d1e3ad4d5",
+      "alt": "An open book on a bedside table with a lamp",
+      "by": "Clay Banks",
+      "page": "https://unsplash.com/photos/open-book-on-bedside-table-with-lamp-QEVwQcqKRRM"
+     },
+     "body": [
+      "Some books want a month of your life. This one wants a night. The Winter Guest, out on 5 January, puts two strangers in a quiet, secluded hotel in the cold and lets them tell each other stories. That is the whole set-up, and in Sarah Moss's hands it should be plenty.",
+      "Moss writes slim novels in which very little happens until you notice that your shoulders are up around your ears. In Ghost Wall, a family holiday spent re-enacting the Iron Age goes badly wrong. In Summerwater, a wet day at a Scottish holiday park is passed from one cabin to the next, and the rain never lets up. She is brilliant on weather, on families, and on the things people say when they're being polite.",
+      "If you can't get the new one straight away, read either of those first. Both are under two hundred pages or close to it, and both make the same point: you don't need a body in chapter one to feel that something is coming.",
+      "Here is how to read a short book properly. Choose an evening and protect it. Eat early. Put the phone in another room, not face down beside you, where it can sigh. Make something hot. Then read from the first page to the last, as you'd watch a film.",
+      "You will lose some sleep. You will also get the rare feeling of holding an entire story in your head at once, with the beginning still warm when you get to the end. Long novels can't do that. It's the one thing that short ones do better."
+     ],
+     "sources": [
+      {
+       "name": "That Bookish Life",
+       "url": "https://thatbookishlife.substack.com/p/january-2027-new-book-releases"
+      }
+     ]
+    },
+    {
+     "title": "A whole book about sad books, and why that is cheering",
+     "dek": "A professor at Penn has made a course out of despair. Now it has covers.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1680532466610-d7c45a198926",
+      "alt": "A stack of books on a wooden table",
+      "by": "Diane Helentjaris",
+      "page": "https://unsplash.com/photos/a-stack-of-books-sitting-on-top-of-a-wooden-table-djyjE4OiITU"
+     },
+     "body": [
+      "Somewhere at the University of Pennsylvania there is a class in which students read miserable novels on purpose. The professor is Justin McDaniel, and his book, Existential Despair: A Guide to Sad Books, comes out on 19 January.",
+      "It sounds like the last thing you need in the first month of the year. Think about it, though. Nobody finishes a great sad novel and feels worse in the way that an hour of news makes you feel worse. You feel looked after. Someone went down there before you, took careful notes and came back.",
+      "There is a skill to choosing one. Avoid books that are sad at you, where every page pulls your sleeve. Look for the ones that are funny, or angry, or simply very exact.",
+      "Three to begin with. The Remains of the Day by Kazuo Ishiguro: a butler explains, with great dignity, how he missed his own life. Stoner by John Williams: a quiet man teaches English, marries badly and goes on loving his work. It has no plot to speak of and you won't be able to put it down. And A Fine Balance by Rohinton Mistry: four people in one small flat during the Emergency, with jokes, and then without.",
+      "Read them when life is going reasonably well. They keep.",
+      "And an obvious line, which still needs saying: a book is good company but it isn't treatment. If the low feeling doesn't lift for a couple of weeks, or the days have started to go grey, talk to a doctor or a counsellor."
+     ],
+     "sources": [
+      {
+       "name": "That Bookish Life",
+       "url": "https://thatbookishlife.substack.com/p/january-2027-new-book-releases"
+      }
+     ]
+    },
+    {
+     "title": "Start a book club for two",
+     "dek": "No biscuits, no reading questions, no WhatsApp group. Just one other person and a date.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1775200541798-528a5f920d42",
+      "alt": "A white lamp on a stack of books",
+      "by": "Jason Leung",
+      "page": "https://unsplash.com/photos/a-white-lamp-sits-on-a-stack-of-books-Q8IBPtlRCx8"
+     },
+     "body": [
+      "Big book clubs die of scheduling. Eight people, one evening a month, and by March it's three people and an apology. Two people can do it over tea.",
+      "Pick someone whose taste you respect but don't share. A friend who reads only history, if you read only thrillers. A parent. A colleague you like but never talk to about anything except work. You aren't looking for agreement. Agreement takes four minutes.",
+      "Take turns choosing, and keep to one rule: nothing above three hundred pages until you have finished three books together. Early wins matter here as they do everywhere.",
+      "Fix the date before you begin. Two or three weeks away is right for a short book, and a deadline with a human being at the end of it beats any app. Meet somewhere with chairs you can sit in for two hours.",
+      "Don't prepare questions. Turn up with three things instead: a line you underlined, a moment when you were bored, and a person in the book you would avoid at a party. That will carry an evening.",
+      "If one of you hasn't finished, meet anyway. If one of you hated it, so much the better. Ask at which page it went wrong.",
+      "For a first choice, try something that starts fights politely. The Reluctant Fundamentalist by Mohsin Hamid is short, and two honest readers will usually disagree about the last page. So is We Should All Be Feminists by Chimamanda Ngozi Adichie, which takes about forty minutes to read and a good deal longer to talk about.",
+      "At the end of the evening, hand over the next book. That's the whole constitution."
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "wellness",
+   "name": "Wellness",
+   "art": "art/2026-12-31-wellness.svg",
+   "alt": "A tall glass of water on a windowsill in morning sun, with a party hat and a green coconut beside it",
+   "stories": [
+    {
+     "title": "Tomorrow's headache, honestly explained",
+     "dek": "There is no cure for a hangover. There is a lot you can do tonight, and a few things you should not do in the morning.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1534616042650-80f5c9b61f09",
+      "alt": "A clear drinking glass filled with water",
+      "by": "manu schwendener",
+      "page": "https://unsplash.com/photos/clear-drinking-glass-filled-with-water-zFEY4DP4h6c"
+     },
+     "body": [
+      "Somewhere in your neighbourhood tonight, a man is buying a pill that promises to fix tomorrow. It won't. One study counted 82 hangover products with 215 ingredients between them, and about two in three made claims about curing, treating or preventing a hangover. The evidence behind them is thin to missing.",
+      "## What is actually going on",
+      "Not one thing. Your body breaks alcohol down through a nasty by-product called acetaldehyde. Alcohol also makes you pass more water, irritates your stomach and ruins the second half of your sleep. So you wake up poisoned, dry, queasy and tired, all at the same time. No single tablet deals with all four.",
+      "## What the research found",
+      "A 2021 review looked at 21 studies of possible remedies, from clove extract to red ginseng and Korean pear juice. Some did better than a dummy pill in a single small study. All of the studies were low in quality, and together they had fewer than 400 people in them. Interesting, in other words, and not a shopping list. A small trial of the supplement NAC found no significant drop in symptoms.",
+      "## Tonight",
+      "Eat a proper meal first, with some fat and protein in it. Food slows things down. Have a glass of water between drinks, which helps with the thirst and, more usefully, makes you drink less. Spread it over the evening. Pick one thing and stay with it, mostly because it is easier to count. And stop an hour or two before you go to bed.",
+      "The honest advice is the dull one: the less you drink, the better you'll feel. Nobody at the party is counting your glasses. Ask for a soda with lime, hold it with confidence, and carry on.",
+      "Don't drive, even if you feel fine. Book the cab before the first drink, while you still have opinions about pick-up points.",
+      "## Tomorrow",
+      "Water, in small sips. Something salty. Dal and rice, khichdi, or eggs on toast, if your stomach agrees. Coconut water is pleasant. Oral rehydration salts make sense if you have been sick. Go back to sleep if you can, then take a slow walk in daylight.",
+      "Be careful with painkillers. Paracetamol and alcohol are both handled by your liver, so don't take it while you still have drink in your system. Ibuprofen and aspirin can upset a stomach that's already sore. If you take regular medicines, ask a pharmacist.",
+      "And skip the morning beer. It only puts off the bill.",
+      "## When it isn't a hangover",
+      "Get medical help at once if someone can't be woken, is breathing slowly or unevenly, is vomiting while drowsy, or has gone pale, bluish or cold. Lay them on their side and don't leave them alone. If someone shakes or sweats in the mornings until they have a drink, that is a reason to see a doctor, and it can be treated."
+     ],
+     "sources": [
+      {
+       "name": "The Columbian",
+       "url": "https://www.columbian.com/news/2026/dec/31/hangover-remedies-not-proven-effective/"
+      },
+      {
+       "name": "The Irish Times",
+       "url": "https://www.irishtimes.com/health/your-wellness/2026/12/14/hangovers-how-to-avoid-them-what-works-and-what-doesnt-and-the-only-sure-fire-remedy/"
+      },
+      {
+       "name": "Welltory, citing the US alcohol institute NIAAA",
+       "url": "https://welltory.com/blog/what-to-eat-for-a-hangover"
+      }
+     ],
+     "box": {
+      "title": "Tonight, in order",
+      "rows": [
+       [
+        "Before you go",
+        "A proper meal and a booked cab"
+       ],
+       [
+        "Between drinks",
+        "A glass of water"
+       ],
+       [
+        "Last drink",
+        "An hour or two before bed"
+       ],
+       [
+        "In the morning",
+        "Water, salt, sleep, daylight"
+       ],
+       [
+        "Cure",
+        "Time"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Say what you'll start, not what you'll stop",
+     "dek": "A year-long study of 1,066 people has useful news for anyone writing a list tonight.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1501618669935-18b6ecb13d6d",
+      "alt": "A black and silver pen on a blank book",
+      "by": "Mike Tinnion",
+      "page": "https://unsplash.com/photos/black-and-silver-retractable-pen-on-blank-book-3ym6i13Y9LU"
+     },
+     "body": [
+      "Resolutions have a bad name, and they don't quite deserve it. In an older American study, 46 per cent of people who made one were still going after six months. Among similar people who wanted the same change but made no resolution, it was 4 per cent.",
+      "The better question is how to word yours. Swedish researchers followed 1,066 people for a year. Of those who had resolved to start something, about 59 per cent called themselves successful. Of those who had resolved to stop something, it was about 47. People were marking their own homework, so don't lean on the decimals. The direction makes sense, though. \"Walk after dinner\" gives you something to do at nine o'clock. \"Stop being lazy\" gives you something to feel bad about.",
+      "So turn yours round. Less phone becomes a book on the pillow. No junk food becomes fruit at four.",
+      "Then give it a hook, in the form of if and then. If I've put down my dinner plate, then I put on my shoes. Across 94 tests, plans like that had a solid effect on whether people got where they wanted to go.",
+      "Tell one person, and ask them to check on you once a month. In the Swedish study, the group given a little support did best. The group given the most support, with detailed goal-setting, did no better than people who had none. A small comfort for anyone who hates a spreadsheet.",
+      "And be patient. New habits often take a couple of months to settle, and for some people far longer. Miss a day and nothing breaks. Just don't miss it in a speech."
+     ],
+     "sources": [
+      {
+       "name": "AIDX research summary",
+       "url": "https://aidx.ai/p/new-years-resolutions-2027/"
+      },
+      {
+       "name": "IBTimes Australia",
+       "url": "https://www.ibtimes.com.au/worlds-most-popular-new-years-resolutions-2027-1882266"
+      }
+     ]
+    },
+    {
+     "title": "Ten minutes, straight after dinner",
+     "dek": "The smallest walk that seems to do something, and the easiest one to keep.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1589820745206-c6b6d3602361",
+      "alt": "People walking on a street at night",
+      "by": "Aman Upadhyay",
+      "page": "https://unsplash.com/photos/people-walking-on-street-during-night-time-NAjYWkVPwnc"
+     },
+     "body": [
+      "Your grandmother had a name for this, a hundred steps after the meal, and she didn't need a journal to tell her about it. The journals have now caught up.",
+      "After you eat, the sugar in your blood goes up. That's normal. When you walk, your leg muscles take some of that sugar and use it, so the rise is gentler. In a small 2025 study, a ten-minute walk right after eating did about as well at this as a half-hour walk taken later. The people in it were young and healthy, so treat it as a good sign and not as a prescription.",
+      "Other work points the same way. National Geographic spoke to a researcher who has found that fifteen minutes of light walking takes the edge off the spike. Even two to five minutes, used to break up a long sit, helped adults with obesity in another trial.",
+      "Notice how low the bar is. You don't need to sweat or change your clothes. You need to be upright and moving slowly, while the kitchen sorts itself out.",
+      "Dinner is the best meal to start with, because for most of us it's the largest one and it's followed by a sofa. Leave your shoes by the door. Go down, round the building twice, and come up by the stairs if you feel grand. Take whoever you live with. It's surprising what people will tell you when they don't have to look at you.",
+      "Keep it gentle if you have eaten a lot. If you have diabetes and take insulin or tablets that lower your sugar, ask your doctor first, since walking can bring it down further."
+     ],
+     "sources": [
+      {
+       "name": "National Geographic",
+       "url": "https://www.nationalgeographic.com/health/article/walking-after-meals-health-benefits"
+      },
+      {
+       "name": "News-Medical",
+       "url": "https://www.news-medical.net/health/walking-after-meals-small-habit-big-metabolic-gains.aspx"
+      }
+     ]
+    },
+    {
+     "title": "A dry January, or merely a damp one",
+     "dek": "What a month off drink does, who finishes it, and what to put in the glass.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1643114451704-8f44b1d1a681",
+      "alt": "A glass of water on a reflective surface",
+      "by": "engin akyurt",
+      "page": "https://unsplash.com/photos/a-glass-of-water-on-a-reflective-surface-E2XGRnqfHdQ"
+     },
+     "body": [
+      "If tonight is going to be large, here is a thought for tomorrow. Researchers at Brown University went through 16 studies on Dry January, covering more than 150,000 people. Those who stayed off alcohol for the month reported better sleep and mood, and the studies linked it to lower weight, better blood pressure and a happier liver. Most people were still drinking less afterwards.",
+      "Some fine print. These were all British studies, and people who sign up for such a thing already want to change, so some of the glow may be theirs and not the month's. A few who gave up half-way ended up drinking more.",
+      "People who only cut down also saw some gains. So if all of January feels like a sentence, pick something smaller and mean it: nothing at home, or nothing from Sunday to Thursday.",
+      "What helps? In the studies, people who signed up and used an app or got coaching messages were more likely to finish. Having a good drink in your hand helps too. Keep something at home that feels like an occasion. Muddle a slice of ginger and a few mint leaves with lime, a pinch of black salt and a little jaggery syrup, fill the glass with ice and top it up with soda. Use the nice glass.",
+      "At a party, order first. It saves you from the second-round negotiation. And \"I'm not drinking this month\" ends the conversation faster than any reason.",
+      "One serious note. If you drink heavily every day, don't stop all at once by yourself. Withdrawal can be dangerous. See a doctor and do it safely."
+     ],
+     "sources": [
+      {
+       "name": "Brown University",
+       "url": "https://www.brown.edu/news/2026-01-12/dry-january"
+      },
+      {
+       "name": "AIDX research summary",
+       "url": "https://aidx.ai/p/new-years-resolutions-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lifestyle",
+   "name": "Lifestyle",
+   "art": "art/2026-12-31-lifestyle.svg",
+   "alt": "A round table seen from above, set for six with bowls of soup, bread and candles",
+   "stories": [
+    {
+     "title": "The most popular resolution in the world is other people",
+     "dek": "Eighty-seven per cent of Indians want more time with family and friends. Here is how to get past 'we should meet'.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1771837602933-c1cc6293702b",
+      "alt": "Friends gathered around a table with food and candles",
+      "by": "Andrii Solok",
+      "page": "https://unsplash.com/photos/friends-gathered-around-a-table-with-food-and-candles-YfidYnwtXok"
+     },
+     "body": [
+      "Forget the gym. When Ipsos asked more than 22,000 adults in 30 countries what they meant to do in 2027, the winner was seeing more of their family and friends. Eighty-two per cent said so. In India it was 87. Exercise came second, as it does in most bedrooms.",
+      "We mean it, too. And then it's March, and the most we've managed is a heart on somebody's holiday photo.",
+      "## It isn't about love. It's about logistics",
+      "Everyone you know is fond of everyone else. What's missing is a decision. \"We should meet\" is not a plan. It's a way of saying goodbye. A plan has a day, a time and a place, and can be answered with yes or no.",
+      "It's worth being the one who asks. Research on reaching out finds that we tend to underestimate how pleased people are to hear from us. That friend you've been meaning to message isn't annoyed. They're also meaning to message you.",
+      "## Make one standing date",
+      "The best trick is to decide once. First Sunday of the month, breakfast, same Irani cafe, whoever turns up. Every other Thursday, badminton. Nobody has to organise it, and nobody has to feel guilty for missing one, because there's another coming.",
+      "It adds up, as well. Jeffrey Hall, who studies this at the University of Kansas, has estimated that it takes around 50 hours together to turn an acquaintance into a casual friend, and more than 200 to make a close one. Two hours a week is a hundred hours by next New Year's Eve.",
+      "## Keep it cheap and a bit boring",
+      "Money is one of the main reasons people give for not meeting, along with being tired. So stop meeting only at places with a cocktail list. Walk. Run errands together. Cook at home and let people see the laundry. The friends worth having have laundry of their own.",
+      "## Use the coffee",
+      "Tie a small habit to something you already do. When you make coffee on Friday, send one message to one person you haven't spoken to for a while. Not \"long time!\", which hands them a job. Send something they can use: a photo of a place you both know, a joke only they will get, a question that takes one line to answer.",
+      "## Tonight's homework",
+      "Before midnight, when everyone is soft and sentimental, get one date agreed. Not \"soon\". The 9th, or the 16th, at eleven. Put it in the calendar while they're still holding your arm.",
+      "That's the whole resolution. You can start the gym in February, like everyone else."
+     ],
+     "sources": [
+      {
+       "name": "IBTimes Australia, on the Ipsos survey",
+       "url": "https://www.ibtimes.com.au/worlds-most-popular-new-years-resolutions-2027-1882266"
+      },
+      {
+       "name": "letsirl, a friendship app",
+       "url": "https://letsirl.app/news/new-years-resolution-see-friends-more"
+      }
+     ],
+     "box": {
+      "title": "The numbers",
+      "rows": [
+       [
+        "Want more time with people, India",
+        "87%"
+       ],
+       [
+        "Want more exercise, India",
+        "86%"
+       ],
+       [
+        "Want less social media, India",
+        "63%"
+       ],
+       [
+        "Acquaintance to casual friend",
+        "About 50 hours"
+       ],
+       [
+        "To close friend",
+        "200 hours or more"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Be bad at something on purpose",
+     "dek": "A hobby that will never go on your CV, and the case for keeping it that way.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1510832842230-87253f48d74f",
+      "alt": "A person dipping a paintbrush in paint",
+      "by": "Rifqi Ali Ridho",
+      "page": "https://unsplash.com/photos/person-dipping-paintbrush-on-paint-VlXlW77swwY"
+     },
+     "body": [
+      "Somewhere around thirty, most of us stop doing things we aren't good at. It makes sense at work. At home it's a small tragedy.",
+      "So here is a suggestion for the new year: take up something at which you will be cheerfully hopeless. Watercolours. The harmonica. Bread. Urdu couplets. Table tennis against a nephew with no mercy. The only condition is that it must never be useful.",
+      "Being bad is oddly restful. Nobody is waiting for the output. There's no target, no review, no version two. You paint a mango that looks like a kidney, you laugh, and an hour has gone by in which you didn't think about Monday once.",
+      "There's some science on your side. Researchers who study long-term goals have found that people keep going with the things they enjoy while they're doing them, more than the things they think are important. So if you've tried to make yourself take up running four times, perhaps running isn't the one.",
+      "Keep the start tiny. Buy the cheapest decent kit, not the professional one, because expensive tools ask for results. Leave it out where you can see it. Twenty minutes, twice a week, is enough to get properly bad.",
+      "Two warnings. Do not post it. The moment you do, you have a boss again. And when a kind friend says you could sell these, thank them and change the subject.",
+      "By June you will be slightly less terrible, and it will feel wonderful. Try not to let it ruin things."
+     ],
+     "sources": [
+      {
+       "name": "AIDX research summary",
+       "url": "https://aidx.ai/p/new-years-resolutions-2027/"
+      }
+     ]
+    },
+    {
+     "title": "Print twelve photographs before they turn into data",
+     "dek": "One from each month, real paper, twenty minutes. Your phone is not a memory. It's a warehouse.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1528569937393-ee892b976859",
+      "alt": "A person opening a photo album of black and white photos",
+      "by": "Laura Fuhrman",
+      "page": "https://unsplash.com/photos/person-opening-photo-album-displaying-grayscale-photos-73OJLcahQHg"
+     },
+     "body": [
+      "You took thousands of pictures this year. You have looked at perhaps forty of them twice. The rest are in there with the screenshots, the parking-level numbers and eleven versions of the same sunset.",
+      "Tonight, or on the first slow morning of January, do this. Open your phone and go through the year one month at a time. Choose one photo for each. Only one.",
+      "That's the hard part, and also the good part. You'll want the handsome one, the beach at golden hour. Look for the other kind: the blurred one where everybody is laughing at something out of frame, the plate of food at a table that isn't there any more, your father asleep in a chair with the newspaper on his chest. In ten years you won't care about the sunset.",
+      "Send the twelve files to a print shop. Nearly every neighbourhood still has one, and it usually costs about as much as a coffee for the lot. Ask for matte paper, which doesn't pick up fingerprints. Order two copies of anything with a grandparent in it.",
+      "On the back, in pencil, write the month, the place and the names. First names are enough now, and they won't be for whoever finds this later.",
+      "Then put them where a hand will fall on them. A bowl on the coffee table is better than an album on a shelf. One on the fridge. One inside a book, to be forgotten and then found.",
+      "If you do it every year, you'll have a box. Nobody has ever run back into a house for a cloud account."
+     ],
+     "sources": []
+    },
+    {
+     "title": "How to have people over without cleaning the house",
+     "dek": "Soup, bread, one lamp and an end time. Hosting for the tired.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1731481382640-4859340396a7",
+      "alt": "A long table with plates and candles on it",
+      "by": "Mounish Raja",
+      "page": "https://unsplash.com/photos/a-long-table-with-plates-and-candles-on-it-PyL-lApI1F8"
+     },
+     "body": [
+      "The dinner party has been killed by its own standards. Three courses, matching plates, a playlist, and the host sweating in the kitchen while the guests have the fun. No wonder nobody does it twice.",
+      "Lower the bar until you can step over it.",
+      "Invite four people, which is six with you and a partner. At that size there is one conversation and everybody is in it. Ask for a Sunday and for seven o'clock, and say that it ends at ten. People are relieved by an ending. It means they can come.",
+      "Cook one pot. Tomato soup with a lot of garlic, a big dal, rajma, chicken stew. Make it in the morning, so that by evening all you have to do is turn on the gas. Buy the bread. When someone asks what to bring, tell them: a dessert, ice, a salad. Never say \"just yourselves\", because then you get six bottles of the same wine.",
+      "Clean the bathroom and the table. Everything else goes into the bedroom, and the bedroom door gets shut. Turn off the ceiling light, put on a lamp or two, and nobody will ever know about the corner.",
+      "Let people serve themselves and let them wash up if they offer. Drying plates beside someone is where the real talk happens.",
+      "If it goes quiet, ask what everyone has changed their mind about this year. It works better than any card game.",
+      "Do it once a season. Four pots of soup a year, and you're the house people remember."
+     ],
+     "sources": [
+      {
+       "name": "letsirl, a friendship app",
+       "url": "https://letsirl.app/news/new-years-resolution-see-friends-more"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fashion",
+   "name": "Fashion",
+   "art": "art/2026-12-31-fashion.svg",
+   "alt": "A brass clothes rail holding a camel jacket, a wine bandhgala, a green waistcoat, a blue pleated skirt and a mango sari, with loafers and juttis on the floor below",
+   "stories": [
+    {
+     "tag": "For men",
+     "title": "The suit has finally exhaled",
+     "dek": "Tailoring is getting looser. Here is how to join in without looking borrowed.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1604506847073-4a8e18e07d92",
+      "alt": "A white dress shirt on a brown wooden hanger",
+      "by": "Parker Coffman",
+      "page": "https://unsplash.com/photos/white-dress-shirt-hanged-on-brown-wooden-clothes-hanger-nAJEr8KlUnE"
+     },
+     "body": [
+      "The menswear shows for Spring/Summer 2027 could not agree on anything. Demna cut his tailoring close enough to count your ribs. Dior went the other way and let the suit hang loose and casual, and the Japanese label Soshiotsuke draped its jackets like 1980s Armani. You have to pick a side. If you live in Mumbai, the weather has already picked it for you.",
+      "Loose wins. Air moves through it, it forgives a good lunch, and it still looks like you meant it. The trick is that relaxed doesn't mean large. It means cut with room, in the right places.",
+      "## Start with the trousers",
+      "If you change one thing this year, change these. Look for a higher waist, one or two pleats, and a leg that falls straight from the thigh without grabbing the calf. The hem should touch the shoe and stop, with one soft fold at most. A puddle of cloth at the ankle ages everyone.",
+      "Sit down in the trial room. If the pleats spring open while you are standing, the trousers are too tight at the hip. Go up a size and have the waist taken in, which is a quick job for any neighbourhood tailor.",
+      "## Then the jacket",
+      "Ask for a soft shoulder and half a lining, or none. The shoulder seam should end where your shoulder does, even on a loose jacket. That one line is the difference between relaxed and borrowed. Leave the extra room in the chest and the sleeve.",
+      "For cloth, think of linen blends, cotton and light wool. Pure linen is lovely until the first meeting. A blend creases less and still breathes.",
+      "## Wear it on a Saturday",
+      "A relaxed suit is two outfits that happen to match. Wear the jacket over a plain T-shirt with dark jeans. Wear the trousers with a knitted polo and loafers. Put both halves together for dinner, with an open collar. Esquire India noticed belts doing the job that ties used to do on the runway, so a good one in brown leather earns its place.",
+      "## A little colour won't hurt",
+      "Pastels and sorbet shades turned up at Auralee, Willy Chavarria and Dries Van Noten. You don't need a pink suit. Try a pale yellow or washed-green shirt under navy or brown, and see whether anyone at brunch faints. They won't.",
+      "## What to skip",
+      "Skinny jeans are back at Acne Studios and Céline. You are allowed to let this one pass. Also skip buying a whole new wardrobe. One pair of trousers will change how your existing shirts look, and you can decide about the jacket in February."
+     ],
+     "sources": [
+      {
+       "name": "Esquire India, Spring/Summer 2027 menswear",
+       "url": "https://www.esquireindia.co.in/style/just-landed/trends-at-mens-fashion-week-spring-summer-27"
+      }
+     ],
+     "box": {
+      "title": "The fitting-room test",
+      "rows": [
+       [
+        "Shoulder seam",
+        "Ends where your shoulder ends"
+       ],
+       [
+        "Pleats",
+        "Lie flat when you stand"
+       ],
+       [
+        "Hem",
+        "One soft fold, no puddle"
+       ],
+       [
+        "Lining",
+        "Half, or none"
+       ],
+       [
+        "Buy first",
+        "The trousers"
+       ]
+      ]
+     }
+    },
+    {
+     "tag": "For men",
+     "title": "One bandhgala, a whole wedding season",
+     "dek": "It works for the ceremony, the sangeet and the reception. Just check where the lawn is.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1678805408312-04e5fd7a9dcc",
+      "alt": "A white jacket with a red flower on it",
+      "by": "Arun Prakash",
+      "page": "https://unsplash.com/photos/a-white-jacket-with-a-red-flower-on-it-6xHLu4jBSG0"
+     },
+     "body": [
+      "Guests overthink weddings. The groom gets the sherwani. You get a bandhgala, and it is the better deal: it fits like a jacket, needs no tie, and does not shed sequins on the biryani.",
+      "Before you choose the cloth, ask one question: where, and is it outdoors? The menswear label Arva, which does sell these things, has a useful map. Winter evenings in Delhi and Jaipur often fall below 10 degrees. Pune and Indore sit around 12 to 16. Mumbai and Goa rarely go under 18, so there you dress for looks.",
+      "For the north, choose velvet or a wool blend with a full lining, and wear a thin thermal under it. Carry a shawl. For Mumbai, raw silk or a light jacquard is plenty. Linen on a Delhi lawn at 11 pm is a lesson you only need once.",
+      "Pick a colour that works hard. Bottle green, deep navy and wine all look right at night and don't argue with anyone's lehenga. Keep the embroidery to the collar or skip it. A plain jacket can be worn again next month, because nobody remembers it.",
+      "Now stretch it. Wear it buttoned with matching trousers for the reception. Wear it over a white kurta and churidar for the ceremony. Later in the year, try it open over a fine knit with dark jeans.",
+      "Save the haldi for a cheap printed kurta. Turmeric wins every time.",
+      "Order three to four weeks ahead, since tailors are busy now. And if you wear juttis in the cold, add thin socks in the same colour. Nobody will see them, and you will last until dessert."
+     ],
+     "sources": [
+      {
+       "name": "Arva Fashion",
+       "url": "https://www.arvafashion.com/post/winter-wedding-outfits-for-men"
+      }
+     ]
+    },
+    {
+     "tag": "For men",
+     "title": "Five Indian labels worth knowing by name",
+     "dek": "Handwoven shirts, Aari jackets and a few brave shapes, all made here.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1551232864-3f0890e580d9",
+      "alt": "Five jackets on a clothes rack",
+      "by": "Amanda Vick",
+      "page": "https://unsplash.com/photos/five-jackets-on-clothes-rack-zw_oaDbfzyE"
+     },
+     "body": [
+      "Most men's wardrobes in this city come from the same four shops in the same mall. Esquire India has picked five homegrown labels to watch in 2027, and they make a good shopping list, even if you only window-shop.",
+      "Start with Kardo if you like a shirt with a story. It turns handwoven, naturally dyed cloth into clothes you could wear on an ordinary Tuesday. It is the easiest way in.",
+      "11.11, said eleven eleven, is for people who touch the fabric before they look at the price. Think khadi, handwoven cotton and natural dyes, in quiet, relaxed shapes.",
+      "Farak mixes Indian craft with streetwear. The piece Esquire singled out is a handmade jacket with Aari embroidery that took about 30 hours to make. Wear something like that with plain everything else.",
+      "HUEMN is the experimental one. It plays with proportion, so try it on before you commit. Walking Vertical goes further still, with odd shapes and textures. These two are for the friend who already owns the good sneakers, or for you, on a brave day.",
+      "How do you buy well here? Choose one piece, not an outfit. A shirt or an overshirt gets worn far more than a statement jacket. Turn it inside out and look at the seams. Ask how to wash it, because natural dyes can run, so the first wash should be cold and alone.",
+      "Handmade clothes cost more than the mall. The sum that helps is price divided by wears. A shirt you reach for every week is cheaper than three that stay folded."
+     ],
+     "sources": [
+      {
+       "name": "Esquire India, labels for 2027",
+       "url": "https://www.esquireindia.co.in/style/grooming/5-indian-menswear-brands-to-look-out-for-in-2027"
+      }
+     ]
+    },
+    {
+     "tag": "For women",
+     "title": "The waistcoat is doing the blazer's job",
+     "dek": "It gives you the sharp line without the sleeves, which in this climate is the whole point.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1734314019859-1dd670248657",
+      "alt": "A woman in a suit and tie",
+      "by": "Ali Hadadi Kia",
+      "page": "https://unsplash.com/photos/a-woman-in-a-suit-and-tie-posing-for-a-picture-razSQCqB-zw"
+     },
+     "body": [
+      "A blazer in Mumbai has about forty good minutes a day, and they all happen in air conditioning. The waistcoat solves that. It is on the Daily Jagran's list of wearable styles for 2027, and longer, sleeveless versions are on the runway side too, in the FACES report on the season.",
+      "Wear it now over a crisp white shirt or a thin, fitted knit. By March, lose the layer underneath and button it up as a top, with wide, pleated trousers. For the evening, put it over a slip dress. On Sunday, try it with loose jeans and flat sandals.",
+      "Fit decides everything. The armhole should sit close without cutting in, and there should be no gap when you reach forward. Check the buttons across the bust while sitting, not only standing. The front should cover your waistband, or you will spend the day tugging at it.",
+      "Linen and cotton blends are the sensible choice. If you want some decoration, an embroidered one does the work of jewellery, so leave the necklace at home.",
+      "Before you buy, look at what you have. An old blazer with tired sleeves can become a waistcoat. So can one from a brother or a husband, with his permission or at least his absence. A tailor can take off the sleeves, tidy the armholes and bring in the sides.",
+      "Start with one in black, chocolate or sand. It will go with trousers you already own, and it folds flat in a cabin bag. No blazer has ever said that."
+     ],
+     "sources": [
+      {
+       "name": "The Daily Jagran",
+       "url": "https://www.thedailyjagran.com/fashion/women-fashion-trends-2027-india-5-wearable-styles-leading-the-year-10342005"
+      },
+      {
+       "name": "FACES",
+       "url": "https://facesmag.com/fashion-en/faces-trend-report-the-13-top-trends-for-spring-summer-2027/"
+      }
+     ]
+    },
+    {
+     "tag": "For women",
+     "title": "The midi skirt goes from desk to dinner",
+     "dek": "Designers have gone cool on trousers. Here is the version you can sit, climb and eat in.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1708363390847-b4af54f45273",
+      "alt": "A woman with long hair in a white shirt and black skirt",
+      "by": "Liviu Boldis",
+      "page": "https://unsplash.com/photos/a-woman-with-long-hair-wearing-a-white-shirt-and-black-skirt-myWZQ5FHn9k"
+     },
+     "body": [
+      "Skirts took over the Spring/Summer 2027 shows, and trousers were mostly told to wait outside. Hermès cut its hems into fans that open as you walk. You may not need that on the local, but the basic idea is a good one: a skirt with some movement, worn with something plain.",
+      "Pick a length between the knee and the ankle. Pleats are the most forgiving, because they move and don't crease much. Satin looks best at night and shows every mark by day, so a cloth with only a slight sheen is easier to live with. Sit in it, take a stair, and check whether it needs a slip in sunlight.",
+      "For work, wear it with a relaxed shirt. Tuck in the front, leave the back loose, and add flats or a low heel. After seven, swap the shirt for a strappy top, put on block heels, and bring in wine, burgundy or chocolate brown through the bag or the belt. That is two outfits, and the second one fits in a tote.",
+      "If you want the season's colour joke, it is ice blue with bright orange. A blue skirt and a small orange bag is enough to get it.",
+      "Two practical notes. A skirt with pockets is worth paying more for. And if a hem falls at the widest part of your calf and you don't like it, move it three centimetres up or down. It is a tiny alteration, and it changes the whole shape.",
+      "Keep the trousers, of course. They'll be back. They always are."
+     ],
+     "sources": [
+      {
+       "name": "FACES",
+       "url": "https://facesmag.com/fashion-en/faces-trend-report-the-13-top-trends-for-spring-summer-2027/"
+      },
+      {
+       "name": "The Daily Jagran",
+       "url": "https://www.thedailyjagran.com/fashion/women-fashion-trends-2027-india-5-wearable-styles-leading-the-year-10342005"
+      }
+     ]
+    },
+    {
+     "tag": "For women",
+     "title": "Wear the wedding sari again. And again",
+     "dek": "The best outfit for this month's invitations is probably already in your cupboard.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1676696706907-0e04665b80bd",
+      "alt": "A close-up of teal fabric",
+      "by": "Jatin Gajjar",
+      "page": "https://unsplash.com/photos/a-close-up-view-of-a-teal-colored-fabric-dQO-3ud96rQ"
+     },
+     "body": [
+      "January brings invitations, and each one whispers that you have nothing to wear. You do. It is in the cupboard, wrapped in an old cotton sheet.",
+      "A sari is the best re-wearer there is. It has no size, and more than 80 drapes have been recorded, according to a guide by the wedding-wear site Zorsay. Change the blouse and most people will think it's new. A plain black one, a collared shirt or a fine ribbed top all bring a heavy silk down to earth.",
+      "Now the lehenga. Treat it as three separate things. The skirt goes with a crisp white shirt, sleeves rolled. The blouse goes with a plain silk or georgette sari. The dupatta becomes a shawl over a simple kurta. None of this needs scissors.",
+      "Then take away the bridal signals. Leave the necklace in the locker and wear only the earrings. You will look like a guest, which is the aim.",
+      "If you do want to cut, get a quote first, and ask the tailor to leave some seam allowance. A light lehenga can become a long anarkali. Never cut an heirloom. An old Banarasi or a phulkari should be worn as it is, or kept as it is.",
+      "When you put things back, lay zari flat if you can, because metal thread can break where it bends. If you must fold it, change the fold lines each time. Take out the pins, and cover everything with washed cotton, not plastic.",
+      "Then reply to the invitation. You're ready."
+     ],
+     "sources": [
+      {
+       "name": "Zorsay",
+       "url": "https://wearzorsay.com/blogs/shaadi-guide/rewear-wedding-clothes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sex",
+   "name": "Sex & relationships",
+   "art": "art/2026-12-31-sex.svg",
+   "alt": "An hourglass glowing on a dark bedside table, with a candle, a bowl of ice, a feather and a black blindfold",
+   "stories": [
+    {
+     "title": "Not yet",
+     "dek": "Two small words, said by the person in charge. A guide to orgasm control, for the one who holds on and the one who decides.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1613132923869-7da356bf6ec6",
+      "alt": "Red fabric, close up",
+      "by": "Divazus Fabric Store",
+      "page": "https://unsplash.com/photos/red-textile-in-close-up-photography-hVq2exUlzyo"
+     },
+     "body": [
+      "Most sex has a direction, and everyone in the room knows where it's headed. Orgasm control takes the map away. One of you gets close, then closer, and then the other one stops. Waits. Starts again. Now there's only one question in the world, and only one person who can answer it.",
+      "On your own this is usually called edging. With two people it becomes something else, because what is being played with isn't only pleasure. It's permission.",
+      "## Agree on the terms first",
+      "Talk before anyone is undressed. Who's in control tonight? For how long? Is the plan to finish at the end, or might the answer be no? Being teased and being refused are different games, and some people who love the first one hate the second. Decide which words mean what. \"Please\" can be part of the scene. \"Red\" ends it, at once, with no penalty. \"Yellow\" means slow down.",
+      "## Learn the signals",
+      "Every body has a point after which there's no going back. The person in control has to learn what comes just before it. Breathing changes, or stops. Thighs tighten. Toes curl. The talking dries up. Until you can read all that, make it simple: the one being teased says \"close\", or lifts a finger. Saying it out loud is half the thrill, because it means giving yourself away.",
+      "## Build it in stages",
+      "Start by watching. Have your partner touch themselves while you sit near enough to be felt and do nothing except look. When they say \"close\", you say \"stop\". Hands off. Hold them there for thirty seconds or a minute, until the wave has gone down, and then let them go on. Three rounds is plenty for a first night.",
+      "Next time, you do the touching. Go slowly. Change something just when it's working. Take your hand away and talk instead, close to the ear, about what you have decided and when they can expect it. Each round should start a little higher than the last.",
+      "## For the one in control",
+      "Your job is attention. Don't rush to the next stop, and don't be cruel out of boredom. Make them ask, and then make them ask better. Count down from ten and stop at two. If you tie their wrists, use something that undoes quickly, keep a finger's width of space under it, and never leave the room.",
+      "## For the one who waits",
+      "Don't be brave about it. If you're close, say so. There's no prize for hiding it, and slipping over the edge by accident isn't a failure. It's information. Breathe out. Let yourself be a bit undignified. That's rather the point.",
+      "## The long game",
+      "Some couples stretch it over days. A rule on Tuesday, a message on Wednesday afternoon, an answer on Friday night. Keep it out of anyone's working hours unless you've both agreed to be distracted.",
+      "## Afterwards",
+      "When it finally comes, it can be very strong, and some people shake, laugh or cry. Stay there. Water, a blanket, no phones. Ask what was best, and what was too much.",
+      "An ache after a long session is common and passes by itself. Pain that stays, numbness, or an erection that lasts for hours needs a doctor the same day. And if finishing too soon, or not at all, is a worry and not a game, that's worth a doctor's time too."
+     ],
+     "sources": [
+      {
+       "name": "Bustle, by a sex therapist",
+       "url": "https://www.bustle.com/articles/198817-how-to-try-orgasm-control-edging-for-the-first-time-with-a-partner"
+      }
+     ],
+     "box": {
+      "title": "The first night",
+      "rows": [
+       [
+        "Decide first",
+        "Who controls, and does it end in yes"
+       ],
+       [
+        "The signal",
+        "Say close, or lift a finger"
+       ],
+       [
+        "Each pause",
+        "30 seconds to a minute"
+       ],
+       [
+        "Rounds",
+        "About three"
+       ],
+       [
+        "Ends everything",
+        "Red"
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Ice, wax and a very slow hand",
+     "dek": "Temperature play is all contrast. Here is what to light, what to chill and where never to put it.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1644135151632-05e0611d473d",
+      "alt": "A bedroom with a large bed and candles on the floor",
+      "by": "MD Shahareyar Yunus",
+      "page": "https://unsplash.com/photos/a-bedroom-with-a-large-bed-and-candles-on-the-floor-AJcpL8yANys"
+     },
+     "body": [
+      "Cover your partner's eyes and tell them to lie still. Now they don't know whether the next thing will be warm or cold, or where, or when. You have a bowl of ice, a candle and all the time in the world. They have their skin.",
+      "Agree on a few things beforehand: what's allowed, where, and which word stops it. \"Red\" for stop and \"yellow\" for slow down will do.",
+      "Start with cold. Let a cube melt for a moment so that it doesn't stick, then draw it along the collarbone, down the inside of an arm, over the stomach. Keep it moving, because ice held in one place can hurt the skin. Follow the wet line with your breath, and then with your mouth, which will feel like a furnace.",
+      "Then warmth. A palm is enough at first. Massage oil rubbed between your hands. A towel straight from the dryer, laid over the shoulders.",
+      "Wax is the theatrical one, and the one that needs care. Use only candles made for the body, which melt at a lower temperature. Ordinary, scented and beeswax candles can burn. Drip a little on your own inner wrist first. Hold the candle about a foot above the skin, and let a few drops fall on the back or the thighs. Higher is cooler. Listen to the breath they take just before it lands. That's what you're really playing with.",
+      "Keep both ice and wax away from the face and the genitals, and off broken skin. Nothing boiling and nothing heated over a flame. Tie back hair, put down an old sheet, and keep water close by.",
+      "If you get a burn, hold it under cool running water for twenty minutes. Blisters should be seen by a doctor.",
+      "Finish with lotion, a blanket and a slow hand. They'll feel it everywhere."
+     ],
+     "sources": [
+      {
+       "name": "The Everygirl",
+       "url": "https://theeverygirl.com/temperature-play/"
+      }
+     ]
+    },
+    {
+     "title": "Sit there. Watch me",
+     "dek": "Being looked at is a kink, and so is looking. You don't need an audience. You need one chair.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1785530899798-7d73c9c90765",
+      "alt": "A dark bedroom with a bed, posters and warm lighting",
+      "by": "绎安 贺",
+      "page": "https://unsplash.com/photos/dark-bedroom-with-a-bed-posters-and-warm-lighting-jeeZNvsoVSU"
+     },
+     "body": [
+      "Put a chair at the end of the bed. Tell your partner to sit in it, fully dressed, and to keep their hands on their knees. Leave the lamp on. Then take your time.",
+      "That's exhibitionism and voyeurism in one room: one person excited by being seen, the other by seeing. They fit together like a lock and a key. Most couples have a little of both, and have never said so.",
+      "Talk first. Tell each other what the fantasy is, in as much detail as you dare. Then ask the more useful question: do we want to do it, or only to say it? Plenty of fantasies are best left as talk, whispered while you're busy with something else, and that counts.",
+      "If you want to do it, decide who's in charge. It might be the one in the chair, giving quiet instructions: turn round, slower, look at me. Or it's the one on the bed, who decides what's shown and when, and who makes the rule that the chair can't be left until they say so. Both are delicious. Swap next week.",
+      "Clothes matter more than skin. Choose something you feel dangerous in and take a long time to lose it. If you watch each other touch yourselves, keep the light good enough to see a face.",
+      "If you're the one watching, do it properly. Say what you see. Silence can feel like a judgement to someone who has just been brave.",
+      "Now the hard lines. Anyone who sees you must have agreed to it. That leaves out neighbours, hotel balconies, parked cars and the back row. In public it's illegal, and it drags in people who never said yes. Don't film it, either. A promise to delete is not the same as nothing to delete.",
+      "If the urge to watch or be seen by people who haven't agreed is strong, a therapist can help, and will have heard it before."
+     ],
+     "sources": [
+      {
+       "name": "mindbodygreen",
+       "url": "https://www.mindbodygreen.com/articles/exhibitionism"
+      },
+      {
+       "name": "WebMD",
+       "url": "https://www.webmd.com/sex/what-is-exhibitionism"
+      }
+     ]
+    },
+    {
+     "title": "The hour after",
+     "dek": "Aftercare is the part that kinky people take seriously and everyone else should steal.",
+     "photo": {
+      "src": "https://images.unsplash.com/photo-1552858725-2758b5fb1286",
+      "alt": "A table lamp turned on near a bed",
+      "by": "Jp Valery",
+      "page": "https://unsplash.com/photos/table-lamp-turned-on-near-bed-DE9MM2voqKc"
+     },
+     "body": [
+      "The rope is off, the candle is out, and somebody is crying a little and can't say why. Nothing has gone wrong. This is the come-down, and the good players plan for it as carefully as they plan the scene.",
+      "An intense session fills the body with adrenaline and endorphins. When they drain away, you can feel cold, flat, weepy or strangely far off. People call it a drop. It can come straight away, or the next day, in the middle of a meeting. It happens to the one who was giving the orders as well. They have just spent an hour being ruthless to someone they like, and may need to hear that it was wanted.",
+      "It isn't only a kink matter. In a 2015 survey of 230 women, nearly half had felt tearful or anxious after sex at least once in their lives.",
+      "So decide on it beforehand, along with the safeword. Ask one question: what do you need afterwards? The answers differ wildly. Some people want to be held very tightly. Some want a shower, alone, and then toast. Some want to be told, in plain words, that they were wonderful.",
+      "Keep a small kit by the bed: water, something sweet, a soft blanket, lotion. Check wrists and skin in good light. Turn the lamp down. Don't pick up your phone, and don't fall asleep without a word.",
+      "Save the review for later. Once you're dressed and upright, ask what you'd both keep, what you'd drop, and whether anything hurt in the wrong way. Send a message the next day as well. That's often when the dip comes.",
+      "If the low mood goes on for more than a few days, or sex often leaves you distressed, talk to a doctor or a counsellor. And if something happened that you hadn't agreed to, that isn't a drop. Talk to someone you trust."
+     ],
+     "sources": [
+      {
+       "name": "Refinery29",
+       "url": "https://www.refinery29.com/en-us/what-is-bdsm-sex-aftercare"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
